@@ -150,6 +150,14 @@ SCENES = {
         "no coins anywhere, soft late-afternoon window light, shallow depth "
         "of field, plain unmarked surfaces, no letters, no numbers, no paper, "
         "no notebook",
+    # seed: 777031 — chrome electric shower head on white ceramic tiles,
+    # clean render, no text (checked)
+    "conta-de-luz-alta-orcamento":
+        "close-up of a round chrome electric shower head mounted on a wall of "
+        "small white ceramic tiles in a Brazilian bathroom, a few water "
+        "droplets sliding down the tiles, soft morning window light from the "
+        "left, slight low angle, plain unmarked surfaces, no letters, no "
+        "numbers, no stickers",
 }
 
 # Inline photos. Different scenes from the covers above.

@@ -61,6 +61,7 @@ automatically; per-post clicks are tracked in Umami as
 | 44 | `assinatura-mensal-ou-anual` | assinatura mensal ou anual | Mid | ✅ 2026-11-12 |
 | 45 | `anotar-gastos-no-papel` | anotar gastos no papel | Bottom | ✅ 2026-11-19 |
 | 47 | `separar-pix-do-trabalho-da-casa` | separar pix do trabalho da casa | Mid | ✅ 2026-11-26 |
+| 48 | `conta-de-luz-alta-orcamento` | conta de luz alta orçamento | Mid | ✅ 2026-12-03 |
 
 > Note: three posts were generated on 2026-07-17 while validating the automated
 > pipeline. To avoid a same-day flood on the blog, only the last (#16) was kept
@@ -125,13 +126,25 @@ automatically; per-post clicks are tracked in Umami as
 > unpublished Backlog row was used. Backlog row 25 removed (stale — already
 > published as #45 on 2026-11-19).
 
+> Keyword check 2026-12-03 for `conta de luz alta orçamento`: page 1 was
+> consumer-rights blogs (Idec, calculakwh.com.br, contadeluz.app), a law-firm
+> post, VEJA SP and gov.br (MME/ANEEL) on the cost and contestation sides of
+> the electricity bill, no Nubank/Serasa/InfoMoney exact-match page, so the
+> budget angle stayed (Backlog #27, published as #48). Topic via the brief's
+> fallback: this week's digest (10 feeds, served from the 06:00 cache under
+> Reddit 429s) had a single uncovered theme ("poupar", 1 post, below the
+> 2-post minimum), so the lowest-numbered Backlog row was used. Comparison
+> cadence note: no app-comparison post since #41 (2026-10-22); the next
+> bottom-funnel row should prefer an app comparison if the theme allows.
+
 ## Backlog (validate keyword before writing)
 
 | # | Working title | Keyword idea | Funnel | Notes |
 |---|---------------|--------------|--------|-------|
-| 27 | Conta de luz alta no orçamento do mês | conta de luz alta orçamento | Mid | O que revisar quando a conta sobe, sem tratar o aumento como renda que sumiu |
 | 45 | Assinatura no cartão: como parcelar e quando vale a pena | parcelar assinatura no cartão | Mid | Ligação direta com parcelas-ocupam-limite; o anual parcelado trava o limite o ano todo |
 | 46 | Quanto custa ficar no streaming dois anos | streaming quanto custa 2 anos | Top | Custo acumulado de assinaturas ao longo de 2 anos, com auditoria de uso (topo de funil) |
+| 49 | Como ler o medidor de luz e conferir a fatura | como ler medidor de luz | Mid | Comparar a leitura do mostrador com o faturado e identificar leituras por estimativa; encadeia com o post de conta alta (#48) |
+| 50 | Parcelar a fatura no banco: quanto custa de verdade | parcelar fatura no banco | Mid | Rotativo vs. parcelamento da fatura: o que cada um cobra, quando cada um cabe, com números de exemplo (sem taxas reais) |
 
 ## Per-post checklist
 

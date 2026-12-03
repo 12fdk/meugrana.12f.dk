@@ -7,6 +7,7 @@ tags: ["orçamento", "organização", "finanças pessoais"]
 relatedSlugs:
   - "como-anotar-gastos-no-celular"
   - "quanto-da-fatura-esta-comprometida"
+  - "conta-de-luz-alta-orcamento"
 faq:
   - q: "Funciona anotar gastos no papel mesmo com parcelas do cartão?"
     a: >-
