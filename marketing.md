@@ -345,8 +345,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Dec 14 | 2 | Carousel | Conta de padaria | 13º (2ª parcela) | "2ª parcela do 13º até 20 de dezembro: 4 contas pra fazer antes de gastar." | beach kiosk at night, cooler and folded chairs, orange string lights | built 2026-12-08 6b17ebfa0f5be176b696 |
-| Dec 14 | 3 | Reel | Cena | Parcelas por cartão | "Passagem de fim de ano em 10x: você volta da praia e ela continua." | bus station at night, wheeled suitcase, wet floor, sodium lights; editorial/noite | queued |
+| Dec 14 | 3 | Reel | Cena | Parcelas por cartão | "Passagem de fim de ano em 10x: você volta da praia e ela continua." | bus station at night, wheeled suitcase, wet floor, sodium lights; editorial/noite | built 2026-12-08 postiz:cmxf41vs1000zuw7r8ynq63v5 |
 | Dec 14 | 4 | Reel | Cena | Widget (resumo do mês) | "Antes do Natal: o que entrou, o que saiu e o que sobrou." | backyard churrasqueira at dusk, smoke, orange glow; jade/clean | queued |
 | Dec 21 | 1 | Reel | Cena | Projeção | "Presente, ceia e roupa nova no cartão: a conta chega depois do Natal." | neighbourhood street with string lights at night, heat haze, green and red; editorial/noite | queued |
 | Dec 21 | 2 | Carousel | Qual fatura? | Fechamento | "Compra de 24 de dezembro: em qual fatura ela cai?" | a gift in plain kraft paper on black, hard flash | queued |
