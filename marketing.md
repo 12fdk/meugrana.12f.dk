@@ -165,8 +165,8 @@ Every line here is from the live site, read 2026-10-15: the homepage
   FB, so 5 is the top of the measured sweet spot on IG and enough on FB.
 - **How it is enforced:** `marketing-post` refuses a 6th feed post in any 7 days
   (rolling, not a calendar week), and the nightly job only takes a row whose week has
-  started. Weeks already planned with 4 rows: the next §7 review adds a 5th row to each
-  week from Dec 14 on, and new weeks get 5.
+  started. Every planned week holds that many rows (§6); the plan was filled to
+  it on 2026-12-09.
 
 - Owner decision on creation, 2026-10-15 (the shared pipeline's ramp; Buffer
   ~2M-post study, Hootsuite, SocialCal), weighted to reels because the one
@@ -363,6 +363,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
 | Dec 14 | 4 | Reel | Cena | Widget (resumo do mês) | "Antes do Natal: o que entrou, o que saiu e o que sobrou." | backyard churrasqueira at dusk, smoke, orange glow; jade/clean | built 2026-12-09 postiz:cmxg24y98001fuw7rvccouegg |
+| Dec 14 | 5 | Reel | No app | Privacidade (offline) | "Réveillon no sítio, sem sinal: os R$ 84 do mercadinho entram no app mesmo offline." | real footage (Início) + farmhouse veranda at night, hammock and a white plastic chair under a bare bulb, moths, hard flash, pale mint; clean/menta | queued |
 | Dec 21 | 1 | Reel | Cena | Projeção | "Presente, ceia e roupa nova no cartão: a conta chega depois do Natal." | neighbourhood street with string lights at night, heat haze, green and red; editorial/noite | queued |
 | Dec 21 | 2 | Carousel | Qual fatura? | Fechamento | "Compra de 24 de dezembro: em qual fatura ela cai?" | a gift in plain kraft paper on black, hard flash | queued |
 | Dec 21 | 3 | Reel | Placar | Parcelas por cartão | "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." | white clothes on a hanger by an open window, moonlight, cool blue; bold/laranja | queued |
@@ -370,34 +371,42 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Dec 28 | 2 | Carousel | Conta de padaria | Projeção | "Janeiro: IPVA, IPTU, material escolar e a fatura do Natal. Monta o mês antes." | stationery shop shelves, plain notebooks in primary colours | queued |
 | Dec 28 | 3 | Reel | No app | Projeção 12 meses (Premium) | "Seu 2027 já tem parcelas marcadas. Veja quais." | real footage (Projeção Futura) + beach kiosk at sunrise on Jan 1, chairs stacked, pink + green; clean/jade | queued |
 | Dec 28 | 4 | Reel | Placar | Fatura comprometida | "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." | neighbourhood gym at dawn, dumbbells, green rubber floor; bold/laranja | queued |
+| Dec 28 | 5 | Reel | Cena | vs planilha | "Meta de 2027: planilha de gastos. Uma compra em 10x vira 10 linhas pra copiar." | kitchen table after the virada, a blank spiral notebook, a pen and a leftover plastic cup, hard flash, orange; editorial/noite | queued |
 | Jan 4 | 1 | Reel | Placar | Fatura comprometida | "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." | garage at night, car under a green cover, flash; bold/vermelho | queued |
 | Jan 4 | 2 | Carousel | Conta de padaria | Parcelas por cartão | "Material escolar em 5x: some com as parcelas que já estão rodando." | new school backpack on a bed, coloured pencils, saturated morning light | queued |
 | Jan 4 | 3 | Reel | Cena | Fatura alta (blog guide) | "A fatura de janeiro veio alta? Primeiro passo: não pagar só o mínimo." | building stairwell at night, fluorescent tube, green-painted walls; editorial/noite | queued |
 | Jan 4 | 4 | Reel | Cena | Comprovante | "Paguei a matrícula. Compartilhei o comprovante. Lançamento pronto." | school gate in the morning, closed, yellow wall; jade/clean | queued |
+| Jan 4 | 5 | Reel | No app | Teste (7 dias de Premium) | "Ventilador novo em 5x no calor de janeiro? Cadastra a 1ª parcela e libera 7 dias de Premium, sem cobrança." | real footage (nova parcela) + a new standing fan still wrapped in plastic on a tiled apartment floor at night, hard flash, pale mint; clean/menta | queued |
 | Jan 11 | 1 | Reel | Fantasma | Parcelamento da fatura | "Parcelou a fatura de dezembro? Ela virou mais uma parcela nas próximas." | self-service laundry at night, round windows, cyan and orange; bold/laranja | queued |
 | Jan 11 | 2 | Carousel | Qual fatura? | Fechamento (melhor dia de compra) | "O melhor dia de compra do seu cartão é o dia depois do fechamento." | pastel stall at a street fair, oil sizzling, yellow light | queued |
 | Jan 11 | 3 | Reel | Placar | Parcelas por cartão | "Férias de janeiro: R$ 2.100 em 6x. R$ 350 em seis faturas seguidas." | folded beach umbrella at golden hour, sand, teal sea; bold/verde | queued |
 | Jan 11 | 4 | Reel | No app | Privacidade | "Sem cadastro, sem CPF, sem conectar o banco: abre e lança." | real footage (Início) + barbershop closed at night, one chair under a lamp, green tiles; clean/menta | queued |
+| Jan 11 | 5 | Reel | Cena | Feito para o Brasil (vale-refeição) | "Vale-refeição de R$ 600 acabou antes do fim do mês? O resto dos almoços foi pro crédito." | comida-a-quilo restaurant after closing, stacked steel trays and plastic chairs, hard flash, warm orange; editorial/noite | queued |
 | Jan 18 | 1 | Reel | Cena | Contas fixas / assinaturas | "Três testes grátis das férias viraram três assinaturas." | pousada room, ceiling fan, mosquito net, warm lamp; editorial/noite | queued |
 | Jan 18 | 2 | Carousel | Conta de padaria | Reserva (blog guide) | "Vive de parcelas? A reserva começa com o que sobra depois delas." | empty glass jar on a window sill with plant cuttings, green morning light | queued |
 | Jan 18 | 3 | Reel | Placar | Parcelas por cartão | "Lista de material: R$ 640 em 4x. Mais R$ 160 em cada uma das próximas 4 faturas." | stationery shop at night, shutter half down, fluorescent spill, orange; bold/laranja | queued |
 | Jan 18 | 4 | Reel | Cena | Vários cartões (Premium: ilimitados) | "Três cartões, três fechamentos, um lugar só." | three blank cards fanned on dark green tiles, flash; jade/clean | queued |
+| Jan 18 | 5 | Reel | Fantasma | Parcelas por cartão (quando cada parcelamento termina) | "Uniforme em 3x, tênis em 4x, mochila em 5x: cada um termina numa fatura diferente." | plain new school sneakers (no logo) and a folded blank uniform shirt on a wooden bench in a dark school corridor, hard flash, green; bold/verde | queued |
 | Jan 25 | 1 | Reel | Fantasma | Parcelas por cartão | "Carnaval começa dia 6. A fatura do Natal ainda não terminou." | costume workshop, sequins and glitter, purple-green flash (no faces); bold/vermelho | queued |
 | Jan 25 | 2 | Carousel | Conta de padaria | Projeção | "Abadá, viagem, bloco: monta o orçamento do Carnaval antes do Carnaval." | confetti and streamers on a pavement, hard flash, night | queued |
 | Jan 25 | 3 | Reel | Placar | Parcelas por cartão | "Abadá em 3x, passagem em 6x, hospedagem em 4x: o Carnaval vai até o meio do ano." | open suitcase on a bed with a costume and glitter, hot magenta; bold/laranja | queued |
 | Jan 25 | 4 | Reel | No app | Alertas (fechamento) | "Três dias antes do fechamento, o app avisa: segura essa compra?" | real footage (card detail) + moto-taxi stand at night, helmets, green neon; clean/jade | queued |
+| Jan 25 | 5 | Reel | Cena | Juros embutidos | "Abadá por R$ 480 à vista ou 4x de R$ 135 'sem juros'? Os R$ 60 de diferença são juros." | folded plain white abadás (blank, no print) in a clear plastic bag on a bus-stop bench at night, hard flash, sodium orange; editorial/noite | queued |
 | Feb 1 | 1 | Reel | Placar | Parcelas por cartão | "Carnaval: R$ 390 no bloco em 3x — mais R$ 130 em cada fatura." | styrofoam cooler on the street with ice, hard noon sun, saturated; bold/verde | queued |
 | Feb 1 | 2 | Carousel | Qual fatura? | Fechamento | "Gastos do Carnaval no crédito: em qual fatura eles caem?" | steep street of colourful houses at dawn, empty, confetti | queued |
 | Feb 1 | 3 | Reel | Cena | Registro rápido (PIX) | "PIX no bloco também é gasto: lança na hora, em 5 segundos." | drinks stall at a bloco at night (no faces), ice, LED string lights; editorial/noite | queued |
 | Feb 1 | 4 | Reel | Cena | Fim do parcelamento | "Uma parcela terminou? Ela sai da projeção sozinha." | clothes line with drying costumes, bright morning; jade/clean | queued |
+| Feb 1 | 5 | Reel | Fantasma | Limite | "Faltam dias pro Carnaval: do limite de R$ 2.000, R$ 1.350 já estão presos em parcelas." | surdo drums stacked in a garage before the bloco, hard flash, orange; bold/laranja | queued |
 | Feb 8 | 1 | Reel | Cena | Fatura comprometida | "Quarta-feira de Cinzas: hora de somar o Carnaval." (publish on/after Feb 10) | street after the bloco, wet confetti, grey-blue dawn + flash; editorial/noite | queued |
 | Feb 8 | 2 | Carousel | Conta de padaria | Projeção | "Pós-Carnaval: 4 passos pra ver o estrago na fatura, sem pânico." | glitter on green bathroom tiles, hard flash | queued |
 | Feb 8 | 3 | Reel | Placar | Fatura comprometida | "Carnaval somado: R$ 1.260 em parcelas que vão até o meio do ano." | corner bar closing, plastic chairs stacked, yellow light; bold/laranja | queued |
 | Feb 8 | 4 | Reel | No app | Relatórios e tendências (Premium) | "Fevereiro contra janeiro: pra onde foi o dinheiro?" | real footage (Início, categorias) + fruit stall at night, mangoes, deep green; clean/menta | queued |
+| Feb 8 | 5 | Reel | Cena | Feito para o Brasil (boleto) | "Boleto do IPTU de R$ 380 e a fatura do Carnaval no mesmo mês: um não espera o outro." | apartment-building mailboxes at night, plain blank envelopes sticking out, a strand of wet confetti on the floor, hard flash, jade green; clean/jade | queued |
 | Feb 15 | 1 | Reel | Fantasma | Projeção | "Parcela do Natal, das férias e do Carnaval: podem estar todas na fatura de março." | bus terminus at dawn, empty, cool light; bold/vermelho | queued |
 | Feb 15 | 2 | Carousel | Conta de padaria | Vários cartões (blog guide) | "Três cartões e nenhum controle? Dois testes pra saber se é demais." | wallet with blank cards on a yellow plastic table, flash | queued |
 | Feb 15 | 3 | Reel | Placar | Contas da casa (blog guide) | "Aluguel R$ 1.800, luz R$ 220, internet R$ 120: meio a meio dá R$ 1.070." | empty apartment on moving day, boxes, key in the door, warm evening; bold/verde | queued |
 | Feb 15 | 4 | Reel | Cena | Exportação CSV (Premium) | "Ainda ama planilha? O Premium exporta tudo em CSV." | home office at night under a green banker's lamp, blank papers; editorial/noite | queued |
+| Feb 15 | 5 | Reel | No app | Categorias personalizadas (Premium) | "R$ 620 do Carnaval sumiram em 'Outros'? No Premium, o Carnaval ganha categoria própria." | real footage (categorias) + blank paper slips sorted into piles with green rubber bands on a dark wooden table, hard flash, jade; clean/jade | queued |
 
 Plan totals: 70 posts — Oct 5, Nov 22, Dec 15, Jan 16, Feb 12 (by week-of
 month). Reels 51, carousels 19. Series: Placar 18, Cena 15, Fantasma 9,
@@ -417,12 +426,16 @@ No app 8 (all reels); Conta de padaria 14 (all carousels); Qual fatura? 6
 - The nightly job may swap a row only per a §7 verdict, and must log it in §8.
 - **Status** (spark#136): `queued` → `built <date> <postId>` (created,
   scheduled) → removed by `plan_prune.py` once the platform has published it.
-  The nightly job builds the first `queued` row whose week starts within 7
-  days, one row per night, and writes its status here.
+  The nightly job builds the first `queued` row whose week has started (Week
+  of <= today), one row per night, within §4's `Feed posts per week` over any
+  7 days (spark#255), and writes its status here.
 - Extend the plan by ~4 weeks when fewer than 4 weeks of `queued` rows remain
   (next: from the week of Feb 22, 2027 — Imposto de Renda season in March,
   Dia do Consumidor Mar 15, Páscoa Mar 28, Dia das Mães May 9 — re-check
   the dates), using a calendar hooks table; log it in §8.
+- Every planned week holds §4's `Feed posts per week` rows (fewer only where
+  §4's ramp sets a lower week), in §4's format mix; extend with that many rows
+  per week.
 
 ## 7. 7-day review procedure
 
