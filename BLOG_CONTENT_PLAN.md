@@ -62,6 +62,7 @@ automatically; per-post clicks are tracked in Umami as
 | 45 | `anotar-gastos-no-papel` | anotar gastos no papel | Bottom | ✅ 2026-11-19 |
 | 47 | `separar-pix-do-trabalho-da-casa` | separar pix do trabalho da casa | Mid | ✅ 2026-11-26 |
 | 48 | `conta-de-luz-alta-orcamento` | conta de luz alta orçamento | Mid | ✅ 2026-12-03 |
+| 49 | `parcelar-assinatura-no-cartao` | parcelar assinatura no cartão | Mid | ✅ 2026-12-10 |
 
 > Note: three posts were generated on 2026-07-17 while validating the automated
 > pipeline. To avoid a same-day flood on the blog, only the last (#16) was kept
@@ -137,11 +138,21 @@ automatically; per-post clicks are tracked in Umami as
 > cadence note: no app-comparison post since #41 (2026-10-22); the next
 > bottom-funnel row should prefer an app comparison if the theme allows.
 
+> Keyword check 2026-12-10 for `parcelar assinatura no cartão`: page 1 was
+> merchant-side help docs (Crunchyroll Help, Clickmax, Vindi, iugu, Memberfy,
+> Edunext, Conta Azul, Protrole) on how to configure installment billing, no
+> Nubank/Serasa/InfoMoney exact-match page, so the consumer angle stayed
+> (Backlog #45, published as #49). Topic via the brief's fallback: this week's
+> digest (10 feeds, all served from cache after live 404/429s) had a single
+> uncovered theme ("poupar", 1 post, below the 2-post minimum), so the
+> lowest-numbered Backlog row was used. Comparison cadence note: the theme did
+> not allow an app comparison; the next bottom-funnel row should prefer one.
+> Cover missing — ComfyUI rendered both seeds with an unwanted notebook.
+
 ## Backlog (validate keyword before writing)
 
 | # | Working title | Keyword idea | Funnel | Notes |
 |---|---------------|--------------|--------|-------|
-| 45 | Assinatura no cartão: como parcelar e quando vale a pena | parcelar assinatura no cartão | Mid | Ligação direta com parcelas-ocupam-limite; o anual parcelado trava o limite o ano todo |
 | 46 | Quanto custa ficar no streaming dois anos | streaming quanto custa 2 anos | Top | Custo acumulado de assinaturas ao longo de 2 anos, com auditoria de uso (topo de funil) |
 | 49 | Como ler o medidor de luz e conferir a fatura | como ler medidor de luz | Mid | Comparar a leitura do mostrador com o faturado e identificar leituras por estimativa; encadeia com o post de conta alta (#48) |
 | 50 | Parcelar a fatura no banco: quanto custa de verdade | parcelar fatura no banco | Mid | Rotativo vs. parcelamento da fatura: o que cada um cobra, quando cada um cabe, com números de exemplo (sem taxas reais) |

@@ -10,6 +10,7 @@ relatedSlugs:
   - "como-organizar-compras-parceladas"
   - "fechamento-da-fatura-como-funciona"
   - "limite-baixo-cartao-credito"
+  - "parcelar-assinatura-no-cartao"
 faq:
   - q: "Por que meu limite não volta quando pago a fatura?"
     a: >-

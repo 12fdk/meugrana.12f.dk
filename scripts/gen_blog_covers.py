@@ -158,6 +158,20 @@ SCENES = {
         "droplets sliding down the tiles, soft morning window light from the "
         "left, slight low angle, plain unmarked surfaces, no letters, no "
         "numbers, no stickers",
+    # not rendered yet — tried seeds: 777032 rejected (unwanted spiral
+    # notebook under the card, banned prop), 904631 rejected (wrong scene:
+    # notebook + pen, no speaker). Render with:
+    # python3 scripts/gen_blog_covers.py parcelar-assinatura-no-cartao
+    "parcelar-assinatura-no-cartao":
+        "a plain blank credit card in solid navy blue, showing only a small "
+        "chip, no embossing and no text, standing directly on the shelf "
+        "surface with its bottom edge resting on the shelf itself, leaning at "
+        "an angle against a small cylindrical smart speaker wrapped in plain "
+        "off-white fabric with no screen and no visible buttons, a small "
+        "green plant in a ceramic pot at the left end of the shelf, all on a "
+        "narrow white-painted wooden shelf, soft evening window light, "
+        "three-quarter angle, plain unmarked surfaces, no letters, no "
+        "numbers, no logos, no paper, no book, no notebook",
 }
 
 # Inline photos. Different scenes from the covers above.
