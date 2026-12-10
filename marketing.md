@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-09 (Dec 14 #4 built: cena-widget-resumo-mes Cena reel via Postiz, slot 2026-12-16T15:00Z; plan_prune postiz range fix; 5 §7 rows NO-DATA)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: Dec 14 #5 built: cena-offline-reveillon-sitio Cena reel via Postiz, slot 2026-12-10T15:00Z; 5 §7 rows NO-DATA; collect-metrics back online 12-09
 
 ## 1. What this is & how it's updated
 
@@ -697,6 +697,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-10 | 6b0eb58414e6d35009a0 "R$ 360 por fatura. Já tá marcado, e ainda nem chegou janeiro." (carousel, Conta de padaria) | IG r0/l0/c0/s0/sh0 · FB null · Umami 7d 0 ig/0 fb, 0 store taps | NO-DATA | re-run: metricsUpdatedAt still 2026-12-01T14:00Z (>24h); no verdict. Re-run next night (window 12-01 → 12-14) |
 | 2026-12-10 | 6b100535bbfd835981eb "Presente em 10x de R$ 150: março vai pesar." (reel, Fantasma) | IG r0/l0/c0/s0/sh0 · FB null · Umami 7d 0 ig/0 fb, 0 store taps | NO-DATA | re-run: metricsUpdatedAt still 2026-12-02T14:00Z (>24h); no verdict. Re-run next night (window 12-02 → 12-15) |
 | 2026-12-10 | 6b1153fa9d24c6f2d0e2 "Dois cartões, dois fechamentos: a fatura de cada um, lado a lado." (reel, Cena) | IG r0/l0/c0/s0/sh0 · FB null · Umami 7d 0 ig/0 fb, 0 store taps | NO-DATA | first review (published 12-03T11:46Z; the 7–13 day window opens 12-10T11:46Z): doc metrics all zero, metricsUpdatedAt 2026-12-03T12:00Z (>24h); no verdict possible. Re-run next night (window 12-03 → 12-16) |
+| 2026-12-10 | cmxhhusn2001quw7r7it2wbrf "Réveillon no sítio, sem sinal: os R$ 84 do mercadinho entram no app mesmo offline." (reel, Cena — built from the Dec 14 #5 No-app row; the real pt-BR footage is not on the spark, §9) | created ready via Postiz this run; slot 2026-12-10T15:00:00Z (Thu 12h BRT — first §4 window at or after "Next allowed feed post" 12:00Z; ~38h from last publish 12-08T20:29Z; Dec 14 week due since 12-07, 12-07/08/09 precedent built Dec 14 #1–#4) | BUILT | Dec 14 #5, built as Cena (no footage). Look: Cena · editorial/noite #ffa940 · varanda de sítio à noite, lâmpada nua, rede laranja-açafrão e cadeira de plástico branca, mariposas, flash direto sobre azul-negro · #ffa940 · music v1 (only free variant in the last 6 reels: v3/v0/v5/v4/v4/v2). 5 fresh stills + 1 LTX clip (5 s trimmed to 3.0 s; 6 frames checked, no drift). 19.0 s render, all 13 checks PASS (-14.2 LUFS, -1.5 dBTP, limiter 1.4 dB). Claims verbatim (Privacidade row). Math 52+32=84, 2×42=84, all "exemplo". IG 576 chars + 5 hashtags, FB 443 + 3. Gate 1 + Claude review PASS (round 1). |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
