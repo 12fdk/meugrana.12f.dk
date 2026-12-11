@@ -3,12 +3,14 @@ title: "Limite baixo no cartão de crédito: o que fazer"
 description: "Entenda por que seu limite de cartão de crédito pode estar baixo e o que fazer: como monitorar o uso e quando pedir um aumento sem repetir erros comuns."
 keyword: "limite baixo cartão crédito"
 publishDate: 2026-08-13
+updatedDate: 2026-12-11
 tags: ["cartão de crédito", "limite", "crédito"]
 relatedSlugs:
   - "parcelas-ocupam-limite-do-cartao"
   - "quantos-cartoes-de-credito-ter"
   - "fatura-do-cartao-veio-alta-o-que-fazer"
   - "quando-pedir-aumento-de-limite-do-cartao"
+  - "fechamento-da-fatura-como-funciona"
 faq:
   - q: "Por que meu limite não aumenta mesmo pagando em dia?"
     a: >-
@@ -66,7 +68,7 @@ O banco usa um modelo automático, mas alguns dos fatores que ele pesa são dire
 
 **4. Tempo de relação com o banco.** Bancos tendem a aumentar limites de clientes antigos sem problemas de pagamento. Se você tem cartão há menos de 6 meses, é natural que o banco seja cauteloso. **Paciência é um fator — quanto mais tempo sem problemas, mais o banco confia.**
 
-**5. Score de crédito.** Não é um número único: é um ponteiro para sua reputação nos bancos de prevenção (Serasa, SPC, CENPROT). Um score em queda pode fazer o banco travar o limite. Um score estável e crescente, não necessariamente — alguns bancos não cruzam score com aumento de limite automaticamente. Cada instituição tem sua política.
+**5. Score de crédito.** Não é um número único: cada birô de crédito (Serasa, Boa Vista, SPC Brasil, Quod) calcula o seu. Um score em queda pode fazer o banco travar o limite. Um score estável e crescente, não necessariamente — alguns bancos não cruzam score com aumento de limite automaticamente. Cada instituição tem sua política.
 
 ## Exemplo prático: o caso do Rafael
 
@@ -94,7 +96,7 @@ Aqui estão as ações práticas, ordenadas por impacto:
 
 **4. Construa histórico.** Se você tem menos de 1 ano de cartão, o melhor que pode fazer é usar com responsabilidade e esperar. Bancos incrementam limites com base em padrões de comportamento de longo prazo. 6 meses é o mínimo que a maioria leva para considerar seriamente.
 
-**5. Peça aumento de limite — mas nos momentos certos.** Se você tem histórico recente de pagamentos em dia e sua renda melhorou, faça o pedido. Alguns bancos permitem pelo app; outros exigem ligação ou documento de renda. **Faça o pedido após pelo menos 6 meses sem atrasos e quando o limite atual estiver entre 40–60% usado.** Pedir quando o limite está cheio (90%+) pode ser interpretado como desespero.
+**5. Peça aumento de limite — mas nos momentos certos.** Se você tem histórico recente de pagamentos em dia e sua renda melhorou, faça o pedido. Alguns bancos permitem pelo app; outros exigem ligação ou documento de renda. **Faça o pedido após pelo menos 6 meses sem atrasos e quando o limite atual estiver entre 40–60% usado.** Pedir quando o limite está cheio (90%+) pode ser interpretado como desespero. O passo a passo, com checklist, está no guia de [quando pedir aumento de limite do cartão](/blog/quando-pedir-aumento-de-limite-do-cartao.html).
 
 **6. Considere um segundo cartão como complemento, não como solução.** Um segundo cartão dá mais crédito total, mas não aumenta o limite do primeiro. Se o primeiro tem R$ 1.500 e você abre um segundo com R$ 2.000, seu crédito total sobe para R$ 3.500 — mas ainda tem o limite baixo no primeiro. Às vezes, pedir aumento no existente + um segundo cartão é a combinação certa.
 
@@ -117,6 +119,8 @@ Comece agora: abra o app do seu cartão, verifique o uso atual em relação ao l
 
 Leia também:
 
+- [Quando pedir aumento de limite do cartão (e como se preparar)](/blog/quando-pedir-aumento-de-limite-do-cartao.html) — os sinais de que é a hora de pedir e o que fazer se o banco negar.
 - [Parcelas ocupam limite: por que pagar a fatura não libera espaço](/blog/parcelas-ocupam-limite-do-cartao.html) — entenda por que o limite que o app mostra não é o limite real.
+- [Fechamento da fatura do cartão: o que é e melhor dia de compra](/blog/fechamento-da-fatura-como-funciona.html) — em qual fatura cada compra cai e como ganhar prazo em compras grandes.
 - [Quantos cartões de crédito ter (e como não se perder)](/blog/quantos-cartoes-de-credito-ter.html) — equilíbrio entre quantidade e qualidade.
 - [Fatura do cartão veio alta: o que fazer agora (e como evitar)](/blog/fatura-do-cartao-veio-alta-o-que-fazer.html) — quando o limite baixo encontra uma fatura grande.

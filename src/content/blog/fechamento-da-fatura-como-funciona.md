@@ -1,10 +1,11 @@
 ---
-title: "Como funciona o fechamento da fatura do cartão"
-description: "Entenda como funciona o fechamento da fatura do cartão, a diferença para o vencimento e como usar o melhor dia de compra a seu favor — com exemplo prático."
+title: "Fechamento da fatura do cartão: o que é e melhor dia de compra"
+description: "Fechamento da fatura é o dia em que o banco encerra as compras do mês. Veja quando a fatura fecha, a diferença para o vencimento e o melhor dia de compra."
 keyword: "fechamento da fatura"
 publishDate: 2026-07-16
+updatedDate: 2026-12-11
 tags: ["cartão de crédito", "fatura", "fechamento"]
-relatedSlugs: ["fatura-do-cartao-veio-alta-o-que-fazer", "como-organizar-compras-parceladas", "parcelas-ocupam-limite-do-cartao"]
+relatedSlugs: ["fatura-do-cartao-veio-alta-o-que-fazer", "como-organizar-compras-parceladas", "parcelas-ocupam-limite-do-cartao", "limite-baixo-cartao-credito", "quando-pedir-aumento-de-limite-do-cartao"]
 faq:
   - q: "Qual a diferença entre fechamento e vencimento da fatura?"
     a: >-
@@ -15,10 +16,11 @@ faq:
       fatura seguinte.
   - q: "O que acontece se eu comprar no dia do fechamento?"
     a: >-
-      Depende do horário em que o banco processa o fechamento, e isso varia
-      entre emissores — a compra pode entrar na fatura que está fechando ou na
-      seguinte. Se a intenção é empurrar a cobrança para o próximo mês, o mais
-      seguro é comprar um ou dois dias depois do fechamento, não no dia exato.
+      Depende do banco. No Nubank, por exemplo, o próprio dia do fechamento já
+      é o "melhor dia de compra": o que você compra nesse dia entra na fatura
+      seguinte. Outros emissores indicam o dia seguinte ao fechamento. Antes de
+      uma compra grande, confira no app do cartão qual é o melhor dia de compra
+      do seu cartão.
   - q: "Posso mudar a data de fechamento do cartão?"
     a: >-
       A maioria dos bancos permite alterar a data de vencimento pelo app, e o
@@ -26,11 +28,30 @@ faq:
       pagamento da fatura com o dia em que o salário cai. Verifique no app do
       seu cartão, pois as regras e a frequência permitida de mudança variam de
       banco para banco.
+  - q: "Quantos dias antes do vencimento a fatura fecha?"
+    a: >-
+      Não existe um número único: cada banco define o intervalo entre o
+      fechamento e o vencimento. No Nubank, por exemplo, a fatura fecha sempre
+      7 dias corridos antes do vencimento. Nos outros cartões, o app do banco e
+      a própria fatura mostram as duas datas.
+  - q: "Qual é o melhor dia para comprar no cartão de crédito?"
+    a: >-
+      É o dia do fechamento ou o dia logo depois dele, conforme a regra do seu
+      banco. A compra feita nesse dia só entra na fatura seguinte, então você
+      ganha o prazo máximo até o pagamento. O valor da compra não muda: você só
+      ganha tempo para pagar.
+  - q: "Compra parcelada feita depois do fechamento cai quando?"
+    a: >-
+      A primeira parcela cai na fatura seguinte, e as outras parcelas caem uma
+      por fatura a partir dela. Então, comprar depois do fechamento empurra
+      para frente o mês da primeira parcela e também o mês da última.
 cover: "/images/blog/fechamento-da-fatura-como-funciona.jpg"
 coverAlt: "Foto: folha branca na parede com grade vazia e um dia circulado em vermelho, ao lado de um relógio sem números e um molho de chaves"
 ---
 
 Quase todo mundo sabe o dia do vencimento do cartão — afinal, é quando o dinheiro sai da conta. Mas pergunte a data do **fechamento da fatura** e a maioria das pessoas hesita. É uma pena, porque é o fechamento, e não o vencimento, que decide em qual mês cada compra vai ser cobrada.
+
+**Resposta rápida:** o fechamento da fatura é o dia em que o banco encerra o período de compras do cartão e calcula o valor a pagar. O que você compra até o fechamento entra na fatura atual; o que você compra depois só entra na fatura seguinte. O vencimento vem alguns dias depois do fechamento e é a data-limite para pagar. O intervalo entre as duas datas muda de banco para banco — no Nubank, por exemplo, a fatura fecha 7 dias antes do vencimento.
 
 Entender essa data destrava dois superpoderes práticos: prever com precisão o valor da próxima fatura e escolher o momento certo de uma compra grande para ganhar o máximo de prazo. Nenhum dos dois exige matemática — só saber como o ciclo funciona.
 
@@ -58,7 +79,7 @@ Duas consequências práticas:
 
 Não precisa adivinhar: as duas datas estão sempre disponíveis.
 
-- **No app do banco ou do cartão:** procure por "fechamento", "melhor dia de compra" ou os detalhes da fatura atual. A maioria dos apps mostra as duas datas com destaque.
+- **No app do banco ou do cartão:** procure por "fechamento", "melhor dia de compra" ou os detalhes da fatura atual. A maioria dos apps mostra as duas datas com destaque. Em muitos bancos, você também pode mudar a data de vencimento pelo app; o fechamento muda junto.
 - **Na própria fatura:** o PDF ou a fatura impressa sempre traz o período de compras coberto e a data de vencimento.
 - **Na central de atendimento:** se nada disso funcionar, um contato rápido resolve.
 
@@ -66,14 +87,14 @@ Anote as datas de cada cartão que você usa. É informação pequena que muda d
 
 ## O "melhor dia de compra"
 
-Muitos bancos exibem no app um "melhor dia de compra". A lógica é simples: **comprando logo depois do fechamento, você ganha o prazo máximo até o pagamento** — a compra passa quase um mês dentro da janela da próxima fatura e ainda tem os dias entre fechamento e vencimento. Dependendo das datas do seu cartão, isso pode chegar a cerca de 40 dias entre a compra e o dia de pagar por ela.
+Muitos bancos exibem no app um "melhor dia de compra". Em geral é o próprio dia do fechamento (é assim no Nubank) ou o dia logo depois dele, conforme o banco. A lógica é simples: **comprando logo depois do fechamento, você ganha o prazo máximo até o pagamento** — a compra passa quase um mês dentro da janela da próxima fatura e ainda tem os dias entre fechamento e vencimento. Dependendo das datas do seu cartão, isso pode chegar a cerca de 40 dias entre a compra e o dia de pagar por ela.
 
 Dois avisos honestos sobre esse truque:
 
 - **Não é dinheiro grátis.** A conta chega do mesmo jeito; você só escolhe quando. O prazo extra ajuda quem está organizando o fluxo do mês — não quem está gastando mais do que ganha.
 - **Não vale a pena atrasar uma compra necessária** só para "cair no melhor dia". O ganho é de prazo, não de valor.
 
-O melhor dia de compra brilha mesmo em compras grandes e planejadas: uma geladeira, uma passagem, o material escolar. Nesses casos, escolher a data certa dá semanas extras para acomodar o gasto no orçamento.
+O melhor dia de compra brilha mesmo em compras grandes e planejadas: uma geladeira, uma passagem, o material escolar. Nesses casos, escolher a data certa dá semanas extras para acomodar o gasto no orçamento. Só lembre que o limite não segue o calendário da fatura: a compra ocupa o limite no dia em que é aprovada. Se o seu limite já está apertado, veja [o que fazer quando o limite do cartão está baixo](/blog/limite-baixo-cartao-credito.html).
 
 ## Um exemplo com datas
 
@@ -90,7 +111,7 @@ A mesma compra, com dois dias de diferença, muda de fatura — e o prazo para p
 
 Com parcelamento, a regra é a mesma — ela só se repete a cada mês. A **primeira parcela** cai na primeira fatura que fechar depois da compra: comprou depois do fechamento, a primeira parcela só chega na fatura seguinte. As demais parcelas caem uma por fatura dali em diante.
 
-No exemplo acima, se os R$ 900 fossem parcelados em 3× de R$ 300 no dia 26 de julho, as parcelas cairiam nas faturas com vencimento em setembro, outubro e novembro. Ou seja: o dia da compra define o mês em que o compromisso começa **e** o mês em que termina.
+No exemplo acima, se os R$ 900 fossem parcelados em 3× de R$ 300 no dia 26 de julho, as parcelas cairiam nas faturas com vencimento em setembro, outubro e novembro. Ou seja: o dia da compra define o mês em que o compromisso começa **e** o mês em que termina. E, enquanto as parcelas correm, o valor que falta pagar continua reservado no limite — é por isso que [as parcelas ocupam o limite mesmo depois de você pagar a fatura](/blog/parcelas-ocupam-limite-do-cartao.html).
 
 É aqui que o fechamento se conecta com a organização das parcelas: quem tem vários parcelamentos ativos precisa saber em qual fatura cada um começa e acaba — o processo completo está no guia de [como organizar compras parceladas](/blog/como-organizar-compras-parceladas.html). Um app como o [MeuGrana](https://apps.apple.com/app/id6759177555?ct=blog-fechamento-da-fatura-como-funciona&pt=127521693&mt=8) automatiza essa parte: você registra a compra parcelada uma vez (manualmente, sem conectar conta bancária) e ele projeta em quais meses cada parcela cai, cartão por cartão — grátis, offline e com os dados guardados no próprio aparelho.
 
