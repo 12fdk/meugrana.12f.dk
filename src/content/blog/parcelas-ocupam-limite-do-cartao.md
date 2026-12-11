@@ -10,6 +10,7 @@ relatedSlugs:
   - "como-organizar-compras-parceladas"
   - "fechamento-da-fatura-como-funciona"
   - "limite-baixo-cartao-credito"
+  - "quando-pedir-aumento-de-limite-do-cartao"
   - "parcelar-assinatura-no-cartao"
 faq:
   - q: "Por que meu limite não volta quando pago a fatura?"
@@ -120,4 +121,6 @@ Leia também:
 
 - [Quanto da fatura está comprometida com parcelas](/blog/quanto-da-fatura-esta-comprometida.html) — o cálculo que mostra quanto da fatura já nasce com compromisso futuro.
 - [Como organizar compras parceladas](/blog/como-organizar-compras-parceladas.html) — estratégias para não perder o controle de cada parcelamento.
-- [Fechamento da fatura: como funciona](/blog/fechamento-da-fatura-como-funciona.html) — a diferença entre fechar e vencer, e como isso muda o timing de tudo.
+- [Fechamento da fatura do cartão: o que é e melhor dia de compra](/blog/fechamento-da-fatura-como-funciona.html) — a diferença entre fechar e vencer, e como isso muda o timing de tudo.
+- [Limite baixo no cartão de crédito: o que fazer](/blog/limite-baixo-cartao-credito.html) — por que o limite fica baixo e como fazer ele subir.
+- [Quando pedir aumento de limite do cartão](/blog/quando-pedir-aumento-de-limite-do-cartao.html) — os sinais de que é a hora de pedir.
