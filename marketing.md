@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-11 — no post due (Dec 21 week starts 12-21, 10 days out); 5 §7 NO-DATA re-runs (6b0abded window closed); plan_prune Postiz fix, removed Dec 14 #5 row
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-14 — Dec 21 #1 pulled early and built: dec-21-1 Cena reel (Projeção) via Postiz cmxn6rkvt0008uw9906uupw46, slot 2026-12-14T15:00Z; no §7 verdicts due
 
 ## 1. What this is & how it's updated
 
@@ -703,6 +703,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-11 | 6b100535bbfd835981eb "Presente em 10x de R$ 150: março vai pesar." (reel, Fantasma) | IG r0/l0/c0/s0/sh0 · FB null · Umami 7d 0 ig/0 fb, 0 store taps | NO-DATA | re-run: metricsUpdatedAt still 2026-12-02T14:00Z (>24h); no verdict. Re-run next night (window 12-02 → 12-15).
 | 2026-12-11 | 6b1153fa9d24c6f2d0e2 "Dois cartões, dois fechamentos: a fatura de cada um, lado a lado." (reel, Cena) | IG r0/l0/c0/s0/sh0 · FB null · Umami 7d 0 ig/0 fb, 0 store taps | NO-DATA | re-run: metricsUpdatedAt still 2026-12-03T12:00Z (>24h); no verdict. Re-run next night (window 12-03 → 12-16). All 5 in-window posts carry only their publish-time metrics: collect-metrics (back online 12-09) has not touched this batch since publish.
 | 2026-12-11 | — (pipeline) | plan_prune.py had been silently keeping every `built … postiz:` row since the 2026-12-07 Postiz image: its Postiz lookup used calendar month views (display=month), which the current image answers 400 to, so published rows were never pruned (Dec 14 #5 sat in §6 although Postiz published it 12-10T15:00Z). Fixed postiz_states() to use startDate/endDate ranges (90d back / 60d forward, per the marketing-post CLI) with the month views as 400-fallback. Re-ran: removed the Dec 14 #5 row (cmxhhusn2001quw7r7it2wbrf, PUBLISHED). Dec 14 #4 row (cmxg24y98001fuw7rvccouegg) still QUEUE for 12-16 — kept. | FIX | plan_prune.py updated; tonight removed 1 row. No post due tonight: first queued row is Dec 21 #1 (week of Dec 21, starts Mon 12-21, 10 days out — outside the 7-day window; §4 gates on the week having started). Next due night: 2026-12-14.
+| 2026-12-14 | cmxn6rkvt0008uw9906uupw46 "Presente, ceia e roupa nova: R$ 350 numa fatura só, depois do Natal." (reel, Cena) | created ready via Postiz, slot 2026-12-14T15:00Z, clean/jade #00a676, music v2, 5 fresh flash stills | BUILT | Dec 21 #1 pulled early (Dec 14 week fully built). Look: Cena · clean/jade · rua de bairro à noite, flash direto, lâmpadas verdes, bruma de calor · music v2. Hook = design fallback (78-char v1 WARN); scene-5 sub "Projeção das próximas faturas" (template refused 89-char claim sub; full claim verbatim in both captions). Funnel 7d 0 social/0 taps → product-focused. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
