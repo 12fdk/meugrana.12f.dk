@@ -363,7 +363,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
 | Dec 14 | 4 | Reel | Cena | Widget (resumo do mês) | "Antes do Natal: o que entrou, o que saiu e o que sobrou." | backyard churrasqueira at dusk, smoke, orange glow; jade/clean | built 2026-12-09 postiz:cmxg24y98001fuw7rvccouegg |
-| Dec 21 | 1 | Reel | Cena | Projeção | "Presente, ceia e roupa nova no cartão: a conta chega depois do Natal." | neighbourhood street with string lights at night, heat haze, green and red; editorial/noite | queued |
+| Dec 21 | 1 | Reel | Cena | Projeção | "Presente, ceia e roupa nova no cartão: a conta chega depois do Natal." | neighbourhood street with string lights at night, heat haze, green and red; editorial/noite | built 2026-12-14 postiz:cmxn6rkvt0008uw9906uupw46 |
 | Dec 21 | 2 | Carousel | Qual fatura? | Fechamento | "Compra de 24 de dezembro: em qual fatura ela cai?" | a gift in plain kraft paper on black, hard flash | queued |
 | Dec 21 | 3 | Reel | Placar | Parcelas por cartão | "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." | white clothes on a hanger by an open window, moonlight, cool blue; bold/laranja | queued |
 | Dec 28 | 1 | Reel | Fantasma | Parcelas por cartão | "Ano novo, fatura velha: o que de 2026 ainda está em janeiro." | table after réveillon: lentils, grapes, a pomegranate, flash on dark; bold/verde | queued |
