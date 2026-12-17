@@ -158,6 +158,15 @@ SCENES = {
         "droplets sliding down the tiles, soft morning window light from the "
         "left, slight low angle, plain unmarked surfaces, no letters, no "
         "numbers, no stickers",
+    # seed: 777033 — three ceramic bowls, descending sizes, clean render
+    # (777034 rejected: bowls came out equal-sized, lost the 50/30/20 read)
+    "regra-50-30-20":
+        "three plain glazed ceramic bowls standing side by side on a bright "
+        "white marble kitchen counter, the bowls in solid colors and descending "
+        "size from left to right: a large terracotta bowl, a medium sage-green "
+        "bowl and a small cream bowl, all empty with plain unmarked surfaces, "
+        "morning window light from the left, shallow depth of field, no food, "
+        "no paper, no notebook, no letters, no numbers",
     # not rendered yet — tried seeds: 777032 rejected (unwanted spiral
     # notebook under the card, banned prop), 904631 rejected (wrong scene:
     # notebook + pen, no speaker). Render with:

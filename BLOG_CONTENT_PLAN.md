@@ -63,6 +63,7 @@ automatically; per-post clicks are tracked in Umami as
 | 47 | `separar-pix-do-trabalho-da-casa` | separar pix do trabalho da casa | Mid | ✅ 2026-11-26 |
 | 48 | `conta-de-luz-alta-orcamento` | conta de luz alta orçamento | Mid | ✅ 2026-12-03 |
 | 49 | `parcelar-assinatura-no-cartao` | parcelar assinatura no cartão | Mid | ✅ 2026-12-10 |
+| 51 | `regra-50-30-20` | regra 50/30/20 | Top | ✅ 2026-12-17 |
 
 > Note: three posts were generated on 2026-07-17 while validating the automated
 > pipeline. To avoid a same-day flood on the blog, only the last (#16) was kept
@@ -148,6 +149,17 @@ automatically; per-post clicks are tracked in Umami as
 > lowest-numbered Backlog row was used. Comparison cadence note: the theme did
 > not allow an app comparison; the next bottom-funnel row should prefer one.
 > Cover missing — ComfyUI rendered both seeds with an unwanted notebook.
+
+> Keyword check 2026-12-17 for `regra 50/30/20`: page 1 was Nubank, InfoMoney,
+> Estadão (Fortune), Britannica, CNN Brasil, Banco BMG plus smaller sites
+> (gastao.ia.br, therosapp.com) — mixed results, no all-Nubank/Serasa/InfoMoney
+> exact-match page, so the budget angle stayed (new keyword, no Backlog row;
+> published as #51). Topic from this week's Reddit theme "Quanto guardar por
+> mês e como começar a poupar" [poupar] (2 posts), verbatim title "A regra
+> 50/30/20 ajudou a parar de me perguntar 'posso gastar isso?' todo dia".
+> Comparison cadence note: no app-comparison post since #41 (2026-10-22); the
+> theme did not allow an app comparison, so the next bottom-funnel row should
+> prefer one.
 
 ## Backlog (validate keyword before writing)
 
