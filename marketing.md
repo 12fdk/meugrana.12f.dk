@@ -362,7 +362,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Dec 28 | 1 | Reel | Fantasma | Parcelas por cartão | "Ano novo, fatura velha: o que de 2026 ainda está em janeiro." | table after réveillon: lentils, grapes, a pomegranate, flash on dark; bold/verde | queued |
+| Dec 28 | 1 | Reel | Fantasma | Parcelas por cartão | "Ano novo, fatura velha: o que de 2026 ainda está em janeiro." | table after réveillon: lentils, grapes, a pomegranate, flash on dark; bold/verde | built 2026-12-21 postiz:cmxx7583d000duw8tq1eviqe7 dec-28-1 |
 | Dec 28 | 2 | Carousel | Conta de padaria | Projeção | "Janeiro: IPVA, IPTU, material escolar e a fatura do Natal. Monta o mês antes." | stationery shop shelves, plain notebooks in primary colours | queued |
 | Dec 28 | 3 | Reel | No app | Projeção 12 meses (Premium) | "Seu 2027 já tem parcelas marcadas. Veja quais." | real footage (Projeção Futura) + beach kiosk at sunrise on Jan 1, chairs stacked, pink + green; clean/jade | queued |
 | Dec 28 | 4 | Reel | Placar | Fatura comprometida | "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." | neighbourhood gym at dawn, dumbbells, green rubber floor; bold/laranja | queued |
