@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-21 (dec-28-1 built: 100% typographic 9-slide carousel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-22 (dec-28-2 built: 6-slide flat-illustration carousel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
 
 ## 1. What this is & how it's updated
 
@@ -705,6 +705,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-17 | cmxrh03xa0015uw99kvbki0mt "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." (reel, Placar) | ready via Postiz, slot 2026-12-17T15:00Z (Thu — non-preferred day, noted; first window slot at/after next-allowed). Row dec-21-3 pulled early per Week-of<=today+7 (Natal-week ramp 3, 1st of 3). Look: Placar · bold/laranja #ffa940 · quarto à noite, janela aberta, roupas brancas num cabide laranja, flash direto sobre breu azul-escuro com luar frio · music v5 (trade-off: oldest of the last 6 reels variants; v4 older but slow — Placar uses fast 1/5/0/3). Cabide laranja puts the accent in-frame; blue-hour mood kept subtle vs 12-02 praia. 3 fresh flash stills (mg-social-20261217-A/B/C) + 3 ffmpeg plates, 15.0s render PASS (true-peak -0.8 dBTP WARN, limiter 1.1 dB); 6×250=1.500 ✓; CTA verbatim; IG 706/FB 467. Funnel 7d 0 social/0 taps → product-focused. Claude design 20261217-1207; review round 1 FAIL (bookkeeping only), re-reviewed. |
 | 2026-12-21 | cmxx7583d000duw8tq1eviqe7 "Virou o ano, mas a parcela não virou junto." (carousel-tipo, Fantasma) | created ready via Postiz, slot 2026-12-21T15:00Z | BUILT | dec-28-1 pulled early per Week-of<=today+7. EXPLORE MODE: carrossel 100% tipográfico — 9 slides de texto, zero foto, humor de virada de ano, conta que desce (390→240→100). Look: carrossel tipográfico · 9 slides de texto · fundo #004d38, texto #e5f2ee, accent #ffa940 · sem música. Funnel 7d 0 social/0 taps → product-focused (claims verbatim). Gate 1 PASS r1; Claude design 20261221-1220. |
 | 2026-12-22 | cmxn6rkvt0008uw9906uupw46 "Presente, ceia e roupa nova: R$ 350 numa fatura só, depois do Natal." (reel, Cena) | IG r2/l0/c0/s0/sh0 · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig/0 fb, 0 store taps | HOLD | none — reach 2, eng 0; keep series, no change |
+| 2026-12-22 | cmxylwusn000quw8tprbtz0u4 "Janeiro 2027: R$ 855 num mês só." (carousel, Conta de padaria) | created ready via Postiz, slot 2026-12-22T15:00Z | BUILT | dec28-2 pulled early (Week-of<=today+7). EXPLORE: primeira ilustração flat de dia da conta; carrossel 6 slides (2 ilustrações amarelo #ffd23f/azul #4aa8ff + 4 texto); exemplo 420+95+160+180=855, 4x160=640, 5x180=900. Funnel 0 social → product-focused (claims verbatim). Gate 1 PASS r1; Claude PASS r1; img B re-render (style drift). |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
