@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-22 (dec-28-2 built: 6-slide flat-illustration carousel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-23 (dec28-3 built: claymation reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
 
 ## 1. What this is & how it's updated
 
@@ -715,6 +715,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-22 | cmxn6rkvt0008uw9906uupw46 "Presente, ceia e roupa nova: R$ 350 numa fatura só, depois do Natal." (reel, Cena) | IG r2/l0/c0/s0/sh0 · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig/0 fb, 0 store taps | HOLD | none — reach 2, eng 0; keep series, no change |
 | 2026-12-22 | cmxylwusn000quw8tprbtz0u4 "Janeiro 2027: R$ 855 num mês só." (carousel, Conta de padaria) | created ready via Postiz, slot 2026-12-22T15:00Z | BUILT | dec28-2 pulled early (Week-of<=today+7). EXPLORE: primeira ilustração flat de dia da conta; carrossel 6 slides (2 ilustrações amarelo #ffd23f/azul #4aa8ff + 4 texto); exemplo 420+95+160+180=855, 4x160=640, 5x180=900. Funnel 0 social → product-focused (claims verbatim). Gate 1 PASS r1; Claude PASS r1; img B re-render (style drift). |
 | 2026-12-23 | cmxomexhq000juw997h065754 "Presente de R$ 500 comprado no dia 24 de dezembro, em 4x de R$ 125. Em qual fatura ele cai?" (carousel, Qual fatura?) | IG r0/l0/c0/s0/sh0/sh0 · FB r0/l0/c0/s0/sh0 (impressões 0, cliques 0) · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: carrossel Qual fatura? com foto flash em ponto de ônibus; não bateu a mediana (reach 0 vs mediana 1). Ações §7 desligadas em EXPLORE. |
+| 2026-12-23 | cmy018srb0004uwduuqffc59p "Seu 2027 já tem parcelas marcadas. Veja quais." (reel, Cena/massinha) | created ready via Postiz, slot 2026-12-23T15:00Z (Wed, preferred) | BUILT | dec28-3 (No app/Projeção 12 meses) built as EXPLORE experiment: primeira animação de massinha stop-motion — parcelas viram blocos de argila empilhando; bold/verde #00a676, music v4 (slot livre). Footage real não está no spark (§9), então a linha não pôde ser "No app". Cenário exato 150+200=350. Gate 1 PASS r1; Claude PASS r1; 2 audio WARN no render (peak/limiter no limite do template). |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
