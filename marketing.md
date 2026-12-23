@@ -362,8 +362,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Dec 28 | 2 | Carousel | Conta de padaria | Projeção | "Janeiro: IPVA, IPTU, material escolar e a fatura do Natal. Monta o mês antes." | stationery shop shelves, plain notebooks in primary colours | built 2026-12-22 postiz:cmxylwusn000quw8tprbtz0u4 |
-| Dec 28 | 3 | Reel | No app | Projeção 12 meses (Premium) | "Seu 2027 já tem parcelas marcadas. Veja quais." | real footage (Projeção Futura) + beach kiosk at sunrise on Jan 1, chairs stacked, pink + green; clean/jade | queued |
+| Dec 28 | 3 | Reel | No app | Projeção 12 meses (Premium) | "Seu 2027 já tem parcelas marcadas. Veja quais." | real footage (Projeção Futura) + beach kiosk at sunrise on Jan 1, chairs stacked, pink + green; clean/jade | built 2026-12-23 postiz:cmy018srb0004uwduuqffc59p |
 | Dec 28 | 4 | Reel | Placar | Fatura comprometida | "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." | neighbourhood gym at dawn, dumbbells, green rubber floor; bold/laranja | queued |
 | Dec 28 | 5 | Reel | Cena | vs planilha | "Meta de 2027: planilha de gastos. Uma compra em 10x vira 10 linhas pra copiar." | kitchen table after the virada, a blank spiral notebook, a pen and a leftover plastic cup, hard flash, orange; editorial/noite | queued |
 | Jan 4 | 1 | Reel | Placar | Fatura comprometida | "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." | garage at night, car under a green cover, flash; bold/vermelho | queued |
@@ -471,6 +470,15 @@ No app 8 (all reels); Conta de padaria 14 (all carousels); Qual fatura? 6
    ```
 
 ## 8. Learnings log
+
+<!-- what-works: 2026-12-23 -->
+- Sample is 4 posts, 7-day window, all reach ≤2: nothing has proven itself yet. Read the rest as weak hints, not rules.
+- Video leans ahead: median reach 2 (n=3) vs 0 for the one carousel (n=1). Two reels reached 2, one hit 0; the carousel sample is too small to judge the format.
+- Timing hint only: the 21h Copenhagen post reached 2 (n=1); the three 16h posts reached 0. Worth testing again, not a slot rule.
+- No look or series separates yet: both reels that reached 2 were Cena, but another Cena reel got 0, and the lone Qual fatura? photo-flash carousel got 0.
+- No social-attributed landings or store taps in 7 days, and no comments, saves or shares anywhere. Reach 0–2 gives no download signal.
+- EXPLORE MODE is on: typographic carousel dec-28-1 and flat-illustration carousel dec-28-2 are not judged yet. Keep varying formats and looks until they have data.
+<!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
 
@@ -706,6 +714,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-21 | cmxx7583d000duw8tq1eviqe7 "Virou o ano, mas a parcela não virou junto." (carousel-tipo, Fantasma) | created ready via Postiz, slot 2026-12-21T15:00Z | BUILT | dec-28-1 pulled early per Week-of<=today+7. EXPLORE MODE: carrossel 100% tipográfico — 9 slides de texto, zero foto, humor de virada de ano, conta que desce (390→240→100). Look: carrossel tipográfico · 9 slides de texto · fundo #004d38, texto #e5f2ee, accent #ffa940 · sem música. Funnel 7d 0 social/0 taps → product-focused (claims verbatim). Gate 1 PASS r1; Claude design 20261221-1220. |
 | 2026-12-22 | cmxn6rkvt0008uw9906uupw46 "Presente, ceia e roupa nova: R$ 350 numa fatura só, depois do Natal." (reel, Cena) | IG r2/l0/c0/s0/sh0 · FB r0/l0/c0/s0/sh0 · Umami 7d 0 ig/0 fb, 0 store taps | HOLD | none — reach 2, eng 0; keep series, no change |
 | 2026-12-22 | cmxylwusn000quw8tprbtz0u4 "Janeiro 2027: R$ 855 num mês só." (carousel, Conta de padaria) | created ready via Postiz, slot 2026-12-22T15:00Z | BUILT | dec28-2 pulled early (Week-of<=today+7). EXPLORE: primeira ilustração flat de dia da conta; carrossel 6 slides (2 ilustrações amarelo #ffd23f/azul #4aa8ff + 4 texto); exemplo 420+95+160+180=855, 4x160=640, 5x180=900. Funnel 0 social → product-focused (claims verbatim). Gate 1 PASS r1; Claude PASS r1; img B re-render (style drift). |
+| 2026-12-23 | cmxomexhq000juw997h065754 "Presente de R$ 500 comprado no dia 24 de dezembro, em 4x de R$ 125. Em qual fatura ele cai?" (carousel, Qual fatura?) | IG r0/l0/c0/s0/sh0/sh0 · FB r0/l0/c0/s0/sh0 (impressões 0, cliques 0) · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: carrossel Qual fatura? com foto flash em ponto de ônibus; não bateu a mediana (reach 0 vs mediana 1). Ações §7 desligadas em EXPLORE. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
