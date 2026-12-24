@@ -64,6 +64,7 @@ automatically; per-post clicks are tracked in Umami as
 | 48 | `conta-de-luz-alta-orcamento` | conta de luz alta orçamento | Mid | ✅ 2026-12-03 |
 | 49 | `parcelar-assinatura-no-cartao` | parcelar assinatura no cartão | Mid | ✅ 2026-12-10 |
 | 51 | `regra-50-30-20` | regra 50/30/20 | Top | ✅ 2026-12-17 |
+| 52 | `como-ler-medidor-de-luz` | como ler medidor de luz | Mid | ✅ 2026-12-24 |
 
 > Note: three posts were generated on 2026-07-17 while validating the automated
 > pipeline. To avoid a same-day flood on the blog, only the last (#16) was kept
@@ -161,12 +162,21 @@ automatically; per-post clicks are tracked in Umami as
 > theme did not allow an app comparison, so the next bottom-funnel row should
 > prefer one.
 
+> Keyword check 2026-12-24 for `como ler medidor de luz`: page 1 was consumer-
+> rights and utility explainers (Idec, Neoenergia, CentralWatt, Orbis, FarollBR)
+> on how to read a meter, no Nubank/Serasa/InfoMoney exact-match page, so the
+> how-to plus invoice-check and estimated-reading angle stayed (Backlog #49,
+> published as #52). Reddit digest stale: every feed served from the 2026-12-17
+> cache after live 500/301s and it claimed "every theme is already covered",
+> which was not trusted, so the topic came from the Backlog after SERP
+> validation. Cover missing — ComfyUI rendered both seeds (777034, 777035) with
+> pseudo-text on the meter panel and an unwanted mug/plant/table foreground.
+
 ## Backlog (validate keyword before writing)
 
 | # | Working title | Keyword idea | Funnel | Notes |
 |---|---------------|--------------|--------|-------|
 | 46 | Quanto custa ficar no streaming dois anos | streaming quanto custa 2 anos | Top | Custo acumulado de assinaturas ao longo de 2 anos, com auditoria de uso (topo de funil) |
-| 49 | Como ler o medidor de luz e conferir a fatura | como ler medidor de luz | Mid | Comparar a leitura do mostrador com o faturado e identificar leituras por estimativa; encadeia com o post de conta alta (#48) |
 | 50 | Parcelar a fatura no banco: quanto custa de verdade | parcelar fatura no banco | Mid | Rotativo vs. parcelamento da fatura: o que cada um cobra, quando cada um cabe, com números de exemplo (sem taxas reais) |
 
 ## Per-post checklist

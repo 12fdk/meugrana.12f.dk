@@ -4,7 +4,7 @@ description: "A conta de luz subiu e apertou o orçamento? Confira o consumo em 
 keyword: "conta de luz alta orçamento"
 publishDate: 2026-12-03
 tags: ["orçamento", "gastos fixos", "energia"]
-relatedSlugs: ["anotar-gastos-no-papel", "orcamento-com-renda-variavel", "dividir-contas-casa-casal"]
+relatedSlugs: ["anotar-gastos-no-papel", "orcamento-com-renda-variavel", "dividir-contas-casa-casal", "como-ler-medidor-de-luz"]
 faq:
   - q: "A conta de luz vem alta por causa da bandeira tarifária?"
     a: >-

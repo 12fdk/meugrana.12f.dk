@@ -9,6 +9,7 @@ relatedSlugs:
   - "planilha-de-gastos-mensais-alternativa"
   - "como-evitar-compras-por-impulso"
   - "anotar-gastos-no-papel"
+  - "como-ler-medidor-de-luz"
 faq:
   - q: "Anotar gastos no celular realmente funciona?"
     a: >-

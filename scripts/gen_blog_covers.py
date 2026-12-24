@@ -181,6 +181,19 @@ SCENES = {
         "narrow white-painted wooden shelf, soft evening window light, "
         "three-quarter angle, plain unmarked surfaces, no letters, no "
         "numbers, no logos, no paper, no book, no notebook",
+    # not rendered yet — tried seeds: 777034 rejected (pseudo-text on the meter
+    # panel, mug/plant/table in the foreground, lopsided), 777035 rejected (same
+    # defects). Render with:
+    # python3 scripts/gen_blog_covers.py como-ler-medidor-de-luz
+    "como-ler-medidor-de-luz":
+        "an open gray metal utility meter box mounted on a rough bare concrete "
+        "wall, inside it a digital electricity meter whose display screen is "
+        "completely dark and turned off, thick black cables entering from "
+        "below through a conduit pipe, strong direct late-afternoon sunlight "
+        "casting hard shadows of the open door on the wall, nothing else in "
+        "the frame, no foreground objects, no plants, no mug, no table, no "
+        "floor, straight-on angle, plain unmarked surfaces, no letters, no "
+        "numbers, no stickers",
 }
 
 # Inline photos. Different scenes from the covers above.
