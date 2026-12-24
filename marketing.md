@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-23 (dec28-3 built: claymation reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-24 (dec28-4 built: pixel-art Placar reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
 
 ## 1. What this is & how it's updated
 
@@ -716,6 +716,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-23 | cmxomexhq000juw997h065754 "Presente de R$ 500 comprado no dia 24 de dezembro, em 4x de R$ 125. Em qual fatura ele cai?" (carousel, Qual fatura?) | IG r0/l0/c0/s0/sh0/sh0 · FB r0/l0/c0/s0/sh0 (impressões 0, cliques 0) · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: carrossel Qual fatura? com foto flash em ponto de ônibus; não bateu a mediana (reach 0 vs mediana 1). Ações §7 desligadas em EXPLORE. |
 | 2026-12-23 | cmy018srb0004uwduuqffc59p "Seu 2027 já tem parcelas marcadas. Veja quais." (reel, Cena/massinha) | created ready via Postiz, slot 2026-12-23T15:00Z (Wed, preferred) | BUILT | dec28-3 (No app/Projeção 12 meses) built as EXPLORE experiment: primeira animação de massinha stop-motion — parcelas viram blocos de argila empilhando; bold/verde #00a676, music v4 (slot livre). Footage real não está no spark (§9), então a linha não pôde ser "No app". Cenário exato 150+200=350. Gate 1 PASS r1; Claude PASS r1; 2 audio WARN no render (peak/limiter no limite do template). |
 | 2026-12-16 | cmxg24y98001fuw7rvccouegg "Antes do Natal: o que entrou, o que saiu e o que sobrou." (reel, Cena) | IG r0/l0/c0/s0/sh0 · FB plays0/react0/eng0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Cena clean/jade churrasqueira de quintal ao entardecer, brasa laranja; abaixo da mediana (reach 0). Ações §7 desligadas em EXPLORE. |
+| 2026-12-24 | cmy1hctel0002uwaffv87qavj "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." (reel, Placar) | created ready via Postiz, slot 2026-12-24T15:00Z | BUILT | dec28-4 EXPLORE: primeira ilustração pixel art 16-bit — placar de arcade (240→534→734) em academia ao amanhecer; bold/laranja (skin streak ok, §5 suspenso), music v0 (c-major 120). Conta 4x60+3x98+2x100; total sempre "em parcelas, nas próximas faturas". Gate 1 PASS r1; Claude PASS r1. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
