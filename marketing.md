@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-25 (§7 review row for dec-21-3 logged)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-25 (dec28-5 built: chalk-on-blackboard Cena reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
 
 ## 1. What this is & how it's updated
 
@@ -717,6 +717,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-16 | cmxg24y98001fuw7rvccouegg "Antes do Natal: o que entrou, o que saiu e o que sobrou." (reel, Cena) | IG r0/l0/c0/s0/sh0 · FB plays0/react0/eng0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Cena clean/jade churrasqueira de quintal ao entardecer, brasa laranja; abaixo da mediana (reach 0). Ações §7 desligadas em EXPLORE. |
 | 2026-12-24 | cmy1hctel0002uwaffv87qavj "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." (reel, Placar) | created ready via Postiz, slot 2026-12-24T15:00Z | BUILT | dec28-4 EXPLORE: primeira ilustração pixel art 16-bit — placar de arcade (240→534→734) em academia ao amanhecer; bold/laranja (skin streak ok, §5 suspenso), music v0 (c-major 120). Conta 4x60+3x98+2x100; total sempre "em parcelas, nas próximas faturas". Gate 1 PASS r1; Claude PASS r1. |
 | 2026-12-17 | cmxrh03xa0015uw99kvbki0mt "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." (reel-placar, video, dec-21-3) | IG r0/l0/c0/s0/sh0 · FB plays 0/reactions 0/eng 0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Placar Réveillon, quarto noturno com luar frio, bold/laranja, music v? — reach 0, não bateu a mediana dos revisados. Ações §7 desligadas em EXPLORE. |
+| 2026-12-25 | cmy2w76zq000buwafr68or0x7 "Meta de 2027: planilha de gastos." (reel-chalk, Cena) | created ready via Postiz, slot 2026-12-25T15:00Z | BUILT | dec28-5 EXPLORE: primeira Cena em giz sobre quadro-negro (verde-ardósia, 3 stills novos + 2 crops de B, grid de 10 linhas); clean/menta #e5f2ee, music v1 (livre nas últimas 6). Cenário 10xR$120=1.200. Claims verbatim §5. Gate 1 PASS r1; Claude PASS r1 (2 minors, 1 corrigido). Funnel 7d 0 social/0 taps → product-focused. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
