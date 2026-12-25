@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-24 (dec28-4 built: pixel-art Placar reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-25 (§7 review row for dec-21-3 logged)
 
 ## 1. What this is & how it's updated
 
@@ -362,8 +362,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Dec 28 | 4 | Reel | Placar | Fatura comprometida | "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." | neighbourhood gym at dawn, dumbbells, green rubber floor; bold/laranja | built 2026-12-24 postiz:cmy1hctel0002uwaffv87qavj |
-| Dec 28 | 5 | Reel | Cena | vs planilha | "Meta de 2027: planilha de gastos. Uma compra em 10x vira 10 linhas pra copiar." | kitchen table after the virada, a blank spiral notebook, a pen and a leftover plastic cup, hard flash, orange; editorial/noite | queued |
+| Dec 28 | 5 | Reel | Cena | vs planilha | "Meta de 2027: planilha de gastos. Uma compra em 10x vira 10 linhas pra copiar." | kitchen table after the virada, a blank spiral notebook, a pen and a leftover plastic cup, hard flash, orange; editorial/noite | built 2026-12-25 postiz:cmy2w76zq000buwafr68or0x7 |
 | Jan 4 | 1 | Reel | Placar | Fatura comprometida | "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." | garage at night, car under a green cover, flash; bold/vermelho | queued |
 | Jan 4 | 2 | Carousel | Conta de padaria | Parcelas por cartão | "Material escolar em 5x: some com as parcelas que já estão rodando." | new school backpack on a bed, coloured pencils, saturated morning light | queued |
 | Jan 4 | 3 | Reel | Cena | Fatura alta (blog guide) | "A fatura de janeiro veio alta? Primeiro passo: não pagar só o mínimo." | building stairwell at night, fluorescent tube, green-painted walls; editorial/noite | queued |
@@ -717,6 +716,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-23 | cmy018srb0004uwduuqffc59p "Seu 2027 já tem parcelas marcadas. Veja quais." (reel, Cena/massinha) | created ready via Postiz, slot 2026-12-23T15:00Z (Wed, preferred) | BUILT | dec28-3 (No app/Projeção 12 meses) built as EXPLORE experiment: primeira animação de massinha stop-motion — parcelas viram blocos de argila empilhando; bold/verde #00a676, music v4 (slot livre). Footage real não está no spark (§9), então a linha não pôde ser "No app". Cenário exato 150+200=350. Gate 1 PASS r1; Claude PASS r1; 2 audio WARN no render (peak/limiter no limite do template). |
 | 2026-12-16 | cmxg24y98001fuw7rvccouegg "Antes do Natal: o que entrou, o que saiu e o que sobrou." (reel, Cena) | IG r0/l0/c0/s0/sh0 · FB plays0/react0/eng0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Cena clean/jade churrasqueira de quintal ao entardecer, brasa laranja; abaixo da mediana (reach 0). Ações §7 desligadas em EXPLORE. |
 | 2026-12-24 | cmy1hctel0002uwaffv87qavj "Meta de 2027: fechar o mês sem susto. Começa somando as parcelas: R$ 734." (reel, Placar) | created ready via Postiz, slot 2026-12-24T15:00Z | BUILT | dec28-4 EXPLORE: primeira ilustração pixel art 16-bit — placar de arcade (240→534→734) em academia ao amanhecer; bold/laranja (skin streak ok, §5 suspenso), music v0 (c-major 120). Conta 4x60+3x98+2x100; total sempre "em parcelas, nas próximas faturas". Gate 1 PASS r1; Claude PASS r1. |
+| 2026-12-17 | cmxrh03xa0015uw99kvbki0mt "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." (reel-placar, video, dec-21-3) | IG r0/l0/c0/s0/sh0 · FB plays 0/reactions 0/eng 0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Placar Réveillon, quarto noturno com luar frio, bold/laranja, music v? — reach 0, não bateu a mediana dos revisados. Ações §7 desligadas em EXPLORE. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
