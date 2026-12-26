@@ -362,7 +362,6 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Dec 28 | 5 | Reel | Cena | vs planilha | "Meta de 2027: planilha de gastos. Uma compra em 10x vira 10 linhas pra copiar." | kitchen table after the virada, a blank spiral notebook, a pen and a leftover plastic cup, hard flash, orange; editorial/noite | built 2026-12-25 postiz:cmy2w76zq000buwafr68or0x7 |
 | Jan 4 | 1 | Reel | Placar | Fatura comprometida | "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." | garage at night, car under a green cover, flash; bold/vermelho | queued |
 | Jan 4 | 2 | Carousel | Conta de padaria | Parcelas por cartão | "Material escolar em 5x: some com as parcelas que já estão rodando." | new school backpack on a bed, coloured pencils, saturated morning light | queued |
 | Jan 4 | 3 | Reel | Cena | Fatura alta (blog guide) | "A fatura de janeiro veio alta? Primeiro passo: não pagar só o mínimo." | building stairwell at night, fluorescent tube, green-painted walls; editorial/noite | queued |
