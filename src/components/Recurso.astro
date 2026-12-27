@@ -1,0 +1,24 @@
+---
+// First block of an app page: text and App Store badge beside a screenshot.
+import { APP_STORE_BADGE_URL, appStoreCampaignUrl } from "../consts";
+interface Props { captura: 1 | 2 | 3 | 4 | 5; alt: string; origem: string }
+const { captura, alt, origem } = Astro.props;
+---
+
+<div class="recurso">
+  <div>
+    <slot />
+    <a
+      href={appStoreCampaignUrl(origem)}
+      class="app-store-badge"
+      aria-label="Baixar na App Store"
+      data-umami-event="app-store-click"
+      data-umami-event-placement={`${origem}-topo`}
+    >
+      <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" width="162" height="54" />
+    </a>
+  </div>
+  <div class="phone-frame">
+    <img src={`/images/screenshots/pt-BR/screenshot-${captura}.webp`} alt={alt} width="320" height="695" fetchpriority="high" />
+  </div>
+</div>

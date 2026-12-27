@@ -1,0 +1,66 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { taxaEmbutida, taxaAnual } from "../../lib/calc";
+import { porcento, reais } from "../../lib/formato";
+import { resAvista } from "../../lib/resultado";
+
+const descontos = [3, 5, 10, 15];
+const vezes = [3, 6, 10, 12];
+const faq = [
+  { q: "É melhor pagar à vista ou parcelado?", a: "Pague à vista quando o desconto for maior do que o seu dinheiro renderia durante o parcelamento, e quando pagar não esvaziar sua reserva. Parcele sem juros quando o preço for o mesmo e a parcela couber com folga nas próximas faturas." },
+  { q: "Sem juros com desconto à vista tem juros?", a: "Na prática, sim. Se existe um preço menor à vista, a diferença é o custo de parcelar. A calculadora transforma essa diferença em uma taxa por mês." },
+  { q: "A loja pode cobrar preço diferente à vista?", a: "Pode. A Lei 13.455/2017 permite preços diferentes conforme o prazo e a forma de pagamento. A loja precisa informar o desconto em lugar visível." },
+  { q: "Que rendimento devo usar na calculadora?", a: "Use o rendimento líquido por mês do lugar onde o dinheiro ficaria, como a poupança ou um CDB com liquidez diária. Se o dinheiro ficaria parado na conta, coloque zero." },
+];
+---
+
+<Pagina slug="a-vista-ou-parcelado" faq={faq} cta={{ titulo: "Decidiu parcelar? Acompanhe até a última parcela", texto: "O MeuGrana soma a nova compra às que você já tem e mostra como ficam as próximas faturas." }}>
+  <p slot="intro">Todo desconto à vista esconde uma taxa de juros no preço parcelado. Digite os dois preços para ver essa taxa e saber qual opção sai mais barata.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="a-vista-ou-parcelado">
+      <Campo id="avista" rotulo="Preço à vista" antes="R$" valor="900,00" />
+      <Campo id="parcela" rotulo="Valor de cada parcela" antes="R$" valor="100,00" />
+      <Campo id="vezes" rotulo="Número de parcelas" depois="vezes" valor="10" inteiro />
+      <Campo id="rende" rotulo="Quanto seu dinheiro rende" depois="% ao mês" valor="0,8" opcional dica="Rendimento líquido onde o dinheiro ficaria guardado. Se ficaria parado, use 0." />
+    </form>
+    <Fatura html={resAvista(900, 100, 10, 0.8)} />
+  </div>
+
+  <h2>Que juros existem por trás de cada desconto</h2>
+  <p>Cada célula mostra a taxa mensal embutida quando a loja oferece o desconto à vista ou o preço cheio “sem juros”.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Desconto à vista</th>{vezes.map((n) => <th>em {n}x</th>)}</tr></thead>
+      <tbody>{descontos.map((d) => <tr><td>{d}%</td>{vezes.map((n) => <td>{porcento(taxaEmbutida(100 - d, 100 / n, n))} ao mês</td>)}</tr>)}</tbody>
+    </table>
+  </div>
+  <p>Um desconto de 10% contra 10 parcelas equivale a {porcento(taxaEmbutida(90, 10, 10))} ao mês, ou {porcento(taxaAnual(taxaEmbutida(90, 10, 10)), 1)} ao ano. Quanto menor o número de parcelas, mais alta é a taxa para o mesmo desconto.</p>
+
+  <h2>Como a conta é feita</h2>
+  <p>A calculadora procura a taxa mensal que faz as parcelas, trazidas para hoje, valerem o mesmo que o preço à vista. Ela considera a primeira parcela um mês depois da compra.</p>
+  <p>No exemplo inicial, você paga {reais(900)} hoje ou {reais(1000)} em 10 vezes. A diferença é de R$ 100, mas você também fica com o dinheiro por mais tempo. Por isso o resultado usa o rendimento que você informou.</p>
+
+  <h2>Três perguntas antes de escolher</h2>
+  <ul>
+    <li><strong>O preço à vista é mesmo o menor?</strong> Pergunte pelo desconto no PIX. Muitas lojas só informam quando você pede.</li>
+    <li><strong>Pagar à vista zera sua reserva?</strong> Se zerar, um imprevisto pode levar você ao rotativo, que custa muito mais do que o desconto.</li>
+    <li><strong>As próximas faturas têm espaço?</strong> Some a parcela às que já existem no <a href="/simulador-de-fatura/">simulador de fatura</a>.</li>
+  </ul>
+  <p>A regra dos preços diferentes está na <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm" rel="noopener">Lei 13.455/2017</a>.</p>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { resAvista } from "../../lib/resultado";
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  iniciar(() => {
+    const avista = lerCampo(el("avista"), { min: 1 });
+    const parcela = lerCampo(el("parcela"), { min: 0.01 });
+    const n = lerCampo(el("vezes"), { min: 1, max: 120, inteiro: true });
+    const rende = lerCampo(el("rende"), { max: 20 });
+    return avista === null || parcela === null || n === null || rende === null ? null : resAvista(avista, parcela, n, rende);
+  });
+</script>

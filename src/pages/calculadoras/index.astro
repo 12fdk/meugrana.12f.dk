@@ -1,0 +1,75 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Navbar from "../../components/Navbar.astro";
+import Footer from "../../components/Footer.astro";
+import AppCta from "../../components/AppCta.astro";
+import { SITE, WEBSITE_ID, ORG_ID } from "../../consts";
+import { calculadoras, HUB_URL, paginasApp, paginaUrl } from "../../data/paginas";
+
+const title = "Calculadoras de cartão, parcelas e salário grátis";
+const description =
+  "Calculadoras gratuitas para o dia a dia no Brasil: parcelas, juros do rotativo, à vista ou parcelado, melhor dia de compra, fatura futura e salário líquido.";
+const canonical = `${SITE}${HUB_URL}`;
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": canonical,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: "pt-BR",
+      isPartOf: { "@id": WEBSITE_ID },
+      publisher: { "@id": ORG_ID },
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: calculadoras.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.h1, url: `${SITE}${paginaUrl(p.slug)}` })),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Calculadoras", item: canonical },
+      ],
+    },
+  ],
+};
+---
+
+<Layout title={title} description={description} canonical={canonical}>
+  <Fragment slot="head">
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={`${SITE}/images/og-image.jpg`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="MeuGrana" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  </Fragment>
+  <Navbar root />
+  <main class="pagina">
+    <div class="pagina-largura">
+      <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Início</a><span aria-hidden="true"> / </span><span aria-current="page">Calculadoras</span>
+      </nav>
+      <h1>Calculadoras de cartão, parcelas e salário</h1>
+      <div class="pagina-intro">
+        <p>Faça a conta antes de comprar, parcelar ou atrasar. As calculadoras são gratuitas, não pedem cadastro e não guardam o que você digita.</p>
+      </div>
+      <ul class="lista-paginas">
+        {calculadoras.map((p) => <li><a href={paginaUrl(p.slug)}>{p.h1}</a><p>{p.description}</p></li>)}
+      </ul>
+      <AppCta titulo="Uma conta para cada compra, ou um app para todas" texto="O MeuGrana guarda suas parcelas e atualiza as próximas faturas sozinho." origem="pagina-calculadoras" />
+      <h2>O que o MeuGrana faz no iPhone</h2>
+      <ul class="lista-paginas">
+        {paginasApp.map((p) => <li><a href={paginaUrl(p.slug)}>{p.h1}</a><p>{p.description}</p></li>)}
+      </ul>
+    </div>
+  </main>
+  <Footer root />
+  <script is:inline src="/js/main.js" defer></script>
+</Layout>

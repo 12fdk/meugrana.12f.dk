@@ -1,0 +1,40 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Recurso from "../../components/Recurso.astro";
+
+const faq = [
+  { q: "O app precisa da senha ou do número do cartão?", a: "Não. Você dá um nome ao cartão e informa o limite, o fechamento e o vencimento. O MeuGrana não pede número do cartão, código de segurança nem senha do banco." },
+  { q: "Funciona com cartão de qualquer banco?", a: "Funciona. Como os lançamentos são manuais, não importa o banco nem a bandeira. Vale também para cartão de loja que tenha fatura mensal." },
+  { q: "O app mostra o limite disponível?", a: "Mostra, a partir do limite e dos gastos que você cadastrou. O número oficial continua sendo o do banco, que conhece todas as compras feitas no cartão." },
+  { q: "Dá para pagar a fatura pelo MeuGrana?", a: "Não. O MeuGrana organiza e avisa. O pagamento é feito no aplicativo do seu banco." },
+];
+---
+
+<Pagina slug="controle-de-cartao-de-credito" faq={faq} cta={{ titulo: "Coloque todos os cartões na mesma tela", texto: "Cada um com o seu limite, o seu fechamento e a sua fatura projetada." }}>
+  <p slot="intro">Quem tem mais de um cartão lida com datas, limites e faturas em aplicativos diferentes. O MeuGrana reúne essas informações no iPhone, sem entrar na sua conta do banco.</p>
+
+  <Recurso slot="ferramenta" captura={4} alt="Tela de cartões do MeuGrana, com fatura e limite de cada cartão de crédito" origem="pagina-controle-de-cartao-de-credito">
+    <ul>
+      <li><strong>Fatura de cada cartão</strong>, com gastos à vista e parcelas somados.</li>
+      <li><strong>Limite usado e disponível</strong>, calculado pelo que você lançou.</li>
+      <li><strong>Datas de fechamento e vencimento</strong> de todos os cartões.</li>
+      <li><strong>Próximas faturas</strong> com as parcelas já contadas.</li>
+    </ul>
+  </Recurso>
+
+  <h2>O que controlar em cada cartão</h2>
+  <p>Quatro números bastam para um cartão não surpreender:</p>
+  <ol>
+    <li><strong>Quanto a fatura atual já soma.</strong> Conferir uma vez por semana evita o susto do fechamento.</li>
+    <li><strong>Quanto da próxima já está comprometido.</strong> São as parcelas que você assumiu antes.</li>
+    <li><strong>Quanto do limite está livre.</strong> Uma compra parcelada ocupa o valor total, não só a primeira parcela. O blog explica <a href="/blog/parcelas-ocupam-limite-do-cartao.html">por que parcelas ocupam o limite</a>.</li>
+    <li><strong>Em que dia ele fecha.</strong> É o que define o <a href="/melhor-dia-de-compra-do-cartao/">melhor dia de compra</a>.</li>
+  </ol>
+
+  <h2>Por que o lançamento é manual</h2>
+  <p>O MeuGrana não usa Open Finance. Você registra a compra em segundos, na hora em que ela acontece. A vantagem é não entregar acesso à sua conta. O custo é ter que lançar.</p>
+  <p>Para ir mais rápido, compartilhe a foto, o PDF ou o texto do comprovante com o app. Ele lê o valor e o nome da loja no próprio iPhone, e você só confere.</p>
+
+  <h2>Quando outro app serve melhor</h2>
+  <p>Se você quer que todas as compras apareçam sem digitar nada, escolha um app com conexão bancária. O comparativo entre <a href="/blog/mobills-ou-organizze-qual-escolher.html">Mobills e Organizze</a> ajuda nessa escolha.</p>
+</Pagina>

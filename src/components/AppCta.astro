@@ -1,0 +1,36 @@
+---
+// App Store block for landing pages. Phones get the badge; on a computer the
+// QR code opens the App Store on the iPhone (most desktop visitors cannot
+// install from the page they are reading).
+import { APP_STORE_BADGE_URL, appStoreCampaignUrl } from "../consts";
+
+interface Props {
+  titulo: string;
+  texto: string;
+  /** App Store campaign and Umami placement. */
+  origem: string;
+}
+const { titulo, texto, origem } = Astro.props;
+---
+
+<aside class="app-cta">
+  <img src="/images/app-icon-200.webp" alt="" width="64" height="64" loading="lazy" />
+  <div class="app-cta-texto">
+    <h2>{titulo}</h2>
+    <p>{texto}</p>
+    <a
+      href={appStoreCampaignUrl(origem)}
+      class="app-store-badge"
+      aria-label="Baixar na App Store"
+      data-umami-event="app-store-click"
+      data-umami-event-placement={origem}
+    >
+      <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" width="162" height="54" loading="lazy" />
+    </a>
+    <p class="app-cta-nota">Grátis para começar, sem cadastro. Só para iPhone com iOS 17 ou superior.</p>
+  </div>
+  <figure class="app-cta-qr">
+    <img src="/images/qr-app-store.svg" alt="QR code que abre o MeuGrana na App Store" width="132" height="132" loading="lazy" />
+    <figcaption>Aponte a câmera do iPhone</figcaption>
+  </figure>
+</aside>

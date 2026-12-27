@@ -1,0 +1,69 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { cicloDaCompra } from "../../lib/calc";
+import { data } from "../../lib/formato";
+import { resMelhorDia } from "../../lib/resultado";
+
+const agora = new Date();
+const hoje = new Date(Date.UTC(agora.getUTCFullYear(), agora.getUTCMonth(), agora.getUTCDate()));
+const exemplos = ["2027-03-05", "2027-03-25", "2027-03-26", "2027-04-10"].map((x) => new Date(`${x}T00:00:00Z`));
+const faq = [
+  { q: "Qual é o melhor dia para comprar no cartão?", a: "O dia seguinte ao fechamento da fatura. A compra entra na fatura que acabou de abrir e só vence no mês seguinte, com prazo que pode chegar a cerca de 40 dias." },
+  { q: "Compra no dia do fechamento entra em qual fatura?", a: "Depende do banco. Alguns ainda colocam a compra na fatura que fecha naquele dia e outros já jogam para a próxima. Para ter certeza do prazo maior, compre no dia seguinte." },
+  { q: "Como descobrir o dia de fechamento do meu cartão?", a: "Olhe a fatura no aplicativo do banco. A data aparece como fechamento ou melhor dia de compra. Em geral, a fatura fecha de 5 a 10 dias antes do vencimento." },
+  { q: "Posso mudar o vencimento da fatura?", a: "A maioria dos bancos permite escolher outra data no aplicativo. Um vencimento logo depois do dia em que você recebe costuma facilitar o pagamento. A data de fechamento muda junto." },
+];
+---
+
+<Pagina slug="melhor-dia-de-compra-do-cartao" faq={faq} cta={{ titulo: "Receba o aviso antes de cada cartão fechar", texto: "Cadastre o fechamento e o vencimento uma vez. O MeuGrana avisa 3 dias antes do fechamento e de novo no dia do vencimento." }}>
+  <p slot="intro">O melhor dia de compra é o dia seguinte ao fechamento da fatura. Digite as datas do seu cartão para ver o dia certo e quanto tempo você ganha para pagar.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="melhor-dia">
+      <Campo id="fecha" rotulo="Dia do fechamento" antes="Dia" valor="25" inteiro />
+      <Campo id="vence" rotulo="Dia do vencimento" antes="Dia" valor="5" inteiro />
+      <div class="campo">
+        <label for="compra">Data da compra</label>
+        <div class="campo-caixa"><input id="compra" name="compra" type="date" value={hoje.toISOString().slice(0, 10)} required /></div>
+      </div>
+    </form>
+    <Fatura html={resMelhorDia(hoje, 25, 5)} />
+  </div>
+
+  <h2>Exemplo: cartão que fecha dia 25 e vence dia 5</h2>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Data da compra</th><th>Fatura vence em</th><th>Prazo</th></tr></thead>
+      <tbody>{exemplos.map((d) => { const r = cicloDaCompra(d, 25, 5); return <tr><td>{data(d)}</td><td>{data(r.vencimento)}</td><td>{r.diasParaPagar} dias</td></tr>; })}</tbody>
+    </table>
+  </div>
+  <p>Entre comprar em 25 e em 26 de março, o prazo salta de {cicloDaCompra(exemplos[1], 25, 5).diasParaPagar} para {cicloDaCompra(exemplos[2], 25, 5).diasParaPagar} dias. O preço é o mesmo. Só muda a fatura.</p>
+
+  <h2>Fechamento e vencimento são datas diferentes</h2>
+  <ul>
+    <li><strong>Fechamento:</strong> o banco encerra a lista de compras do mês. O que vier depois entra na próxima fatura.</li>
+    <li><strong>Vencimento:</strong> o último dia para pagar a fatura que já fechou.</li>
+  </ul>
+  <p>O guia sobre <a href="/blog/fechamento-da-fatura-como-funciona.html">como funciona o fechamento da fatura</a> traz mais detalhes.</p>
+
+  <h2>Quando o prazo maior atrapalha</h2>
+  <p>Comprar no melhor dia adia o pagamento, mas não diminui o valor. Se você tem dois cartões e usa sempre o que acabou de fechar, as duas faturas podem ficar cheias no mesmo mês. Antes de parcelar, confira no <a href="/simulador-de-fatura/">simulador de fatura</a> quanto do mês seguinte já está tomado.</p>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { resMelhorDia } from "../../lib/resultado";
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const compra = el("compra");
+  // The page is static: start from the visitor's own date, not the build date.
+  const h = new Date();
+  compra.valueAsDate = new Date(Date.UTC(h.getFullYear(), h.getMonth(), h.getDate()));
+  iniciar(() => {
+    const fecha = lerCampo(el("fecha"), { min: 1, max: 31, inteiro: true });
+    const vence = lerCampo(el("vence"), { min: 1, max: 31, inteiro: true });
+    const dia = compra.valueAsDate;
+    return fecha === null || vence === null || !dia ? null : resMelhorDia(dia, fecha, vence);
+  })();
+</script>

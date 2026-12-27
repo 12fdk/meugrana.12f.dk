@@ -1,0 +1,34 @@
+---
+// One labelled field of a calculator, with its unit, hint and error message.
+interface Props {
+  id: string;
+  rotulo: string;
+  valor: string;
+  antes?: string;
+  depois?: string;
+  dica?: string;
+  inteiro?: boolean;
+  opcional?: boolean;
+}
+const { id, rotulo, valor, antes, depois, dica, inteiro = false, opcional = false } = Astro.props;
+---
+
+<div class="campo">
+  <label for={id}>{rotulo}{opcional && <small> (opcional)</small>}</label>
+  <div class="campo-caixa">
+    {antes && <span aria-hidden="true">{antes}</span>}
+    <input
+      id={id}
+      name={id}
+      type="text"
+      inputmode={inteiro ? "numeric" : "decimal"}
+      autocomplete="off"
+      value={valor}
+      required={!opcional}
+      aria-describedby={`${dica ? `${id}-dica ` : ""}${id}-erro`}
+    />
+    {depois && <span aria-hidden="true">{depois}</span>}
+  </div>
+  {dica && <p class="campo-dica" id={`${id}-dica`} set:html={dica} />}
+  <p class="campo-erro" id={`${id}-erro`} role="alert"></p>
+</div>

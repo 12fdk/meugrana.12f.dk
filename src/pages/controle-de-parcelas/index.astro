@@ -1,0 +1,51 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Recurso from "../../components/Recurso.astro";
+import { PRICE_DISPLAY_PT } from "../../consts";
+
+const faq = [
+  { q: "Qual é o melhor app para controlar parcelas do cartão?", a: "Depende do que você precisa. Se quer o extrato importado do banco, procure um app com Open Finance. Se quer saber quanto das próximas faturas já está comprometido, sem dar acesso à sua conta, o MeuGrana foi feito para isso." },
+  { q: "Dá para controlar parcelas de vários cartões?", a: "Dá. Cada compra fica ligada a um cartão, com o fechamento e o vencimento dele. O plano grátis tem um limite de cartões e de parcelamentos ativos. O Premium tira os dois limites." },
+  { q: "Preciso marcar a parcela como paga todo mês?", a: "Não. As parcelas avançam sozinhas conforme os meses passam. Quando a última termina, a compra sai das próximas faturas." },
+  { q: "E se a compra tiver juros?", a: "Cadastre o total que você vai pagar de verdade, ou seja, a soma de todas as parcelas. Assim cada fatura fica com o valor certo." },
+  { q: "Tem versão para Android?", a: "Não. O MeuGrana funciona só no iPhone, com iOS 17 ou superior. No Android ou no computador, você pode usar o simulador de fatura deste site." },
+];
+---
+
+<Pagina slug="controle-de-parcelas" faq={faq} cta={{ titulo: "Cadastre a primeira parcela hoje", texto: "Ela libera 7 dias de Premium, sem cartão de crédito e sem cobrança no fim." }}>
+  <p slot="intro">Celular em 10 vezes, geladeira em 12, tênis em 3, cada um em um cartão. O MeuGrana junta tudo em uma lista e mostra quanto ainda falta pagar.</p>
+
+  <Recurso slot="ferramenta" captura={2} alt="Lista de compras parceladas no MeuGrana, com a parcela atual e o valor restante de cada uma" origem="pagina-controle-de-parcelas">
+    <ul>
+      <li><strong>Parcela atual e quantas faltam</strong> em cada compra, como “3 de 10”.</li>
+      <li><strong>Mês em que cada parcelamento acaba</strong>, para saber quando a fatura alivia.</li>
+      <li><strong>Total comprometido por cartão</strong> nas próximas faturas.</li>
+      <li><strong>Aviso de mês pesado</strong> quando várias parcelas se juntam.</li>
+    </ul>
+  </Recurso>
+
+  <h2>Como controlar as parcelas do cartão no app</h2>
+  <ol>
+    <li><strong>Cadastre a compra.</strong> Loja, valor e número de parcelas. O cartão é criado na mesma tela.</li>
+    <li><strong>Informe o fechamento do cartão.</strong> É essa data que decide em qual fatura a primeira parcela cai.</li>
+    <li><strong>Veja as próximas faturas.</strong> Cada parcela já aparece no mês certo.</li>
+  </ol>
+  <p>Comece pelas compras que ainda estão correndo. Você não precisa lançar o histórico antigo para a projeção funcionar.</p>
+
+  <h2>App, planilha ou aplicativo do banco?</h2>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>O que você precisa</th><th>MeuGrana</th><th>Planilha</th><th>App do banco</th></tr></thead>
+      <tbody>
+        <tr><td>Juntar cartões de bancos diferentes</td><td>Sim</td><td>Sim, à mão</td><td>Em geral, só os do banco</td></tr>
+        <tr><td>Parcelas avançam sozinhas</td><td>Sim</td><td>Só com fórmulas</td><td>Sim</td></tr>
+        <tr><td>Importar compras automaticamente</td><td>Não</td><td>Não</td><td>Sim</td></tr>
+        <tr><td>Funciona sem internet</td><td>Sim</td><td>Depende do programa</td><td>Em geral, não</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Se você tem um cartão só, o aplicativo do banco pode bastar. O MeuGrana ajuda mais quem espalha parcelas em dois ou mais cartões. Veja também o <a href="/blog/melhor-app-para-controlar-parcelas.html">comparativo de apps para controlar parcelas</a>.</p>
+
+  <h2>Quanto custa</h2>
+  <p>O app é grátis para baixar e usar. O plano grátis mostra a projeção das próximas faturas. O Premium libera cartões e parcelas ilimitados e a projeção completa de 12 meses por {PRICE_DISPLAY_PT}, em pagamento único.</p>
+</Pagina>

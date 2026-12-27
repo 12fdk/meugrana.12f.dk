@@ -1,0 +1,73 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { ANO_TABELAS, DEDUCAO_DEPENDENTE, DESCONTO_SIMPLIFICADO, FAIXAS_INSS, FAIXAS_IRRF, salarioLiquido } from "../../lib/calc";
+import { porcento, reais } from "../../lib/formato";
+import { resSalario } from "../../lib/resultado";
+
+const salarios = [1621, 2500, 3500, 5000, 6000, 7500, 10000];
+const faq = [
+  { q: "Como calcular o salário líquido?", a: "Comece pelo salário bruto. Tire o INSS, calculado por faixas, e depois o imposto de renda, calculado sobre o que sobra. Por fim, tire os outros descontos do holerite, como vale-transporte e plano de saúde." },
+  { q: "Quem ganha até R$ 5 mil paga imposto de renda?", a: "Não há desconto de imposto de renda na folha para salários de até R$ 5.000 por mês, por causa da Lei 15.270/2025. O INSS continua sendo descontado. Entre R$ 5.000,01 e R$ 7.350, o imposto é reduzido aos poucos." },
+  { q: "O vale-transporte entra na conta?", a: "Entra em outros descontos. A empresa pode descontar até 6% do salário básico pelo vale-transporte. Em um salário de R$ 3.000, são até R$ 180." },
+  { q: "O cálculo serve para PJ ou MEI?", a: "Não. A calculadora vale para trabalhadores com carteira assinada (CLT). MEI e PJ pagam contribuições e impostos por outras regras." },
+  { q: "Quando saem as tabelas de 2027?", a: "A tabela do INSS costuma ser publicada em janeiro, em portaria do governo federal. Enquanto a nova não sai, a calculadora usa a de 2026." },
+];
+---
+
+<Pagina slug="calculadora-salario-liquido" faq={faq} cta={{ titulo: "Saiba quanto do salário já tem destino", texto: "No MeuGrana você informa o salário bruto e o app desconta INSS e IRRF, soma o vale-refeição e mostra o que sobra depois das parcelas." }}>
+  <p slot="intro">Veja quanto do salário bruto cai na sua conta depois do INSS e do imposto de renda. A conta usa as tabelas oficiais de {ANO_TABELAS} para quem trabalha com carteira assinada.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="salario-liquido">
+      <Campo id="bruto" rotulo="Salário bruto por mês" antes="R$" valor="3.500,00" />
+      <Campo id="dependentes" rotulo="Dependentes no imposto de renda" valor="0" inteiro opcional />
+      <Campo id="outros" rotulo="Outros descontos" antes="R$" valor="0,00" opcional dica="Vale-transporte, plano de saúde, sindicato ou consignado." />
+    </form>
+    <Fatura html={resSalario(3500, 0, 0)} />
+  </div>
+
+  <h2>Salário líquido em {ANO_TABELAS}: valores prontos</h2>
+  <p>Sem dependentes e sem outros descontos.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Bruto</th><th>INSS</th><th>IRRF</th><th>Líquido</th></tr></thead>
+      <tbody>{salarios.map((b) => { const s = salarioLiquido(b); return <tr><td>{reais(b)}</td><td>{reais(s.inss)}</td><td>{s.irrf > 0 ? reais(s.irrf) : "isento"}</td><td>{reais(s.liquido)}</td></tr>; })}</tbody>
+    </table>
+  </div>
+
+  <h2>Tabela do INSS {ANO_TABELAS}</h2>
+  <p>Cada alíquota vale só para a parte do salário que está dentro da faixa. Acima de {reais(FAIXAS_INSS.at(-1)!.ate)}, o desconto para de crescer.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Faixa do salário</th><th>Alíquota</th></tr></thead>
+      <tbody>{FAIXAS_INSS.map((f, i) => <tr><td>{i === 0 ? `Até ${reais(f.ate)}` : `De ${reais(FAIXAS_INSS[i - 1].ate + 0.01)} a ${reais(f.ate)}`}</td><td>{porcento(f.aliquota)}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Tabela do imposto de renda na fonte {ANO_TABELAS}</h2>
+  <p>A base de cálculo é o salário menos a maior destas deduções: INSS mais {reais(DEDUCAO_DEPENDENTE)} por dependente, ou o desconto simplificado de {reais(DESCONTO_SIMPLIFICADO)}.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Base de cálculo</th><th>Alíquota</th><th>Parcela a deduzir</th></tr></thead>
+      <tbody>{FAIXAS_IRRF.map((f, i) => <tr><td>{i === 0 ? `Até ${reais(f.ate)}` : f.ate === Infinity ? `Acima de ${reais(FAIXAS_IRRF[i - 1].ate)}` : `De ${reais(FAIXAS_IRRF[i - 1].ate + 0.01)} a ${reais(f.ate)}`}</td><td>{f.aliquota === 0 ? "isento" : porcento(f.aliquota)}</td><td>{reais(f.deduzir)}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <p>Depois vem a redução da Lei 15.270/2025. Ela zera o imposto até R$ 5.000 de salário e diminui até acabar em R$ 7.350. Fontes: <a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026" rel="noopener">Receita Federal, tributação de 2026</a> e <a href="https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal" rel="noopener">INSS, tabela de contribuição mensal</a>.</p>
+
+  <h2>Planeje pelo líquido, não pelo bruto</h2>
+  <p>Parcelas e contas fixas saem do dinheiro que cai na conta. Quem planeja pelo bruto conta com um valor que não recebe. A <a href="/blog/regra-50-30-20.html">regra 50/30/20</a> é um ponto de partida para dividir o salário líquido.</p>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { resSalario } from "../../lib/resultado";
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  iniciar(() => {
+    const bruto = lerCampo(el("bruto"), { min: 1, max: 1e6 });
+    const dep = lerCampo(el("dependentes"), { max: 20, inteiro: true });
+    const outros = lerCampo(el("outros"), { max: 1e6 });
+    return bruto === null || dep === null || outros === null ? null : resSalario(bruto, dep, outros);
+  });
+</script>

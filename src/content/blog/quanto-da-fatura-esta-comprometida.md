@@ -80,7 +80,7 @@ Agora a parte mais útil: projetar como esse compromisso diminui nos próximos 6
 
 A partir do mês 7, o compromisso da Carla zera — se ela não parcelar mais nada até lá. Essa tabela responde perguntas importantes: "posso parcelar algo novo agora?" (provavelmente não, os três primeiros meses estão pesados) e "quando vou ter folga?" (a partir do mês 3 a coisa melhora bastante).
 
-![Foto: notebook aberto na varanda ao pôr do sol, tela com um gráfico de linha desfocado e prédios ao fundo](/images/blog/fatura-inline.jpg)
+<img src="/images/blog/fatura-inline.jpg" alt="Foto: notebook aberto na varanda ao pôr do sol, tela com um gráfico de linha desfocado e prédios ao fundo" width="1200" height="700" loading="lazy" />
 
 Se fazer essa conta na mão parece trabalhoso, o [MeuGrana](https://apps.apple.com/app/id6759177555?ct=blog-quanto-da-fatura-esta-comprometida&pt=127521693&mt=8) faz exatamente isso automaticamente: você cadastra suas compras parceladas e o app soma o compromisso mensal e projeta as suas próximas faturas. É grátis, funciona offline, o registro é manual — sem conectar banco — e os dados ficam só no seu aparelho.
 

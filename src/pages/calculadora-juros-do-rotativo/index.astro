@@ -1,0 +1,69 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { rotativo } from "../../lib/calc";
+import { reais } from "../../lib/formato";
+import { resRotativo } from "../../lib/resultado";
+
+const pagos = [300, 1000, 1500, 1900];
+const faq = [
+  { q: "Quanto é o juro do rotativo do cartão?", a: "Cada banco define a sua taxa. A média divulgada pelo Banco Central para outubro de 2026 foi de 15,19% ao mês. A taxa do seu cartão aparece na fatura, no quadro de encargos." },
+  { q: "Existe limite para os juros do cartão?", a: "Existe. Pela Lei 14.690/2023, os juros e encargos do rotativo e do parcelamento da fatura não podem passar do valor original da dívida. Quem deixou de pagar R$ 1.000 pode pagar no máximo mais R$ 1.000 de juros e encargos. O limite vale para dívidas feitas desde 3 de janeiro de 2024." },
+  { q: "Por quanto tempo a dívida pode ficar no rotativo?", a: "Só até o vencimento da fatura seguinte. Depois disso, o banco precisa oferecer o parcelamento do saldo em condições melhores que as do rotativo." },
+  { q: "Pagar o mínimo da fatura evita os juros?", a: "Não. O pagamento mínimo evita o atraso, mas o resto da fatura entra no rotativo e volta com juros no mês seguinte." },
+  { q: "O que a calculadora não inclui?", a: "Ela não inclui IOF, multa nem juros de mora por atraso. Compras novas feitas no mês também ficam de fora, então a fatura real pode vir maior." },
+];
+---
+
+<Pagina slug="calculadora-juros-do-rotativo" faq={faq} cta={{ titulo: "Veja a fatura pesada antes de ela fechar", texto: "O MeuGrana mostra quanto das próximas faturas já está comprometido com parcelas e lembra você no dia do vencimento." }}>
+  <p slot="intro">Quando você paga menos que o total da fatura, o resto entra no rotativo. Veja quanto essa dívida vira no mês seguinte e quanto custa parcelar o saldo.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="rotativo">
+      <Campo id="fatura" rotulo="Total da fatura" antes="R$" valor="2.000,00" />
+      <Campo id="pago" rotulo="Quanto você vai pagar" antes="R$" valor="1.000,00" />
+      <Campo id="taxa" rotulo="Juros do rotativo" depois="% ao mês" valor="15,19" dica='Média de outubro de 2026. Use a taxa que aparece na sua fatura ou consulte <a href="https://www.bcb.gov.br/estatisticas/txjuros" rel="noopener">as taxas por banco no Banco Central</a>.' />
+      <Campo id="vezes" rotulo="Parcelar o saldo em" depois="vezes" valor="6" inteiro />
+      <Campo id="taxaparc" rotulo="Juros do parcelamento" depois="% ao mês" valor="9" dica="Valor de exemplo. O banco informa a taxa na proposta de parcelamento." />
+    </form>
+    <Fatura html={resRotativo(2000, 1000, 15.19, 6, 9)} />
+  </div>
+
+  <h2>Quanto volta de uma fatura de R$ 2.000</h2>
+  <p>Exemplo com juros de 15,19% ao mês, sem contar compras novas, IOF nem multa.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Você paga</th><th>Vai para o rotativo</th><th>Juros em um mês</th><th>Volta na próxima</th></tr></thead>
+      <tbody>{pagos.map((p) => { const r = rotativo(2000, p, 15.19, 1, 0); return <tr><td>{reais(p)}</td><td>{reais(r.saldo)}</td><td>{reais(r.jurosRotativo)}</td><td>{reais(r.proximaFatura)}</td></tr>; })}</tbody>
+    </table>
+  </div>
+  <p>Cada real pago agora deixa de render juros para o banco. Pagar R$ 1.500 em vez de R$ 1.000 economiza {reais(500 * 0.1519)} já no primeiro mês.</p>
+
+  <h2>O teto de 100% da dívida</h2>
+  <p>Os juros e encargos somados não podem passar do valor original da dívida. O limite está no artigo 28 da <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14690.htm" rel="noopener">Lei 14.690/2023</a> e vale também quando o saldo do rotativo é parcelado. O IOF é um imposto e entra à parte.</p>
+  <p>O teto evita que a dívida cresça sem fim, mas dobrar de valor ainda é muito. Trate o limite como proteção, não como plano.</p>
+
+  <h2>O que fazer se a fatura não cabe no mês</h2>
+  <ol>
+    <li>Pague o máximo que conseguir antes do vencimento.</li>
+    <li>Peça a proposta de parcelamento da fatura e anote a taxa, o número de parcelas e o total.</li>
+    <li>Compare com um empréstimo pessoal ou consignado. Olhe o Custo Efetivo Total, não só a parcela.</li>
+    <li>Pare de usar o cartão até o saldo ter um plano.</li>
+  </ol>
+  <p>O passo a passo completo está em <a href="/blog/como-sair-do-rotativo-do-cartao.html">como sair do rotativo do cartão</a>.</p>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { resRotativo } from "../../lib/resultado";
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  iniciar(() => {
+    const f = lerCampo(el("fatura"), { min: 1 });
+    const pago = lerCampo(el("pago"));
+    const taxa = lerCampo(el("taxa"), { max: 100 });
+    const n = lerCampo(el("vezes"), { min: 1, max: 60, inteiro: true });
+    const tp = lerCampo(el("taxaparc"), { max: 100 });
+    return f === null || pago === null || taxa === null || n === null || tp === null ? null : resRotativo(f, pago, taxa, n, tp);
+  });
+</script>

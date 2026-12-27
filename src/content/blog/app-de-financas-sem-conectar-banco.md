@@ -3,6 +3,7 @@ title: "App de finanças sem conectar banco: por que (e quando) escolher"
 description: "Por que usar um app de finanças sem conectar o banco: privacidade, dados no aparelho e controle consciente. E o trade-off honesto do registro manual de gastos."
 keyword: "app de finanças sem conectar banco"
 publishDate: 2026-07-16
+updatedDate: 2026-12-27
 tags: ["privacidade", "apps", "open finance"]
 relatedSlugs: ["melhor-app-para-controlar-parcelas", "mobills-ou-organizze-qual-escolher", "meus-cartoes-ou-meugrana"]
 faq:
@@ -63,6 +64,18 @@ Parcelas são o cenário ideal para o caminho manual por três motivos:
 3. **É onde a surpresa mora.** A fatura que "veio alta do nada" quase sempre é soma de parcelas esquecidas, não de um gasto grande.
 
 É exatamente esse o desenho do [MeuGrana](https://apps.apple.com/app/id6759177555?ct=blog-app-de-financas-sem-conectar-banco&pt=127521693&mt=8): um app para iPhone, **grátis**, focado só em parcelas no cartão. O registro é manual, o app **funciona offline** e os dados ficam **no seu aparelho** — não existe cadastro de conta bancária porque o app simplesmente não conecta a banco nenhum. O limite é o mesmo da proposta: ele não é um app de orçamento completo, e quem precisa de categorias, metas e contas sincronizadas vai se servir melhor em outra prateleira (comparamos as principais no post [Mobills ou Organizze: qual escolher](/blog/mobills-ou-organizze-qual-escolher.html)).
+
+### O que conferir antes de baixar
+
+| Pergunta | Por que importa |
+|---|---|
+| Pede senha ou conexão com o banco? | Sem conexão, o app só sabe o que você digita |
+| Exige cadastro? | Conta com e-mail significa dados guardados em um servidor |
+| Funciona sem internet? | Indica que os dados ficam no aparelho |
+| Cobra mensalidade? | Um app de uso diário pago todo mês pesa no ano |
+| Tem versão para o seu celular? | O MeuGrana, por exemplo, só existe para iPhone |
+
+O MeuGrana não conecta no banco, não pede cadastro e funciona offline. Veja [como ele controla os gastos](/controle-de-gastos/) e [o que é grátis e o que é compra única](/app-de-financas-sem-assinatura/).
 
 ## Quanto trabalho dá, na prática?
 

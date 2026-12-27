@@ -1661,3 +1661,424 @@ a:hover {
     width: 240px;
   }
 }
+
+
+/* ── Landing pages: calculators and app pages ── */
+.pagina {
+  padding: 112px 24px 80px;
+}
+
+.pagina-largura {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.pagina h1 {
+  font-size: clamp(1.8rem, 1.3rem + 2.2vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  max-width: 20ch;
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+
+.pagina-intro {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 62ch;
+  margin-bottom: 32px;
+}
+
+.pagina .blog-content,
+.pagina-faq,
+.pagina > .pagina-largura > .blog-meta {
+  max-width: 72ch;
+}
+
+.pagina .blog-content a,
+.pagina-intro a,
+.campo-dica a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Wide tables scroll inside themselves on a phone. */
+.tabela {
+  overflow-x: auto;
+}
+
+.tabela td:not(:first-child),
+.tabela th:not(:first-child) {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.calculadora {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.calculadora > * {
+  min-width: 0;
+}
+
+@media (min-width: 800px) {
+  .calculadora {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .calculadora .fatura {
+    position: sticky;
+    top: 88px;
+  }
+}
+
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label,
+.compras legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.campo small {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.campo-caixa {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #8a9591;
+  border-radius: var(--radius-sm);
+  padding: 0 14px;
+  background: var(--bg-white);
+}
+
+.campo-caixa:focus-within {
+  border-color: var(--brand-green);
+  outline: 2px solid var(--brand-green);
+}
+
+.campo-caixa:has([aria-invalid="true"]) {
+  border-color: #b3261e;
+}
+
+.campo-caixa span {
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* 16px or more: Safari zooms the page on smaller inputs. */
+.campo input,
+.compras input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+  padding: 12px 0;
+  color: inherit;
+}
+
+.campo-caixa input:focus {
+  outline: none;
+}
+
+.campo-dica {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-top: 6px;
+}
+
+.campo-erro {
+  font-size: 0.88rem;
+  color: #b3261e;
+}
+
+/* The result, drawn as a card bill. */
+.fatura {
+  background: var(--brand-green-light);
+  border-top: 6px solid var(--brand-green);
+  padding: 24px;
+}
+
+.fatura [data-antigo] {
+  opacity: 0.45;
+}
+
+.fatura-titulo {
+  font-weight: 600;
+  color: var(--brand-green-dark);
+}
+
+.fatura-total {
+  font-size: clamp(1.7rem, 1.3rem + 1.8vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 16px;
+}
+
+.fatura dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 16px;
+  padding: 10px 0;
+  border-top: 1px dashed rgba(0, 77, 56, 0.35);
+}
+
+.fatura dd {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-left: auto;
+  text-align: right;
+}
+
+.fatura-nota {
+  font-size: 0.9rem;
+  color: #3f4b47;
+  margin-top: 12px;
+}
+
+.fatura-meses {
+  list-style: none;
+  margin-top: 16px;
+}
+
+.fatura-meses li {
+  display: grid;
+  grid-template-columns: 5em 1fr 7em;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  padding: 3px 0;
+}
+
+.fatura-meses i {
+  display: block;
+  height: 14px;
+  width: var(--v);
+  background: var(--brand-green);
+}
+
+.fatura-meses b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.compras {
+  border: 0;
+  margin-bottom: 12px;
+}
+
+.compra {
+  display: grid;
+  grid-template-columns: 1fr 1fr 40px;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.compra label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.compra label:first-child {
+  grid-column: 1 / -1;
+}
+
+.compra input {
+  display: block;
+  border: 1px solid #8a9591;
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  color: var(--text-primary);
+}
+
+.compra input[aria-invalid="true"] {
+  border-color: #b3261e;
+}
+
+.compra button {
+  align-self: end;
+  height: 46px;
+  border: 0;
+  background: none;
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.botao-secundario {
+  font: inherit;
+  font-weight: 600;
+  color: var(--brand-green);
+  background: none;
+  border: 1px solid var(--brand-green);
+  border-radius: var(--radius-sm);
+  padding: 11px 18px;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.pagina :is(input, button, a, summary):focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 2px;
+}
+
+.recurso {
+  display: grid;
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 40px;
+}
+
+.recurso .phone-frame {
+  width: 230px;
+  margin: 0 auto;
+}
+
+@media (min-width: 800px) {
+  .recurso {
+    grid-template-columns: 1fr 260px;
+    gap: 64px;
+  }
+}
+
+.recurso .app-store-badge {
+  margin-top: 8px;
+}
+
+.recurso ul {
+  padding-left: 22px;
+  margin-bottom: 20px;
+}
+
+.recurso li {
+  margin-bottom: 10px;
+}
+
+.app-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  background: var(--brand-green-dark);
+  color: var(--text-light);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  margin: 48px 0;
+}
+
+.app-cta > img {
+  border-radius: 14px;
+  align-self: flex-start;
+}
+
+.app-cta-texto {
+  flex: 1;
+  min-width: 230px;
+}
+
+.app-cta h2 {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.app-cta-texto > p {
+  margin-bottom: 16px;
+}
+
+.app-cta .app-cta-nota {
+  font-size: 0.88rem;
+  opacity: 0.85;
+  margin: 8px 0 0;
+}
+
+.app-cta-qr {
+  display: none;
+  text-align: center;
+  font-size: 0.82rem;
+}
+
+.app-cta-qr img {
+  border-radius: var(--radius-sm);
+  margin: 0 auto 8px;
+}
+
+@media (min-width: 800px) and (hover: hover) {
+  .app-cta-qr {
+    display: block;
+  }
+}
+
+.pagina-faq {
+  margin-bottom: 48px;
+}
+
+.pagina-faq h2,
+.pagina-relacionadas h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.pagina-relacionadas {
+  display: grid;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 700px) {
+  .pagina-relacionadas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pagina-relacionadas ul,
+.lista-paginas {
+  list-style: none;
+}
+
+.pagina-relacionadas li {
+  padding: 10px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.pagina-relacionadas a {
+  font-weight: 600;
+}
+
+.lista-paginas {
+  margin-bottom: 40px;
+}
+
+.lista-paginas li {
+  padding: 20px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.lista-paginas a {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.lista-paginas p {
+  color: var(--text-secondary);
+  max-width: 68ch;
+}

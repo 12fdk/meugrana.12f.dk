@@ -1,0 +1,58 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { parcelaFixa } from "../../lib/calc";
+import { reais } from "../../lib/formato";
+import { resParcelas } from "../../lib/resultado";
+
+const taxas = [0, 1, 2, 3, 5];
+const vezes = [3, 6, 10, 12, 18, 24];
+const faq = [
+  { q: "Como calcular o valor da parcela sem juros?", a: "Divida o preço pelo número de parcelas. Uma compra de R$ 1.200 em 10 vezes sem juros fica em R$ 120 por mês. O total continua sendo R$ 1.200." },
+  { q: "Como calcular a parcela com juros?", a: "Lojas e bancos costumam usar a tabela Price, com parcelas iguais. A fórmula é: parcela = valor × i ÷ (1 − (1 + i)^−n), em que i é a taxa mensal em decimal e n é o número de parcelas. A calculadora desta página faz essa conta." },
+  { q: "A primeira parcela é paga na hora?", a: "A calculadora considera a primeira parcela um mês depois da compra, que é o mais comum no cartão. Se a loja cobrar a primeira parcela no ato, uma parte da dívida já é paga e os juros reais mudam." },
+  { q: "Parcelamento sem juros ocupa o limite do cartão?", a: "Ocupa. O valor total da compra sai do limite na hora e volta aos poucos, conforme você paga cada parcela." },
+];
+---
+
+<Pagina slug="calculadora-de-parcelas" faq={faq} cta={{ titulo: "Já sabe o valor da parcela? Veja em qual fatura ela cai", texto: "No MeuGrana você cadastra a compra uma vez e acompanha cada parcela, cartão por cartão, até a última." }}>
+  <p slot="intro">Digite o preço, o número de parcelas e a taxa de juros ao mês. Se a compra for sem juros, deixe a taxa em zero.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="parcelas">
+      <Campo id="valor" rotulo="Valor da compra" antes="R$" valor="1.200,00" />
+      <Campo id="vezes" rotulo="Número de parcelas" depois="vezes" valor="12" inteiro />
+      <Campo id="taxa" rotulo="Juros ao mês" depois="% ao mês" valor="2" opcional dica='Não sabe a taxa? <a href="/a-vista-ou-parcelado/">Descubra os juros embutidos</a> a partir do preço à vista.' />
+    </form>
+    <Fatura html={resParcelas(1200, 12, 2)} />
+  </div>
+
+  <h2>Quanto fica a parcela de uma compra de R$ 1.000</h2>
+  <p>A tabela mostra o valor de cada parcela conforme a taxa. Para outro preço, multiplique: uma compra de R$ 3.000 tem parcelas três vezes maiores.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Parcelas</th>{taxas.map((t) => <th>{t === 0 ? "Sem juros" : `${t}% ao mês`}</th>)}</tr></thead>
+      <tbody>{vezes.map((n) => <tr><td>{n}x</td>{taxas.map((t) => <td>{reais(parcelaFixa(1000, n, t))}</td>)}</tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Olhe o total, não só a parcela</h2>
+  <p>Dividir em mais vezes sempre deixa a parcela menor. Com juros, também deixa a compra mais cara. Uma compra de R$ 1.000 a 3% ao mês custa {reais(parcelaFixa(1000, 6, 3) * 6)} em 6 vezes e {reais(parcelaFixa(1000, 24, 3) * 24)} em 24 vezes.</p>
+  <p>Antes de fechar, compare o total com o preço à vista e pergunte pelo <strong>Custo Efetivo Total (CET)</strong>. O CET soma juros, tarifas, seguros e impostos em um só percentual, e o banco ou a financeira precisa informar esse número antes de você contratar. O <a href="https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Informacoes_gerais/glossario_cidadania_financeira.pdf" rel="noopener">glossário do Banco Central</a> explica o CET e outros termos.</p>
+
+  <h2>A parcela cabe na sua fatura?</h2>
+  <p>Uma parcela de R$ 100 parece pequena quando está sozinha. O que pesa é a soma com as outras que você já tem. Use o <a href="/simulador-de-fatura/">simulador de fatura</a> para somar tudo e ver os próximos 12 meses.</p>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { resParcelas } from "../../lib/resultado";
+  const el = (id: string) => document.getElementById(id) as HTMLInputElement;
+  iniciar(() => {
+    const valor = lerCampo(el("valor"), { min: 1 });
+    const n = lerCampo(el("vezes"), { min: 1, max: 120, inteiro: true });
+    const taxa = lerCampo(el("taxa"), { max: 100 });
+    return valor === null || n === null || taxa === null ? null : resParcelas(valor, n, taxa);
+  });
+</script>
