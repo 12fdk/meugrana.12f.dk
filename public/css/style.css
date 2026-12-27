@@ -144,22 +144,6 @@ a:hover {
   text-decoration: none;
 }
 
-.lang-btn {
-  background: rgba(255, 255, 255, 0.15);
-  color: var(--text-light);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 6px 14px;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s;
-}
-
-.lang-btn:hover {
-  background: rgba(255, 255, 255, 0.25);
-}
-
 .mobile-nav-toggle {
   display: none;
   background: none;

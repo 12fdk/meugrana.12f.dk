@@ -7,7 +7,7 @@ Live at [meugrana.12f.dk](https://meugrana.12f.dk) · [App Store](https://apps.a
 ## Stack
 
 - [Astro 5](https://astro.build) static site
-- Plain CSS (custom properties) + vanilla JS (client-side PT-BR/EN i18n)
+- Plain CSS (custom properties) + vanilla JS (scroll animations, mobile nav, sticky download)
 - Deployed to GitHub Pages via GitHub Actions
 
 ## Development

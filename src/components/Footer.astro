@@ -13,14 +13,14 @@ const { minimal = false, root = false } = Astro.props;
 const prefix = root ? "/" : "";
 
 const sectionLinks = [
-  { href: `${prefix}#features`, key: "nav.features", text: "Recursos" },
-  { href: `${prefix}#how-it-works`, key: "nav.how", text: "Como funciona" },
-  { href: `${prefix}#screenshots`, key: "nav.screenshots", text: "Capturas" },
-  { href: `${prefix}#premium`, key: "nav.premium", text: "Premium" },
-  { href: `${prefix}#faq`, key: "nav.faq", text: "FAQ" },
-  { href: `${prefix}#download`, key: "nav.download", text: "Baixar" },
-  { href: "/blog/", key: "", text: "Blog" },
-  { href: "/sobre.html", key: "nav.about", text: "Sobre" },
+  { href: `${prefix}#features`, text: "Recursos" },
+  { href: `${prefix}#how-it-works`, text: "Como funciona" },
+  { href: `${prefix}#screenshots`, text: "Capturas" },
+  { href: `${prefix}#premium`, text: "Premium" },
+  { href: `${prefix}#faq`, text: "FAQ" },
+  { href: `${prefix}#download`, text: "Baixar" },
+  { href: "/blog/", text: "Blog" },
+  { href: "/sobre.html", text: "Sobre" },
 ];
 ---
 
@@ -33,7 +33,7 @@ const sectionLinks = [
             <img src="/images/app-icon.png" alt="MeuGrana" width="36" height="36" />
             MeuGrana
           </a>
-          <p class="footer-madein" data-i18n="footer.madein">
+          <p class="footer-madein">
             Feito com carinho na Dinamarca 🇩🇰
           </p>
           <a class="footer-email" href="mailto:support@12f.dk">
@@ -41,25 +41,25 @@ const sectionLinks = [
           </a>
         </div>
         <nav class="footer-col" aria-label="App">
-          <h4 data-i18n="footer.app">App</h4>
+          <h4>App</h4>
           {sectionLinks.map((l) => (
-            <a href={l.href} data-i18n={l.key || undefined}>
+            <a href={l.href}>
               {l.text}
             </a>
           ))}
         </nav>
         <nav class="footer-col" aria-label="Legal">
-          <h4 data-i18n="footer.legal">Legal</h4>
-          <a href="/privacy-policy.html" data-i18n="footer.privacy">
+          <h4>Legal</h4>
+          <a href="/privacy-policy.html">
             Política de Privacidade
           </a>
-          <a href="/terms-of-use.html" data-i18n="footer.terms">
+          <a href="/terms-of-use.html">
             Termos de Uso
           </a>
         </nav>
         <nav class="footer-col" aria-label="Contato">
-          <h4 data-i18n="footer.contactTitle">Contato</h4>
-          <a href="mailto:support@12f.dk" data-i18n="footer.support">
+          <h4>Contato</h4>
+          <a href="mailto:support@12f.dk">
             Suporte
           </a>
           <a href={APP_STORE_URL} data-umami-event="app-store-click" data-umami-event-placement="footer">App Store</a>
@@ -78,7 +78,7 @@ const sectionLinks = [
           </div>
         </>
       ) : (
-        <span class="copyright" data-i18n="footer.copyright">
+        <span class="copyright">
           &copy; 2026 MeuGrana. Todos os direitos reservados.
         </span>
       )

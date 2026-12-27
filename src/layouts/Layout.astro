@@ -22,14 +22,6 @@ interface Props {
   siteStylesheet?: boolean;
   /** Load the Umami analytics script. The 404 page opts out. */
   analytics?: boolean;
-  /**
-   * Opt this page into the client-side PT/EN switcher in js/main.js.
-   * Only set it on pages whose content is fully covered by `data-i18n`
-   * attributes — currently just the homepage. Blog posts and the legal
-   * pages are pt-BR only, and letting the switcher run there would set
-   * document.lang="en" over Portuguese text (issue #64).
-   */
-  i18n?: boolean;
 }
 
 const {
@@ -39,7 +31,6 @@ const {
   noindex = false,
   siteStylesheet = true,
   analytics = true,
-  i18n = false,
 } = Astro.props;
 
 // Site-wide brand entity graph: Organization + WebSite, referenced by
@@ -85,7 +76,7 @@ const siteEntities = {
 ---
 
 <!doctype html>
-<html lang="pt-BR" data-i18n-enabled={i18n ? "" : undefined}>
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
