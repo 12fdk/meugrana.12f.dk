@@ -20,8 +20,10 @@ interface Props {
   noindex?: boolean;
   /** Load css/style.css (the site stylesheet). The 404 page opts out. */
   siteStylesheet?: boolean;
-  /** Load the Umami analytics script. The 404 page opts out. */
+  /** Load Umami and js/track.js. */
   analytics?: boolean;
+  /** Marks the 404 page, so js/track.js reports the broken path. */
+  erro404?: boolean;
 }
 
 const {
@@ -31,6 +33,7 @@ const {
   noindex = false,
   siteStylesheet = true,
   analytics = true,
+  erro404 = false,
 } = Astro.props;
 
 // Site-wide brand entity graph: Organization + WebSite, referenced by
@@ -56,7 +59,7 @@ const siteEntities = {
         "@type": "ContactPoint",
         contactType: "customer support",
         email: "support@12f.dk",
-        availableLanguage: ["Portuguese", "English"],
+        availableLanguage: "pt-BR",
       },
       sameAs: [APP_STORE_URL, "https://12f.dk"],
       // Ties the brand entity to the author entity defined on /sobre.html.
@@ -76,7 +79,7 @@ const siteEntities = {
 ---
 
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-erro-404={erro404 ? "" : undefined}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -116,27 +119,19 @@ const siteEntities = {
 
     {
       analytics && (
-        // Production-hostname guard: local dev (localhost/127.0.0.1/preview domains)
-        // never reports to the meugrana.12f.dk production site.
-        <script
-          is:inline
-          define:vars={{ umamiHost: "meugrana.12f.dk", umamiWebsiteId: "6c5c421d-2eb8-4e0e-b1a3-3d945360f67f" }}
-        >
-          (function () {
-            var d = document;
-            if (
-              location.hostname === umamiHost ||
-              location.hostname === "www." + umamiHost
-            ) {
-              var s = d.createElement("script");
-              s.defer = true;
-              s.src = "https://umami.robert-jensen.dk/script.js";
-              s.dataset.websiteId = umamiWebsiteId;
-              s.dataset.performance = "true";
-              d.head.appendChild(s);
-            }
-          })();
-        </script>
+        <Fragment>
+          {/* data-domains: local builds and previews never report. */}
+          <link rel="preconnect" href="https://umami.robert-jensen.dk" />
+          <script
+            is:inline
+            defer
+            src="https://umami.robert-jensen.dk/script.js"
+            data-website-id="6c5c421d-2eb8-4e0e-b1a3-3d945360f67f"
+            data-domains="meugrana.12f.dk,www.meugrana.12f.dk"
+            data-performance="true"
+          />
+          <script is:inline defer src="/js/track.js" />
+        </Fragment>
       )
     }
   </head>

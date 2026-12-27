@@ -19,7 +19,7 @@ const phones = [
 
 <section class="hero">
   <div class="hero-content">
-    <img src="/images/app-icon.png" alt="Ícone do app MeuGrana" class="hero-icon" width="100" height="100" />
+    <img src="/images/app-icon-200.webp" alt="Ícone do app MeuGrana" class="hero-icon" width="100" height="100" />
     <h1>Nunca mais perca o controle das parcelas</h1>
     <p class="subtitle">
       Chega de planilha e de susto na fatura. O MeuGrana reúne as parcelas espalhadas nos seus
@@ -40,16 +40,16 @@ const phones = [
       aria-label="Baixar na App Store"
       data-umami-event="app-store-click"
       data-umami-event-placement="hero">
-      <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" height="54" />
+      <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" width="162" height="54" />
     </a>
     <AppStoreRating rating={rating} ratingCount={ratingCount} />
     <p class="hero-microcopy">
       Grátis para baixar · Sem cadastro · A gente não conecta no seu banco
     </p>
     {/* Transitional CTA for people who are not ready to install. */}
-    <a href="/blog/" class="hero-transitional"
-      data-umami-event="blog-click" data-umami-event-placement="hero">
-      Ainda decidindo? Veja quanto custa parcelar →
+    <a href="/simulador-de-fatura/" class="hero-transitional"
+      data-umami-event="calculadora-click" data-umami-event-placement="hero">
+      Ainda decidindo? Simule sua fatura aqui no site
     </a>
   </div>
   <div class="hero-phones">
@@ -57,11 +57,12 @@ const phones = [
       phones.map((p) => (
         <div class={`phone-frame hero-phone ${p.pos}`}>
           <img
-            src={`/images/screenshots/pt-BR/screenshot-${p.num}.png`}
+            src={`/images/screenshots/pt-BR/screenshot-${p.num}.webp`}
             alt={p.alt}
             width="320"
             height="695"
             loading={p.loading}
+            fetchpriority={p.pos === "main" ? "high" : undefined}
           />
         </div>
       ))

@@ -50,11 +50,8 @@ export function appStoreBlogUrl(slug: string): string {
   return appStoreCampaignUrl(`blog-${slug}`);
 }
 
-// pt-BR "Download on the App Store" badge (the page's language).
-export const APP_STORE_BADGE_BASE =
-  "https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/";
-
-export const APP_STORE_BADGE_URL = `${APP_STORE_BADGE_BASE}pt-br?size=250x83`;
+// Apple's pt-BR badge, served from here so it needs no third-party request.
+export const APP_STORE_BADGE_URL = "/images/app-store-badge-pt-br.svg";
 
 // Premium price. One number, one place — it was left at R$ 19,90 in the
 // SoftwareApplication JSON-LD for the whole of 12fdk/meugrana#365, which is

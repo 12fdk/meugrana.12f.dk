@@ -10,6 +10,7 @@ import VsSpreadsheet from "../components/VsSpreadsheet.astro";
 import Personas from "../components/Personas.astro";
 import Pricing from "../components/Pricing.astro";
 import Faq from "../components/Faq.astro";
+import Ferramentas from "../components/Ferramentas.astro";
 import FromTheBlog from "../components/FromTheBlog.astro";
 import InlineCta from "../components/InlineCta.astro";
 import StickyDownload from "../components/StickyDownload.astro";
@@ -18,7 +19,7 @@ import Footer from "../components/Footer.astro";
 import { SITE, ORG_ID, APP_STORE_URL, PRICE_BRL, SITE_DESCRIPTION, IOS_REQUIREMENT_EN } from "../consts";
 import { fetchAppStoreData, MIN_RATING_COUNT } from "../utils/appStoreData";
 
-const title = "MeuGrana — Controle de Parcelas e Cartão de Crédito";
+const title = "MeuGrana: app de controle de parcelas e cartão";
 // Kept deliberately free-plan-safe: the *12-month* projection is Premium
 // (see Pricing.astro), so the description promises only "próximas faturas".
 const description = SITE_DESCRIPTION;
@@ -35,7 +36,7 @@ const structuredData = {
   description,
   url: `${SITE}/`,
   image: `${SITE}/images/og-image.jpg`,
-  screenshot: [1, 2, 3, 4, 5].map((n) => `${SITE}/images/screenshots/pt-BR/screenshot-${n}.png`),
+  screenshot: [1, 2, 3, 4, 5].map((n) => `${SITE}/images/screenshots/pt-BR/screenshot-${n}.webp`),
   // Premium-only items are labeled. The full 12-month projection is not free.
   featureList: [
     "Acompanhamento de parcelas por cartão",
@@ -133,6 +134,7 @@ const structuredData = {
     <InlineCta placement="after-personas" />
     <Pricing />
     <Faq />
+    <Ferramentas />
     <FromTheBlog />
     <DownloadCta />
   </main>

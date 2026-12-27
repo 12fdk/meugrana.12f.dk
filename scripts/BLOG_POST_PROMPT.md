@@ -297,7 +297,7 @@ Re-read the finished post as a hostile fact-checker who wants to find an error. 
 8. **Count the MeuGrana mentions**: `grep -o -i meugrana src/content/blog/YOUR_SLUG.md | wc -l` must be 0 or 1 (bottom-funnel app posts excepted), and never in the intro or the conclusion.
 9. **Every MeuGrana claim matches `src/data/faq.ts` and `src/consts.ts`**: price, "compra única"/not a subscription, the 7-day trial, and which features are free vs Premium (12-month projection = Premium). Grep the post for `R$` near "MeuGrana"/"Premium" and compare character for character.
 10. **No printed interest rates or invented statistics**; any juros topic links the Banco Central rates page instead.
-11. **Front matter**: `title` ≤ 70 chars, `description` ≤ 160, `keyword` matches the plan row, exactly 3 FAQ entries in front matter (no FAQ H3s in the body), 2–3 `relatedSlugs` that exist, internal links use `/blog/<slug>.html`.
+11. **Front matter**: `title` ≤ 70 chars, `description` ≤ 160, `keyword` matches the plan row, exactly 3 FAQ entries in front matter (no FAQ H3s in the body), 2–3 `relatedSlugs` that exist, internal links use `/blog/<slug>.html`. When the post does a calculation, link once to the matching calculator in `src/data/paginas.ts` as `/<slug>/`.
 12. **Cover**: either `cover:` points at a JPEG that exists in `public/images/blog/` and `coverAlt` describes that render, or both fields are absent (image fallback).
 13. **App Store href, if the post links the app:** `https://apps.apple.com/app/id6759177555?ct=<token>&pt=127521693&mt=8`, where `<token>` is `blog-<slug>` truncated to 40 characters. No `pt=`. No App Store link is correct when MeuGrana is not mentioned.
 

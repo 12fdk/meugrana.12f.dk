@@ -14,7 +14,6 @@ const prefix = root ? "/" : "";
 const links = [
   { hash: "#features", text: "Recursos" },
   { hash: "#how-it-works", text: "Como funciona" },
-  { hash: "#screenshots", text: "Capturas" },
   { hash: "#premium", text: "Premium" },
   { hash: "#faq", text: "FAQ" },
   { hash: "#download", text: "Baixar" },
@@ -25,7 +24,7 @@ const links = [
   <nav class="navbar" role="navigation" aria-label="Navegação principal">
     <div class="container">
       <a href={minimal || root ? "/" : "#"} class="nav-brand">
-        <img src="/images/app-icon.png" alt="MeuGrana" width="36" height="36" />
+        <img src="/images/app-icon-200.webp" alt="MeuGrana" width="36" height="36" />
         MeuGrana
       </a>
       {
@@ -49,6 +48,9 @@ const links = [
                   </a>
                 </li>
               ))}
+              <li>
+                <a href="/calculadoras/">Calculadoras</a>
+              </li>
               <li>
                 <a href="/blog/" class="nav-blog-link">
                   Blog

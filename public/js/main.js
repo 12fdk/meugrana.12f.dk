@@ -62,11 +62,14 @@ function setupStickyDownload() {
   if (!bar) return;
   if (sessionStorage.getItem('meugrana-sticky-dismissed')) return;
 
+  const tool = document.querySelector('.calculadora');
   let footerVisible = false;
   let dismissed = false;
 
   const update = () => {
-    const show = !dismissed && !footerVisible && window.scrollY > 500;
+    // On a calculator page, wait until the result has scrolled away.
+    const inUse = tool && tool.getBoundingClientRect().bottom > 0;
+    const show = !dismissed && !footerVisible && !inUse && window.scrollY > 500;
     bar.classList.toggle('visible', show);
   };
 

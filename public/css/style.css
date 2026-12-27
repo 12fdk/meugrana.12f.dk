@@ -1395,7 +1395,7 @@ a:hover {
 
 .footer .footer-main {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 1.4fr 0.8fr 1.1fr 1.1fr 1fr;
   align-items: start;
   gap: 32px;
   padding: 24px 0 40px;
@@ -1652,8 +1652,9 @@ a:hover {
   padding: 112px 24px 80px;
 }
 
+/* One column for text, tables, calculator and FAQ, so every edge lines up. */
 .pagina-largura {
-  max-width: 960px;
+  max-width: 780px;
   margin: 0 auto;
 }
 
@@ -1662,7 +1663,7 @@ a:hover {
   font-weight: 800;
   letter-spacing: -0.025em;
   line-height: 1.12;
-  max-width: 20ch;
+  max-width: 26ch;
   text-wrap: balance;
   margin-bottom: 16px;
 }
@@ -1670,14 +1671,16 @@ a:hover {
 .pagina-intro {
   font-size: 1.1rem;
   color: var(--text-secondary);
-  max-width: 62ch;
   margin-bottom: 32px;
 }
 
-.pagina .blog-content,
-.pagina-faq,
-.pagina > .pagina-largura > .blog-meta {
-  max-width: 72ch;
+.pagina .blog-content {
+  max-width: none;
+  font-size: 1.1rem;
+}
+
+.pagina .tabela table {
+  width: 100%;
 }
 
 .pagina .blog-content a,
@@ -1698,6 +1701,21 @@ a:hover {
   white-space: nowrap;
 }
 
+@media (max-width: 599px) {
+  .pagina .tabela table {
+    font-size: 0.86rem;
+  }
+
+  .pagina .tabela :is(th, td) {
+    padding: 9px 6px;
+  }
+
+  .pagina .tabela th,
+  .pagina:not(:has(.calculadora)) .tabela td {
+    white-space: normal;
+  }
+}
+
 .calculadora {
   display: grid;
   gap: 24px;
@@ -1711,7 +1729,7 @@ a:hover {
 @media (min-width: 800px) {
   .calculadora {
     grid-template-columns: 1fr 1fr;
-    gap: 48px;
+    gap: 32px;
     align-items: start;
   }
 
@@ -1871,7 +1889,7 @@ a:hover {
 
 .compra {
   display: grid;
-  grid-template-columns: 1fr 1fr 40px;
+  grid-template-columns: 1fr 1fr 44px;
   gap: 8px;
   padding: 12px 0;
   border-top: 1px solid var(--border-color);
@@ -1939,8 +1957,8 @@ a:hover {
 
 @media (min-width: 800px) {
   .recurso {
-    grid-template-columns: 1fr 260px;
-    gap: 64px;
+    grid-template-columns: 1fr 240px;
+    gap: 48px;
   }
 }
 
@@ -2064,5 +2082,60 @@ a:hover {
 
 .lista-paginas p {
   color: var(--text-secondary);
-  max-width: 68ch;
+}
+
+/* ── Homepage: calculators and app pages ── */
+.ferramentas {
+  padding: 96px 0;
+  background: var(--brand-green-light);
+}
+
+.ferramentas-grade {
+  display: grid;
+  gap: 48px;
+}
+
+.ferramentas h2 {
+  font-size: 1.7rem;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.ferramentas ul {
+  list-style: none;
+  margin: 20px 0;
+  border-top: 1px solid rgba(0, 107, 79, 0.25);
+}
+
+.ferramentas li {
+  border-bottom: 1px solid rgba(0, 107, 79, 0.25);
+}
+
+.ferramentas li a {
+  display: block;
+  padding: 14px 0;
+  font-weight: 600;
+}
+
+.download-qr {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .ferramentas-grade {
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+  }
+
+  .download-qr {
+    display: block;
+    margin: 28px auto 0;
+  }
+
+  .download-qr img {
+    margin: 0 auto 10px;
+    padding: 8px;
+    background: #fff;
+    border-radius: 8px;
+  }
 }

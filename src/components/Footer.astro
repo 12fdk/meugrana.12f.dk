@@ -2,6 +2,7 @@
 // Site footer. Full version (homepage): brand + maker line, sitemap columns,
 // legal and contact links. Minimal version (legal pages): no section anchors.
 import { APP_STORE_URL } from "../consts";
+import { calculadoras, paginasApp, paginaUrl, HUB_URL } from "../data/paginas";
 
 interface Props {
   minimal?: boolean;
@@ -30,7 +31,7 @@ const sectionLinks = [
       <div class="container footer-main">
         <div class="footer-brand">
           <a href={root ? "/" : "#"} class="nav-brand">
-            <img src="/images/app-icon.png" alt="MeuGrana" width="36" height="36" />
+            <img src="/images/app-icon-200.webp" alt="MeuGrana" width="36" height="36" />
             MeuGrana
           </a>
           <p class="footer-madein">
@@ -48,17 +49,23 @@ const sectionLinks = [
             </a>
           ))}
         </nav>
-        <nav class="footer-col" aria-label="Legal">
-          <h4>Legal</h4>
+        <nav class="footer-col" aria-label="O que o app faz">
+          <h4>O que o app faz</h4>
+          {paginasApp.map((p) => <a href={paginaUrl(p.slug)}>{p.nome}</a>)}
+        </nav>
+        <nav class="footer-col" aria-label="Calculadoras">
+          <h4>Calculadoras</h4>
+          <a href={HUB_URL}>Todas as calculadoras</a>
+          {calculadoras.map((p) => <a href={paginaUrl(p.slug)}>{p.nome}</a>)}
+        </nav>
+        <nav class="footer-col" aria-label="Contato e termos">
+          <h4>Contato e termos</h4>
           <a href="/privacy-policy.html">
             Política de Privacidade
           </a>
           <a href="/terms-of-use.html">
             Termos de Uso
           </a>
-        </nav>
-        <nav class="footer-col" aria-label="Contato">
-          <h4>Contato</h4>
           <a href="mailto:support@12f.dk">
             Suporte
           </a>
@@ -71,10 +78,10 @@ const sectionLinks = [
     {
       minimal ? (
         <>
-          <span class="copyright">&copy; 2026 MeuGrana. Todos os direitos reservados. / All rights reserved.</span>
+          <span class="copyright">&copy; 2026 MeuGrana. Todos os direitos reservados.</span>
           <div class="footer-links">
-            <a href="/privacy-policy.html">Política de Privacidade · Privacy Policy</a>
-            <a href="/terms-of-use.html">Termos de Uso · Terms of Use</a>
+            <a href="/privacy-policy.html">Política de Privacidade</a>
+            <a href="/terms-of-use.html">Termos de Uso</a>
           </div>
         </>
       ) : (

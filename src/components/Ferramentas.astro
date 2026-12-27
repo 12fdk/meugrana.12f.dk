@@ -1,0 +1,26 @@
+---
+// Homepage block: links to every calculator and app page.
+import { calculadoras, paginasApp, paginaUrl, HUB_URL } from "../data/paginas";
+---
+
+<section class="ferramentas" id="calculadoras" aria-label="Calculadoras">
+  <div class="container">
+    <div class="ferramentas-grade">
+      <div>
+        <h2>Faça a conta agora, sem baixar nada</h2>
+        <p>Calculadoras grátis para cartão, parcelas e salário. O que você digita não sai do navegador.</p>
+        <ul>
+          {calculadoras.map((p) => <li><a href={paginaUrl(p.slug)}>{p.h1}</a></li>)}
+        </ul>
+        <p><a href={HUB_URL}>Ver todas as calculadoras</a></p>
+      </div>
+      <div>
+        <h2>O que o app faz por você</h2>
+        <p>Veja em detalhe como o MeuGrana cuida de cada parte do mês.</p>
+        <ul>
+          {paginasApp.map((p) => <li><a href={paginaUrl(p.slug)}>{p.h1}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
