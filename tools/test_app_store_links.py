@@ -15,7 +15,7 @@ LINK = re.compile(r"https://apps\.apple\.com/app/id6759177555\?[^\s)\"'`]+")
 # Hand-written links: blog posts and the brief the blog job writes them from.
 LINK_SOURCES = ["src/content/blog/*.md", "scripts/BLOG_POST_PROMPT.md"]
 # Files that state the Premium price in prose.
-PRICE_SOURCES = ["src/data/faq.ts", "public/js/main.js", "src/pages/terms-of-use.astro",
+PRICE_SOURCES = ["src/data/faq.ts", "src/pages/terms-of-use.astro",
                  "src/pages/sobre.astro"]
 # Files with other R$ amounts in examples: only Premium lines are checked.
 PREMIUM_LINE_SOURCES = ["src/content/blog/*.md", "scripts/BLOG_POST_PROMPT.md"]

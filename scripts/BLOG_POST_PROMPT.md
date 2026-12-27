@@ -3,7 +3,7 @@
   on the spark, which runs it from /opt/data/workspace/meugrana.12f.dk through
   a shared, generic wrapper). Everything site-specific lives HERE, not in the
   wrapper. Kept in-repo so it evolves with BLOG_CONTENT_PLAN.md,
-  src/content.config.ts, the pricing copy in public/js/main.js,
+  src/content.config.ts, the pricing copy in src/data/faq.ts and src/consts.ts,
   tools/reddit-topics.py and scripts/gen_blog_covers.py. Update this file when
   any of those change.
 -->
@@ -76,7 +76,7 @@ https://apps.apple.com/app/id6759177555?ct=blog-<slug>&pt=127521693&mt=8
 - 100% offline
 - Widget de resumo do mês na tela de início (os demais widgets são Premium)
 
-**Premium** — pagamento único de R$ 19,90 (as of 2026-10 — always read the live price from `pricing.premium.price` in `public/js/main.js`, never from memory or from this brief), acesso vitalício. Não é assinatura e não se renova. Versões antigas chegaram a oferecer planos mensal e anual; esses planos não são mais vendidos, mas quem assinou na época mantém o acesso. A 7-day Premium trial starts when the user adds their first parcela or card, with no card required and no auto-renewal (`faq.q13.a` in `public/js/main.js`):
+**Premium** — pagamento único de R$ 19,90 (as of 2026-10 — always read the live price from `PRICE_DISPLAY_PT` in `src/consts.ts`, never from memory or from this brief), acesso vitalício. Não é assinatura e não se renova. Versões antigas chegaram a oferecer planos mensal e anual; esses planos não são mais vendidos, mas quem assinou na época mantém o acesso. A 7-day Premium trial starts when the user adds their first parcela or card, with no card required and no auto-renewal (`faq.q13` in `src/data/faq.ts`):
 - Cartões e parcelas ilimitados
 - **Projeção completa de 12 meses**
 - Categorias personalizadas
@@ -88,7 +88,7 @@ https://apps.apple.com/app/id6759177555?ct=blog-<slug>&pt=127521693&mt=8
 
 ⚠️ **CRITICAL (a past audit had to fix this in 5 posts):** the 12-month projection is **Premium**. If you mention projections in a free-tier context, say "projeção das próximas faturas" and add a Premium caveat if you mean the full 12 months.
 
-**`public/js/main.js` is the source of truth for every MeuGrana feature, price and trial claim** (keys `pricing.*` and `faq.*`). If this fact sheet and `main.js` disagree, `main.js` wins — the price here was once stale for weeks. Check it every time a post mentions MeuGrana: `grep -n "pricing\.\|faq.q13\|faq.q8" public/js/main.js`.
+**`src/data/faq.ts` and `src/consts.ts` are the source of truth for every MeuGrana feature, price and trial claim** (FAQ entries `faq.q*`; price `PRICE_DISPLAY_PT`). If this fact sheet and those files disagree, those files win — the price here was once stale for weeks. Check it every time a post mentions MeuGrana: `grep -n "faq.q13\|faq.q8" src/data/faq.ts` and check `PRICE_DISPLAY_PT` in `src/consts.ts`.
 
 **Honesty rules:**
 - iOS only. If a section addresses Android users, be honest and don't pretend MeuGrana is an option for them.
@@ -295,9 +295,9 @@ Re-read the finished post as a hostile fact-checker who wants to find an error. 
 6. **Zoom into the cover image at full size**: any letters, numbers, or pseudo-text anywhere (cards, rulers, buttons, coins, signs) → re-roll with a new seed. People or hands, a non-photographic look, or lopsided composition (half the frame empty) → re-roll.
 7. **Re-run the smell test**: would this feel like an ad without the site logo?
 8. **Count the MeuGrana mentions**: `grep -o -i meugrana src/content/blog/YOUR_SLUG.md | wc -l` must be 0 or 1 (bottom-funnel app posts excepted), and never in the intro or the conclusion.
-9. **Every MeuGrana claim matches `public/js/main.js`**: price, "compra única"/not a subscription, the 7-day trial, and which features are free vs Premium (12-month projection = Premium). Grep the post for `R$` near "MeuGrana"/"Premium" and compare character for character.
+9. **Every MeuGrana claim matches `src/data/faq.ts` and `src/consts.ts`**: price, "compra única"/not a subscription, the 7-day trial, and which features are free vs Premium (12-month projection = Premium). Grep the post for `R$` near "MeuGrana"/"Premium" and compare character for character.
 10. **No printed interest rates or invented statistics**; any juros topic links the Banco Central rates page instead.
-11. **Front matter**: `title` ≤ 70 chars, `description` ≤ 160, `keyword` matches the plan row, exactly 3 FAQ entries in front matter (no FAQ H3s in the body), 2–3 `relatedSlugs` that exist, internal links use `/blog/<slug>.html`.
+11. **Front matter**: `title` ≤ 70 chars, `description` ≤ 160, `keyword` matches the plan row, exactly 3 FAQ entries in front matter (no FAQ H3s in the body), 2–3 `relatedSlugs` that exist, internal links use `/blog/<slug>.html`. When the post does a calculation, link once to the matching calculator in `src/data/paginas.ts` as `/<slug>/`.
 12. **Cover**: either `cover:` points at a JPEG that exists in `public/images/blog/` and `coverAlt` describes that render, or both fields are absent (image fallback).
 13. **App Store href, if the post links the app:** `https://apps.apple.com/app/id6759177555?ct=<token>&pt=127521693&mt=8`, where `<token>` is `blog-<slug>` truncated to 40 characters. No `pt=`. No App Store link is correct when MeuGrana is not mentioned.
 
@@ -341,7 +341,7 @@ Report:
 - where the topic came from: the Reddit theme + one verbatim title that convinced you and the Backlog row it mapped to (or "new keyword"), or — if the scrape failed or nothing fit — which Backlog row / fallback idea you used and why
 - cover image path + seed used (or "cover missing — ComfyUI unavailable")
 - which older posts gained back-links
-- MeuGrana mention count, and that every claim was checked against `public/js/main.js`
+- MeuGrana mention count, and that every claim was checked against `src/data/faq.ts` and `src/consts.ts`
 - build status (BLOG_CONTENT_PLAN.md updated, BUILD OK) and confirmation of the push
 - a short factual-accuracy self-check: the facts, rules and numbers you verified
 - live URL: `https://meugrana.12f.dk/blog/YOUR_SLUG.html`

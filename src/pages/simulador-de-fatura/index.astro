@@ -1,0 +1,109 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Campo from "../../components/Campo.astro";
+import Fatura from "../../components/Fatura.astro";
+import { resFaturas } from "../../lib/resultado";
+import { reais } from "../../lib/formato";
+
+const compras = [
+  { nome: "Celular", parcela: 189.9, faltam: 8 },
+  { nome: "Geladeira", parcela: 240, faltam: 5 },
+  { nome: "Tênis", parcela: 75, faltam: 2 },
+];
+const texto = (v: number) => v.toLocaleString("pt-BR", { minimumFractionDigits: 2 });
+const faq = [
+  { q: "Como saber quanto vai vir a próxima fatura?", a: "Some as parcelas que ainda não acabaram, as assinaturas do cartão e as compras feitas desde o último fechamento. O simulador faz a primeira parte da conta, que é a mais fácil de esquecer." },
+  { q: "Onde vejo quantas parcelas faltam?", a: "Na fatura, ao lado do nome da loja, aparece algo como 3/10. Isso quer dizer que você está pagando a terceira de dez parcelas e ainda faltam sete depois desta fatura." },
+  { q: "Vocês guardam o que eu digito?", a: "Não. A conta é feita no seu navegador. Os nomes e os valores não são enviados nem salvos, e somem quando você fecha a página." },
+  { q: "Quanto da renda pode ir para parcelas?", a: "Não existe um número oficial. Um teste simples é ver se, depois das contas fixas e das parcelas, ainda sobra para comida, transporte e um imprevisto. Se não sobra, o próximo parcelamento deve esperar." },
+];
+---
+
+<Pagina slug="simulador-de-fatura" faq={faq} cta={{ titulo: "Guarde esta projeção no seu iPhone", texto: "O MeuGrana faz a mesma conta com o fechamento de cada cartão e atualiza sozinho quando os meses passam. A projeção completa de 12 meses faz parte do Premium." }}>
+  <p slot="intro">Anote as compras parceladas que ainda está pagando. O simulador soma tudo e mostra quanto de cada fatura já tem dono, mês a mês.</p>
+
+  <div slot="ferramenta" class="calculadora">
+    <form data-calculadora="simulador-de-fatura">
+      <fieldset class="compras">
+        <legend>Suas compras parceladas</legend>
+        <div id="compras">
+          {compras.map((c) => (
+            <div class="compra">
+              <label>Compra<input data-nome type="text" autocomplete="off" maxlength="40" value={c.nome} /></label>
+              <label>Parcela (R$)<input data-parcela type="text" inputmode="decimal" autocomplete="off" value={texto(c.parcela)} /></label>
+              <label>Faltam<input data-faltam type="text" inputmode="numeric" autocomplete="off" value={String(c.faltam)} /></label>
+              <button type="button" aria-label="Remover compra">&times;</button>
+            </div>
+          ))}
+        </div>
+      </fieldset>
+      <button type="button" class="botao-secundario" id="adicionar">Adicionar compra</button>
+      <Campo id="renda" rotulo="Sua renda por mês" antes="R$" valor="" opcional dica="Para ver quanto da renda já está comprometido." />
+    </form>
+    <Fatura html={resFaturas(compras, new Date())} />
+  </div>
+
+  <h2>Como preencher</h2>
+  <ol>
+    <li>Abra a última fatura de cada cartão.</li>
+    <li>Procure as compras com uma marcação do tipo <strong>3/10</strong>.</li>
+    <li>Digite o valor da parcela e quantas ainda faltam. No caso de 3/10, faltam 7.</li>
+    <li>Repita para os outros cartões e carnês.</li>
+  </ol>
+
+  <h2>O que o resultado mostra</h2>
+  <p>O primeiro número é o que você já deve na próxima fatura antes de comprar qualquer coisa. No exemplo que abre a página, são {reais(compras.reduce((s, c) => s + c.parcela, 0))}: três compras que, sozinhas, pareciam pequenas.</p>
+  <p>As barras mostram quando a fatura alivia. Cada degrau para baixo é um parcelamento que acabou. Esse é o melhor momento para assumir uma compra nova, se ela for necessária.</p>
+
+  <h2>O que fica de fora</h2>
+  <ul>
+    <li><strong>Compras à vista no cartão.</strong> Mercado, transporte e delivery entram na fatura, mas mudam todo mês.</li>
+    <li><strong>Assinaturas.</strong> Elas não têm fim. Para incluir, use 12 em “Faltam”.</li>
+    <li><strong>Juros por atraso.</strong> Se uma fatura não for paga inteira, use a <a href="/calculadora-juros-do-rotativo/">calculadora do rotativo</a>.</li>
+  </ul>
+</Pagina>
+
+<script>
+  import { iniciar, lerCampo } from "../../lib/calculadora";
+  import { lerNumero } from "../../lib/formato";
+  import { resFaturas } from "../../lib/resultado";
+
+  const lista = document.getElementById("compras")!;
+  const modelo = lista.querySelector(".compra")!.cloneNode(true) as HTMLElement;
+  const renda = document.getElementById("renda") as HTMLInputElement;
+  const campo = (linha: Element, nome: string) => linha.querySelector<HTMLInputElement>(`[data-${nome}]`)!;
+
+  const atualizar = iniciar(() => {
+    let ok = true;
+    const compras = [...lista.querySelectorAll(".compra")].flatMap((linha) => {
+      const parcela = campo(linha, "parcela");
+      const faltam = campo(linha, "faltam");
+      if (!parcela.value.trim() && !faltam.value.trim()) return [];
+      const p = lerNumero(parcela.value);
+      const f = lerNumero(faltam.value);
+      const pOk = p >= 0 && p <= 1e7;
+      const fOk = Number.isInteger(f) && f >= 0 && f <= 480;
+      parcela.setAttribute("aria-invalid", String(!pOk));
+      faltam.setAttribute("aria-invalid", String(!fOk));
+      ok &&= pOk && fOk;
+      return [{ nome: campo(linha, "nome").value.trim(), parcela: p, faltam: f }];
+    });
+    const r = lerCampo(renda);
+    return ok && r !== null ? resFaturas(compras, new Date(), r) : null;
+  });
+
+  document.getElementById("adicionar")!.addEventListener("click", () => {
+    const linha = modelo.cloneNode(true) as HTMLElement;
+    linha.querySelectorAll("input").forEach((i) => (i.value = ""));
+    lista.append(linha);
+    linha.querySelector("input")!.focus();
+  });
+  lista.addEventListener("click", (e) => {
+    const botao = (e.target as Element).closest("button");
+    if (!botao) return;
+    botao.closest(".compra")!.remove();
+    document.getElementById("adicionar")!.focus();
+    atualizar();
+  });
+  atualizar();
+</script>

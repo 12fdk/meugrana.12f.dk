@@ -3,7 +3,7 @@ title: "Quando pedir aumento de limite do cartão (e como se preparar)"
 description: "Descubra quando pedir aumento de limite do cartão e como se preparar: os sinais, os documentos e o momento certo para aumentar o limite sem erros comuns."
 keyword: "quando pedir aumento de limite do cartão"
 publishDate: 2026-08-20
-updatedDate: 2026-12-11
+updatedDate: 2026-12-27
 tags: ["cartão de crédito", "limite", "crédito"]
 relatedSlugs:
   - "limite-baixo-cartao-credito"
@@ -34,6 +34,12 @@ faq:
       proteção ao crédito por um período — e pode afetar o score
       temporariamente. Cada banco tem política diferente; pergunte antes de
       solicitar.
+  - q: "O que é majoração de limite?"
+    a: >-
+      Majoração de limite é o aumento do limite do cartão. Quando a iniciativa
+      é do banco, ele precisa da sua autorização antes de aumentar. Essa
+      autorização pode já estar no contrato, então vale conferir nos ajustes do
+      aplicativo se o aumento automático está ativado.
 cover: "/images/blog/quando-pedir-aumento-de-limite-do-cartao.jpg"
 coverAlt: "Foto: pasta parda fechada sobre uma cadeira laranja na sala de espera de um banco"
 ---
@@ -43,6 +49,14 @@ Você já teve essa sensação: precisava de uma compra um pouco acima do seu li
 A resposta curta: **não é uma questão de sorte, e o momento certo faz toda a diferença.** Pedir aumento de limite no momento errado pode soar como desespero; no momento certo, com os dados certos, é uma conversa que o banco recebe com mais abertura.
 
 Neste post, você vai entender como o banco decide liberar (ou não) um aumento, quais são os sinais de que você está preparado para pedir — e o que fazer quando a resposta vier "não".
+
+## O que é majoração de limite
+
+**Majoração de limite é o nome técnico para aumento de limite.** O termo aparece em contratos, mensagens do banco e nas regras do Banco Central.
+
+Pela Resolução BCB nº 96, de 2021, o banco precisa da sua autorização para aumentar o limite por conta própria. Quando ele reduz, a regra geral é avisar com pelo menos 30 dias de antecedência. Há exceção se o seu perfil de risco piorar: nesse caso, o aviso pode chegar só no momento da redução.
+
+Se você não quer aumentos automáticos, procure essa opção nos ajustes do cartão no aplicativo do banco.
 
 ## Como o banco decide liberar um aumento de limite
 

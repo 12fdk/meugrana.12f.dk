@@ -3,6 +3,7 @@ title: "Compensa pagar dívida? Pagar, negociar ou deixar arder"
 description: "Compensa pagar dívida ou deixar arder? Entenda o prazo de 5 anos dos cadastros, a armadilha de o relógio reiniciar e os 3 caminhos para decidir com calma."
 keyword: "compensa pagar dívida"
 publishDate: 2026-10-15
+updatedDate: 2026-12-27
 tags: ["dívidas", "negociação", "nome sujo"]
 relatedSlugs: ["como-sair-do-rotativo-do-cartao", "minimo-do-cartao-o-que-oculta", "reserva-de-emergencia-para-quem-vive-de-parcelas", "parcela-de-emprestimo-no-orcamento"]
 faq:
@@ -32,6 +33,13 @@ faq:
       compensação costuma ser imediata; no boleto, pode levar até 3 dias
       úteis. Se o nome continuar negativado além disso, guarde o comprovante
       e reclame com o credor, no Procon ou em consumidor.gov.br.
+  - q: "É melhor esperar um feirão de negociação ou tentar acordo direto agora?"
+    a: >-
+      Peça uma proposta direta agora e use o valor total como referência. Se
+      ela couber no seu mês, esperar só acrescenta juros e risco. Se o desconto
+      for pequeno e a dívida for antiga, comparar com a oferta do próximo
+      feirão pode valer a pena. O desconto do feirão depende do credor e não é
+      garantido.
 cover: "/images/blog/compensa-pagar-divida.jpg"
 coverAlt: "Foto: pilha de envelopes lisos emergindo por baixo da porta de entrada de madeira, sobre piso de azulejos, com tapete e planta ao fundo, luz quente de manhã"
 ---
@@ -52,7 +60,7 @@ Pagando, você compra duas coisas: o saldo para de crescer e o nome limpa em dia
 
 Essa é a pergunta que sustenta quase toda a ideia de "deixar arder". Não: o nome não fica sujo para sempre. As regras que valem no Brasil:
 
-- **O cadastro tem teto.** A anotação negativa pode ficar no SPC, no Serasa e afins por, no máximo, 5 anos, contados a partir do vencimento da dívida (art. 43 do Código de Defesa do Consumidor). Passado o prazo, a inscrição sai dos cadastros.
+- **O cadastro tem teto.** A anotação negativa pode ficar no SPC, no Serasa e afins por, no máximo, 5 anos, contados a partir do vencimento da dívida ([art. 43 do Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)). Passado o prazo, a inscrição sai dos cadastros.
 - **A prescrição limita a cobrança judicial.** Para a maioria das dívidas comuns de consumo, o prazo também costuma ser de 5 anos: depois dele, o credor perde o direito de cobrar pela via judicial.
 - **Mas a dívida não apaga.** Prescrever não é perdoar. O registro interno do banco ou da loja continua existindo, e a cobrança por fora da Justiça — telefone, mensagem, carta — pode continuar.
 
@@ -82,6 +90,25 @@ Não existe resposta universal — existe o que cabe na sua vida. Faça as quatr
 **4. Qual é o total da proposta, e não só a parcela?** Peça o valor total por escrito e não feche nada no mesmo dia por pressão. **O total por escrito é a sua principal proteção em qualquer acordo.**
 
 E se a dúvida for maior que a conta: um Procon, a Defensoria Pública ou consumidor.gov.br são portas seguras para orientação. Se o caso tiver processo envolvido, a resposta certa é um advogado — não este texto.
+
+## Esperar um feirão ou tentar acordo direto agora?
+
+Peça a proposta direta agora, mesmo que você pretenda esperar. Ela não obriga a nada e dá o número que falta para comparar. **Sem uma proposta na mão, você não sabe se o desconto do feirão é bom.**
+
+| Situação | O que tende a fazer mais sentido |
+|---|---|
+| A proposta de hoje cabe no mês e o total é aceitável | Fechar agora: os juros param e o nome sai do cadastro antes |
+| Você precisa de crédito ou aluguel nos próximos meses | Negociar agora |
+| Dívida antiga, desconto pequeno e nenhuma urgência | Guardar a proposta e comparar com o próximo feirão |
+| Há processo na Justiça ou ameaça de penhora | Não esperar: procure a Defensoria Pública ou um advogado |
+
+Três cuidados valem nos dois caminhos:
+
+- **O desconto anunciado é um teto.** Cada credor define o seu, e "até 99%" não é o que a maioria das dívidas recebe.
+- **Compare o total, não a parcela.** Use a [calculadora de parcelas](/calculadora-de-parcelas/) para ver quanto o acordo custa até o fim.
+- **Desconfie de taxa para liberar desconto.** Confira se o boleto está no nome do credor e entre pelo site oficial, nunca por link recebido em mensagem.
+
+Os feirões costumam acontecer em campanhas durante o ano. As datas mudam, e a [Serasa publica o calendário](https://www.serasa.com.br/limpa-nome-online/blog/ate-quando-vai-feirao-limpa-nome/) no site dela. Fora da campanha, também dá para negociar com o credor ou registrar a reclamação em [consumidor.gov.br](https://www.consumidor.gov.br/).
 
 ## Exemplo prático
 

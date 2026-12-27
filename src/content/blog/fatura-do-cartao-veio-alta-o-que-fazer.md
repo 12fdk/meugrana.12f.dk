@@ -33,7 +33,7 @@ Você abre o app do banco e sente aquele frio na barriga: a fatura do cartão ve
 
 Vamos em três partes: o que fazer imediatamente, por que a fatura veio alta e como evitar que a próxima te pegue de surpresa.
 
-![Foto: celular com brilho vermelho desfocado sobre a mesa de cabeceira, ao lado de um despertador sem números, no escuro](/images/blog/fatura-alta-inline.jpg)
+<img src="/images/blog/fatura-alta-inline.jpg" alt="Foto: celular com brilho vermelho desfocado sobre a mesa de cabeceira, ao lado de um despertador sem números, no escuro" width="1200" height="700" loading="lazy" />
 
 ## O que fazer agora que a fatura veio alta
 

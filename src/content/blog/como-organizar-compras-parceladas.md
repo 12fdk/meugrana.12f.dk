@@ -34,7 +34,7 @@ Se toda fatura chega maior do que você esperava, provavelmente o problema não 
 
 A boa notícia: aprender como organizar compras parceladas não exige planilha complicada nem curso de finanças. É um processo de seis passos que você faz uma vez e depois só mantém atualizado. Vamos a ele.
 
-![Foto: caixa de sapato com envelopes de papel kraft e abas coloridas sobre toalha xadrez azul](/images/blog/organizar-inline.jpg)
+<img src="/images/blog/organizar-inline.jpg" alt="Foto: caixa de sapato com envelopes de papel kraft e abas coloridas sobre toalha xadrez azul" width="1200" height="700" loading="lazy" />
 
 ## Passo 1: Levante todas as parcelas ativas
 

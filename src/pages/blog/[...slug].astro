@@ -14,6 +14,7 @@ import {
   appStoreBlogUrl,
 } from "../../consts";
 import { getPublishedPosts, postUrl, formatDate, type BlogPost } from "../../utils/blog";
+import { paginasDoPost, paginaUrl } from "../../data/paginas";
 import { readingTime } from "../../utils/readingTime";
 
 export async function getStaticPaths() {
@@ -40,10 +41,14 @@ const minutes = readingTime(post.body ?? "");
 const explicitRelated = post.data.relatedSlugs
   .map((slug) => allPosts.find((p) => p.id === slug))
   .filter((p): p is BlogPost => Boolean(p));
-const related =
-  explicitRelated.length > 0
-    ? explicitRelated
-    : allPosts.filter((p) => p.id !== post.id).slice(0, 3);
+// Posts that list this one also get a link from here, so no post is reachable
+// from a single page only.
+const reverse = allPosts.filter(
+  (p) => p.id !== post.id && p.data.relatedSlugs.includes(post.id) && !explicitRelated.includes(p),
+);
+const curated = [...explicitRelated, ...reverse.slice(0, 3)];
+const related = curated.length > 0 ? curated : allPosts.filter((p) => p.id !== post.id).slice(0, 3);
+const ferramentas = paginasDoPost(post.id);
 
 const ogImage = post.data.cover ? `${SITE}${post.data.cover}` : `${SITE}/images/og-image.jpg`;
 // Blog covers are 1200×700; the site-wide OG fallback is 1200×630.
@@ -172,6 +177,14 @@ const breadcrumbData = {
           <time datetime={post.data.publishDate.toISOString().slice(0, 10)}>
             {formatDate(post.data.publishDate)}
           </time>
+          {
+            modifiedDay !== publishedDay && post.data.updatedDate && (
+              <>
+                {" · Atualizado em "}
+                <time datetime={modifiedDay}>{formatDate(post.data.updatedDate)}</time>
+              </>
+            )
+          }
           {" · "}{minutes} min de leitura · {post.data.author}
         </p>
       </header>
@@ -185,6 +198,7 @@ const breadcrumbData = {
             width="1200"
             height="700"
             loading="eager"
+            fetchpriority="high"
           />
         )
       }
@@ -192,6 +206,21 @@ const breadcrumbData = {
       <div class="blog-content">
         <Content />
       </div>
+
+      {
+        ferramentas.length > 0 && (
+          <section class="blog-related">
+            <h2>Faça a conta e organize</h2>
+            <ul>
+              {ferramentas.map((p) => (
+                <li>
+                  <a href={paginaUrl(p.slug)}>{p.h1}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
 
       {
         post.data.faq.length > 0 && (
@@ -208,7 +237,7 @@ const breadcrumbData = {
       }
 
       <aside class="blog-cta">
-        <img src="/images/app-icon.png" alt="" width="48" height="48" />
+        <img src="/images/app-icon-200.webp" alt="" width="48" height="48" />
         <div>
           <strong>Controle suas parcelas com o MeuGrana</strong>
           <p>Grátis para baixar · Sem cadastro · Dados só no seu iPhone</p>
@@ -216,11 +245,11 @@ const breadcrumbData = {
         <a
           href={appStoreBlogUrl(post.id)}
           class="app-store-badge"
-          aria-label="Download on the App Store"
+          aria-label="Baixar na App Store"
           data-umami-event="app-store-click"
           data-umami-event-placement={`blog-${post.id}`}
         >
-          <img src={APP_STORE_BADGE_URL} data-badge alt="Download on the App Store" height="44" />
+          <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" width="132" height="44" />
         </a>
       </aside>
 

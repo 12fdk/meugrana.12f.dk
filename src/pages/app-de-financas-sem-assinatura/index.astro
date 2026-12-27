@@ -1,0 +1,55 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Recurso from "../../components/Recurso.astro";
+import { PRICE_DISPLAY_PT } from "../../consts";
+
+const faq = [
+  { q: "Existe app de finanças sem mensalidade?", a: `Existe. O MeuGrana é grátis para começar, e o Premium é uma compra única de ${PRICE_DISPLAY_PT} com acesso vitalício. Não há mensalidade nem renovação.` },
+  { q: "O que acontece depois dos 7 dias de Premium?", a: "Nada é cobrado. O app volta para o plano grátis e seus lançamentos continuam lá. Se quiser manter os recursos Premium, você faz a compra única." },
+  { q: "Preciso comprar de novo se trocar de iPhone?", a: "Não. Entre com o mesmo ID Apple e toque em Restaurar compras nos ajustes do app." },
+  { q: "O plano grátis tem anúncio?", a: "Não. O MeuGrana não mostra anúncios." },
+];
+const linhas = [
+  ["Resumo do mês e gráficos por categoria", "Sim", "Sim"],
+  ["PIX, boleto, vale-refeição e contas fixas", "Sim", "Sim"],
+  ["Alertas de fechamento e vencimento", "Sim", "Sim"],
+  ["Cartões e parcelas", "Com limite", "Ilimitados"],
+  ["Projeção de faturas", "Próximas faturas", "12 meses"],
+  ["Categorias personalizadas e relatórios", "Não", "Sim"],
+  ["Exportação CSV e sincronização pelo iCloud", "Não", "Sim"],
+];
+---
+
+<Pagina slug="app-de-financas-sem-assinatura" faq={faq} cta={{ titulo: "Comece no plano grátis", texto: "Teste com as suas parcelas de verdade. A compra só faz sentido se o app ajudar." }}>
+  <p slot="intro">Um app para controlar gastos não precisa virar mais um gasto por mês. No MeuGrana, o básico é grátis e o Premium é pago uma vez só: {PRICE_DISPLAY_PT}, com acesso vitalício.</p>
+
+  <Recurso slot="ferramenta" captura={3} alt="Projeção das próximas faturas do cartão no MeuGrana" origem="pagina-app-de-financas-sem-assinatura">
+    <ul>
+      <li><strong>Sem renovação automática.</strong> Não há nada para cancelar.</li>
+      <li><strong>Sem cadastro.</strong> O app não pede e-mail, CPF nem senha.</li>
+      <li><strong>7 dias de Premium</strong> quando você cadastra a primeira parcela ou o primeiro cartão, sem cobrança no fim.</li>
+      <li><strong>Seus dados ficam no iPhone</strong>, e não em um servidor nosso.</li>
+    </ul>
+  </Recurso>
+
+  <h2>O que cada plano inclui</h2>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Recurso</th><th>Grátis</th><th>Premium</th></tr></thead>
+      <tbody>{linhas.map((l) => <tr>{l.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Compra única ou assinatura: faça a conta</h2>
+  <p>Pegue a mensalidade do app que você usa e multiplique por 12. Uma assinatura de R$ 10 por mês custa R$ 120 por ano e R$ 360 em três anos. Uma compra única custa o mesmo valor no primeiro mês e no terceiro ano.</p>
+  <p>A assinatura pode valer a pena quando o serviço faz algo que custa todo mês para manter, como importar o extrato de vários bancos. O MeuGrana não faz isso: os lançamentos são manuais e ficam no aparelho.</p>
+
+  <h2>Antes de baixar qualquer app de finanças</h2>
+  <ul>
+    <li>Veja na App Store a seção de compras dentro do app. Ela mostra se o preço é por mês, por ano ou único.</li>
+    <li>Confira o que o plano grátis deixa fazer sem pagar.</li>
+    <li>Leia o quadro de privacidade para saber quais dados saem do aparelho.</li>
+    <li>Teste exportar seus dados, se pretende ficar anos com o app.</li>
+  </ul>
+  <p>Para cortar outras cobranças mensais, veja <a href="/blog/como-controlar-gastos-com-assinaturas.html">como controlar gastos com assinaturas</a>.</p>
+</Pagina>

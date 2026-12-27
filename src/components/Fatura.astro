@@ -1,0 +1,8 @@
+---
+// Result panel. `html` is rendered at build time from the default values.
+interface Props { html: string }
+---
+
+<section class="fatura" aria-label="Resultado">
+  <div data-resultado aria-live="polite" aria-atomic="true" set:html={Astro.props.html} />
+</section>

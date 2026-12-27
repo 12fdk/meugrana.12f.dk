@@ -1,6 +1,7 @@
 import type { APIContext } from "astro";
 import { getPublishedPosts, postUrl } from "../utils/blog";
 import { SITE } from "../consts";
+import { paginas, paginaUrl, HUB_URL } from "../data/paginas";
 
 // Hand-built sitemap so /sitemap.xml (already referenced by robots.txt and
 // search consoles) keeps its URL while blog posts are included automatically.
@@ -32,7 +33,7 @@ export async function GET(_context: APIContext) {
 ${[1, 2, 3, 4, 5]
   .map(
     (n) => `    <image:image>
-      <image:loc>${SITE}/images/screenshots/pt-BR/screenshot-${n}.png</image:loc>
+      <image:loc>${SITE}/images/screenshots/pt-BR/screenshot-${n}.webp</image:loc>
     </image:image>`,
   )
   .join("\n")}
@@ -56,17 +57,21 @@ ${[1, 2, 3, 4, 5]
     <loc>${SITE}/terms-of-use.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>${SITE}/llms.txt</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>${SITE}/ai.txt</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.3</priority>
   </url>`;
+
+  const landingUrls = [
+    { url: HUB_URL, atualizado: paginas.map((p) => p.atualizado).sort().at(-1) },
+    ...paginas.map((p) => ({ url: paginaUrl(p.slug), atualizado: p.atualizado })),
+  ]
+    .map(
+      (p) => `  <url>
+    <loc>${SITE}${p.url}</loc>
+    <lastmod>${p.atualizado}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>`,
+    )
+    .join("\n");
 
   const postUrls = posts
     .map((post) => {
@@ -95,6 +100,7 @@ ${[1, 2, 3, 4, 5]
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${staticUrls}
+${landingUrls}
 ${postUrls}
 </urlset>
 `;

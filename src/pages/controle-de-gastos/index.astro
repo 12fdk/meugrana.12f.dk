@@ -1,0 +1,41 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Recurso from "../../components/Recurso.astro";
+
+const faq = [
+  { q: "O app de controle de gastos é grátis?", a: "É grátis para baixar e usar. O plano grátis inclui o resumo do mês, o registro de gastos, os gráficos por categoria e os lembretes. O Premium é opcional e custa um pagamento único." },
+  { q: "Preciso conectar minha conta do banco?", a: "Não. O MeuGrana não usa Open Finance e não pede acesso ao banco. Você registra os gastos e eles ficam no seu iPhone." },
+  { q: "Dá para registrar PIX, boleto e vale-refeição?", a: "Dá. Cada gasto pode ser PIX, débito, crédito, boleto, dinheiro ou vale-refeição, então o resumo mostra também o que não passa pelo cartão." },
+  { q: "O app funciona sem internet?", a: "Funciona. Registrar um gasto, ver as parcelas e abrir o resumo do mês não dependem de conexão." },
+  { q: "Consigo levar os dados para uma planilha?", a: "Consegue. O Premium exporta as transações em CSV, que abre no Excel e no Google Planilhas." },
+];
+---
+
+<Pagina slug="controle-de-gastos" faq={faq} cta={{ titulo: "Anote o próximo gasto no app", texto: "Sem criar conta, sem e-mail e sem CPF. Baixe e comece a registrar." }}>
+  <p slot="intro">Registre o gasto na hora e veja para onde vai o dinheiro do mês. O MeuGrana entende PIX, boleto, vale-refeição e compra parcelada, e não pede acesso ao seu banco.</p>
+
+  <Recurso slot="ferramenta" captura={5} alt="Lista de transações do MeuGrana, com gastos do mês separados por categoria" origem="pagina-controle-de-gastos">
+    <ul>
+      <li><strong>Resumo do mês</strong> com o que entrou, o que saiu e o que sobrou.</li>
+      <li><strong>Gráficos por categoria</strong>, como supermercado, delivery, transporte e farmácia.</li>
+      <li><strong>Contas fixas</strong> que se repetem sozinhas: aluguel, luz, internet, academia.</li>
+      <li><strong>Leitura de comprovante</strong> feita no próprio iPhone.</li>
+    </ul>
+  </Recurso>
+
+  <h2>Um método simples para controlar os gastos do mês</h2>
+  <ol>
+    <li><strong>Comece pelo que é fixo.</strong> Cadastre aluguel, contas da casa, assinaturas e parcelas. Isso já explica boa parte do mês.</li>
+    <li><strong>Anote o resto na hora.</strong> Deixar para a noite faz os gastos pequenos sumirem da memória.</li>
+    <li><strong>Olhe uma vez por semana.</strong> Escolha um dia e veja qual categoria cresceu.</li>
+    <li><strong>Mude uma coisa só.</strong> Corte ou reduza uma categoria no mês seguinte e compare.</li>
+  </ol>
+  <p>Para saber de quanto você parte, calcule antes o seu <a href="/calculadora-salario-liquido/">salário líquido</a>.</p>
+
+  <h2>Por que o gasto no crédito confunde</h2>
+  <p>Uma compra no cartão sai do seu bolso no vencimento, não no dia da compra. Se ela for parcelada, sai em vários meses. Muitos controles somam tudo no dia da compra e o resumo deixa de bater com a conta.</p>
+  <p>O MeuGrana coloca cada compra na fatura certa, conforme o fechamento do cartão. As <a href="/controle-de-parcelas/">parcelas</a> entram uma por mês.</p>
+
+  <h2>Papel, planilha ou app</h2>
+  <p>O melhor controle é aquele que você consegue manter. O papel funciona para poucos gastos. A planilha é ótima para quem gosta de montar relatórios no computador. O app ganha quando você precisa anotar na rua, em poucos segundos. O blog mostra <a href="/blog/como-anotar-gastos-no-celular.html">formas de anotar gastos no celular</a> e ensina a montar uma <a href="/blog/planilha-de-gastos-mensais-alternativa.html">planilha de gastos mensais</a>.</p>
+</Pagina>

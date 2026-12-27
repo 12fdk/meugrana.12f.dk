@@ -3,7 +3,7 @@ title: "Limite baixo no cartão de crédito: o que fazer"
 description: "Entenda por que seu limite de cartão de crédito pode estar baixo e o que fazer: como monitorar o uso e quando pedir um aumento sem repetir erros comuns."
 keyword: "limite baixo cartão crédito"
 publishDate: 2026-08-13
-updatedDate: 2026-12-11
+updatedDate: 2026-12-27
 tags: ["cartão de crédito", "limite", "crédito"]
 relatedSlugs:
   - "parcelas-ocupam-limite-do-cartao"
@@ -31,6 +31,12 @@ faq:
       Ter mais um cartão não aumenta o limite do anterior — cada cartão tem seu
       próprio limite. Mas um segundo cartão com limite próprio dá mais espaço
       total para compras. O risco é se os dois limitarem juntos no momento errado.
+  - q: "Como saber se o cartão tem limite?"
+    a: >-
+      Abra o aplicativo do banco e procure o limite disponível, que é o que
+      ainda pode ser usado. O limite total também aparece na fatura. Se você
+      parcelou compras, o valor que falta pagar continua ocupando o limite até
+      as parcelas serem quitadas.
 cover: "/images/blog/limite-baixo-cartao-credito.jpg"
 coverAlt: "Foto: cartão escuro sem texto encaixado pela metade em um caixa eletrônico, à noite, com chuva no vidro"
 ---
@@ -40,6 +46,15 @@ Você precisa fazer uma compra grande — uma tela de 55 polegadas, um jantar es
 Esse cenário é mais comum do que você imagina. O limite do cartão de crédito não é um número fixo que você escolhe. É uma linha que o banco traça para você, baseada em uma avaliação de risco que leva meses ou até anos para mudar. E quando ela não muda quando você gostaria, a frustração é grande.
 
 Neste post, você vai entender por que o seu limite pode estar baixo, o que o banco analisa na hora de definir (ou não aumentar) essa linha, e — o mais importante — **o que você pode fazer de verdade para mudar esse número**.
+
+## Como saber o limite do cartão
+
+O limite aparece em três lugares: no aplicativo do banco, na fatura e na central de atendimento. Procure por dois números diferentes:
+
+- **Limite total:** quanto o banco liberou para você.
+- **Limite disponível:** quanto ainda dá para usar hoje.
+
+A conta é: **limite disponível = limite total − fatura aberta − parcelas que ainda vão vencer**. Com R$ 3.000 de limite, R$ 400 na fatura e R$ 1.200 em parcelas futuras, sobram R$ 1.400. Por isso o cartão pode ser recusado mesmo com a fatura baixa. Veja em detalhe [como as parcelas ocupam o limite](/blog/parcelas-ocupam-limite-do-cartao.html).
 
 ## Por que meu limite de cartão fica baixo?
 

@@ -45,7 +45,7 @@ Antes de comparar, vale definir o critério. Para resolver o problema das compra
 
 Com esses critérios em mente, vamos às opções.
 
-![Foto: celular sobre o tecido verde de um sofá, tela com marcas de verificação verdes e sem texto](/images/blog/app-features-inline.jpg)
+<img src="/images/blog/app-features-inline.jpg" alt="Foto: celular sobre o tecido verde de um sofá, tela com marcas de verificação verdes e sem texto" width="1200" height="700" loading="lazy" />
 
 ## As opções para controlar parcelas em 2026
 

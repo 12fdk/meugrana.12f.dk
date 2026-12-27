@@ -2,17 +2,21 @@
 import { APP_STORE_URL, APP_STORE_BADGE_URL } from "../consts";
 ---
 
-<section class="download-cta" id="download" aria-label="Download">
+<section class="download-cta" id="download" aria-label="Baixar o MeuGrana">
   <div class="container fade-in">
-    <h2 data-i18n="cta.title">Comece a controlar seu dinheiro hoje</h2>
-    <p data-i18n="cta.subtitle">Baixe o MeuGrana gratuitamente e veja para onde vai cada real.</p>
+    <h2>Comece a controlar seu dinheiro hoje</h2>
+    <p>Baixe o MeuGrana gratuitamente e veja para onde vai cada real.</p>
     <a href={APP_STORE_URL} class="app-store-badge"
-      aria-label="Download on the App Store"
+      aria-label="Baixar na App Store"
       data-umami-event="app-store-click"
       data-umami-event-placement="bottom-cta">
-      <img src={APP_STORE_BADGE_URL} data-badge alt="Download on the App Store" height="54" />
+      <img src={APP_STORE_BADGE_URL} alt="Baixar na App Store" width="162" height="54" />
     </a>
-    <p class="hero-microcopy" data-i18n="hero.microcopy">
+    <figure class="download-qr">
+      <img src="/images/qr-app-store.svg" alt="QR code que abre o MeuGrana na App Store" width="132" height="132" loading="lazy" />
+      <figcaption>No computador? Aponte a câmera do iPhone.</figcaption>
+    </figure>
+    <p class="hero-microcopy">
       Grátis para baixar · Sem cadastro · Dados só no seu iPhone
     </p>
   </div>

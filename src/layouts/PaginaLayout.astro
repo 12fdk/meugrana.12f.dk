@@ -1,0 +1,166 @@
+---
+// Search landing pages (calculators and app pages). Metadata comes from
+// src/data/paginas.ts; the page passes its FAQ and its body. FAQ text and
+// FAQPage JSON-LD share one source, like the blog.
+import Layout from "./Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import AppCta from "../components/AppCta.astro";
+import StickyDownload from "../components/StickyDownload.astro";
+import { SITE, ORG_ID, WEBSITE_ID, PERSON_ID, AUTHOR_NAME, APP_STORE_URL, IOS_REQUIREMENT_EN, PRICE_BRL } from "../consts";
+import { pagina, paginaUrl, HUB_URL } from "../data/paginas";
+import { getPublishedPosts, postUrl, formatDate } from "../utils/blog";
+
+interface Props {
+  slug: string;
+  faq: { q: string; a: string }[];
+  cta: { titulo: string; texto: string };
+}
+
+const { slug, faq, cta } = Astro.props;
+const p = pagina(slug);
+const canonical = `${SITE}${paginaUrl(slug)}`;
+const eCalculadora = p.tipo === "calculadora";
+const posts = (await getPublishedPosts()).filter((x) => p.posts.includes(x.id));
+const migalhas = [
+  { nome: "Início", url: "/" },
+  ...(eCalculadora ? [{ nome: "Calculadoras", url: HUB_URL }] : []),
+  { nome: p.nome, url: paginaUrl(slug) },
+];
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": canonical,
+      url: canonical,
+      name: p.title,
+      description: p.description,
+      inLanguage: "pt-BR",
+      dateModified: p.atualizado,
+      isPartOf: { "@id": WEBSITE_ID },
+      author: { "@id": PERSON_ID },
+      publisher: { "@id": ORG_ID },
+      mainEntity: { "@id": `${canonical}#app` },
+    },
+    eCalculadora
+      ? {
+          "@type": "WebApplication",
+          "@id": `${canonical}#app`,
+          name: p.h1,
+          url: canonical,
+          description: p.description,
+          applicationCategory: "FinanceApplication",
+          operatingSystem: "Any",
+          browserRequirements: "Requires JavaScript",
+          inLanguage: "pt-BR",
+          isAccessibleForFree: true,
+          offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
+          publisher: { "@id": ORG_ID },
+        }
+      : {
+          "@type": "MobileApplication",
+          "@id": `${canonical}#app`,
+          name: "MeuGrana",
+          alternateName: "MeuGrana: Parcelas & Finanças",
+          operatingSystem: IOS_REQUIREMENT_EN,
+          applicationCategory: "FinanceApplication",
+          description: p.description,
+          inLanguage: "pt-BR",
+          installUrl: APP_STORE_URL,
+          offers: [
+            { "@type": "Offer", name: "Grátis", price: "0", priceCurrency: "BRL" },
+            { "@type": "Offer", name: "Premium (compra única)", price: PRICE_BRL, priceCurrency: "BRL" },
+          ],
+          publisher: { "@id": ORG_ID },
+        },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: migalhas.map((m, i) => ({ "@type": "ListItem", position: i + 1, name: m.nome, item: `${SITE}${m.url}` })),
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+  ],
+};
+const og = `${SITE}/images/og-image.jpg`;
+---
+
+<Layout title={p.title} description={p.description} canonical={canonical}>
+  <Fragment slot="head">
+    <meta property="og:title" content={p.title} />
+    <meta property="og:description" content={p.description} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:alt" content="MeuGrana, controle de parcelas e cartão de crédito no iPhone" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="MeuGrana" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={p.title} />
+    <meta name="twitter:description" content={p.description} />
+    <meta name="twitter:image" content={og} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  </Fragment>
+
+  <Navbar root />
+
+  <main class="pagina">
+    <div class="pagina-largura">
+      <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+        {migalhas.map((m, i) =>
+          i < migalhas.length - 1 ? (
+            <Fragment><a href={m.url}>{m.nome}</a><span aria-hidden="true"> / </span></Fragment>
+          ) : (
+            <span aria-current="page">{m.nome}</span>
+          ),
+        )}
+      </nav>
+      <h1>{p.h1}</h1>
+      <div class="pagina-intro"><slot name="intro" /></div>
+      <slot name="ferramenta" />
+      <div class="blog-content"><slot /></div>
+
+      <AppCta titulo={cta.titulo} texto={cta.texto} origem={`pagina-${slug}`} />
+
+      <section class="pagina-faq">
+        <h2>Perguntas frequentes</h2>
+        {faq.map((f) => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </section>
+
+      <nav class="pagina-relacionadas" aria-label="Continue por aqui">
+        <div>
+          <h2>Calcule e compare</h2>
+          <ul>
+            {p.relacionadas.map(pagina).map((r) => <li><a href={paginaUrl(r.slug)}>{r.h1}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h2>Leia no blog</h2>
+          <ul>
+            {posts.map((x) => <li><a href={postUrl(x)}>{x.data.title}</a></li>)}
+          </ul>
+        </div>
+      </nav>
+
+      <p class="blog-meta">
+        Escrito por <a href="/sobre.html" rel="author">{AUTHOR_NAME}</a>. Atualizado em
+        <time datetime={p.atualizado}>{formatDate(new Date(p.atualizado))}</time>.
+        {eCalculadora && " Os resultados são estimativas e não substituem a proposta do banco nem o holerite."}
+      </p>
+    </div>
+  </main>
+
+  <Footer root />
+  <StickyDownload />
+  <script is:inline src="/js/main.js" defer></script>
+</Layout>

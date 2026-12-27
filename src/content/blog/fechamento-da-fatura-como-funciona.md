@@ -3,7 +3,7 @@ title: "Fechamento da fatura do cartão: o que é e melhor dia de compra"
 description: "Fechamento da fatura é o dia em que o banco encerra as compras do mês. Veja quando a fatura fecha, a diferença para o vencimento e o melhor dia de compra."
 keyword: "fechamento da fatura"
 publishDate: 2026-07-16
-updatedDate: 2026-12-11
+updatedDate: 2026-12-27
 tags: ["cartão de crédito", "fatura", "fechamento"]
 relatedSlugs: ["fatura-do-cartao-veio-alta-o-que-fazer", "como-organizar-compras-parceladas", "parcelas-ocupam-limite-do-cartao", "limite-baixo-cartao-credito", "quando-pedir-aumento-de-limite-do-cartao"]
 faq:
@@ -88,6 +88,8 @@ Anote as datas de cada cartão que você usa. É informação pequena que muda d
 ## O "melhor dia de compra"
 
 Muitos bancos exibem no app um "melhor dia de compra". Em geral é o próprio dia do fechamento (é assim no Nubank) ou o dia logo depois dele, conforme o banco. A lógica é simples: **comprando logo depois do fechamento, você ganha o prazo máximo até o pagamento** — a compra passa quase um mês dentro da janela da próxima fatura e ainda tem os dias entre fechamento e vencimento. Dependendo das datas do seu cartão, isso pode chegar a cerca de 40 dias entre a compra e o dia de pagar por ela.
+
+Para não fazer a conta de cabeça, coloque suas datas na [calculadora de melhor dia de compra](/melhor-dia-de-compra-do-cartao/). Ela mostra em qual fatura a compra entra e quantos dias você tem até pagar.
 
 Dois avisos honestos sobre esse truque:
 

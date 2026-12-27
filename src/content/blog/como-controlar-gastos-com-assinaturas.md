@@ -3,6 +3,7 @@ title: "Como controlar gastos com assinaturas: auditoria em 4 passos"
 description: "Assinaturas são parcelas que nunca acabam. Aprenda a controlar gastos com assinaturas em 4 passos: levante na fatura, some o ano, avalie o uso e corte."
 keyword: "controlar gastos com assinaturas"
 publishDate: 2026-07-16
+updatedDate: 2026-12-27
 tags: ["assinaturas", "gastos recorrentes", "organização"]
 relatedSlugs: ["planilha-de-gastos-mensais-alternativa", "como-evitar-compras-por-impulso", "assinatura-mensal-ou-anual"]
 faq:
@@ -90,6 +91,19 @@ Com a classificação pronta, a decisão quase se toma sozinha. No exemplo inven
 Entre cortar e manter existe o meio-termo que muita gente esquece: **rebaixar o plano**. Muitos serviços têm versões mais baratas (com anúncios, menos telas, menos recursos) que atendem quem usa pouco. Antes de cancelar de vez, vale um minuto na página de planos do serviço para conferir se existe um degrau abaixo do seu.
 
 E não trate o corte como sentença definitiva: assinatura cancelada pode ser reassinada em dois cliques no mês em que fizer falta. Essa reversibilidade é justamente o que torna o corte fácil de decidir — o risco de errar é quase zero.
+
+## Como controlar os pagamentos de assinaturas todo mês
+
+Depois da auditoria, mantenha uma lista com quatro colunas: serviço, valor, dia da cobrança e forma de pagamento. Exemplo:
+
+| Assinatura | Valor | Dia | Onde cobra |
+|---|---|---|---|
+| Streaming de vídeo | R$ 44,90 | 5 | Cartão A |
+| Música | R$ 23,90 | 12 | Cartão A |
+| Academia | R$ 119,90 | 10 | Débito em conta |
+| Armazenamento na nuvem | R$ 9,90 | 20 | Loja de aplicativos |
+
+Os valores são só ilustrativos. O total dá R$ 198,60 por mês, ou R$ 2.383,20 por ano. Reunir as cobranças em um cartão só facilita a conferência. Para acompanhar pelo celular, cadastre cada uma como gasto recorrente em um [app de controle de gastos](/controle-de-gastos/).
 
 ## Truques para o total não voltar a crescer
 

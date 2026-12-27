@@ -32,6 +32,9 @@ pnpm preview
 astro.config.mjs            # site URL, build.format:'file' (keeps *.html URLs)
 src/
   consts.ts                 # SITE, App Store URL/badge constants
+  data/paginas.ts           # list of calculators + app pages: titles, links, dates
+  lib/                      # calculator maths (calc.ts), formatting, result HTML, form wiring
+  layouts/PaginaLayout.astro # shell of those pages (FAQ, JSON-LD, related links)
   layouts/Layout.astro      # shared head (meta, favicons, stylesheet, Umami)
   components/               # Navbar, Hero, Features, Screenshots, Premium,
                             #   DownloadCta, Footer
@@ -41,26 +44,47 @@ src/
     404.astro               # standalone error page
     llms.txt.ts             # generated /llms.txt (GEO facts + blog index)
     ai.txt.ts               # generated /ai.txt (short citation fact sheet)
+    <slug>/index.astro      # one per entry in data/paginas.ts, served at /<slug>/
+    calculadoras/index.astro # hub of the calculators
     sitemap.xml.ts          # sitemap, including blog covers
 public/                     # copied verbatim into dist/
   CNAME                     # GitHub Pages custom domain
   css/style.css             # all styles (CSS custom properties)
-  js/main.js                # i18n, scroll animations, mobile nav
-  images/screenshots/       # locale-specific: pt-BR/ and en-US/ (1-5.png)
+  js/main.js                # scroll animations, mobile nav, sticky download
+  images/screenshots/       # pt-BR/ (1-5.png)
   robots.txt
 ```
 
 **Important:** `build.format: 'file'` in `astro.config.mjs` makes `src/pages/foo.astro` emit `/foo.html` so URLs from the pre-Astro site keep working. Keep this until redirects are set up.
 
-### Internationalization (i18n)
+### Language
 
-Client-side language switching implemented in `public/js/main.js`:
-- Translation dictionary maps `data-i18n` attributes to PT-BR/EN-US strings
-- Language preference persisted in LocalStorage
-- Browser language auto-detected on first visit
-- Screenshots swap between `images/screenshots/pt-BR/` and `images/screenshots/en-US/`
+The site is **pt-BR only**: the app is for Brazil. Do not add a language switch. The old one translated the page for any non-Portuguese browser, and Googlebot is one, so Google saw an English homepage (#96). The privacy policy keeps its English legal text.
 
-When adding translatable text, add `data-i18n="key"` to the element (PT-BR text as the static default) and add both `pt` and `en` entries in the `translations` object in `public/js/main.js`.
+### Search landing pages
+
+Calculators and app pages live in `src/data/paginas.ts` (title ≤ 60, description ≤ 160, related pages, blog posts). A new entry plus `src/pages/<slug>/index.astro` reaches the hub, footer, homepage, matching posts, `sitemap.xml` and `llms.txt` by itself. Set `atualizado` when the text changes.
+
+**Every January:** update the INSS and IRRF tables in `src/lib/calc.ts` (`ANO_TABELAS`), their tests, and the table on `/calculadora-salario-liquido/`.
+
+### Analytics (Umami)
+
+`Layout.astro` loads Umami on the production domain only (`data-domains`), then `js/track.js`. No event carries what a visitor types.
+
+| Event | Data | Meaning |
+|---|---|---|
+| `app-store-click` | `placement` | Click on an App Store link |
+| `app-store-visto` | `placement` | That button was on screen (once per page view): clicks ÷ views |
+| `calculadora-inicio`, `calculadora-resultado` | `calculadora` | First edit; valid result after 1.5 s without typing |
+| `calculadora-click`, `blog-click` | `placement` | Click on a call to action that leads there |
+| `link-interno`, `link-externo` | `destino` | Link in the page content |
+| `rolagem` | `ate` | 25, 50, 75, 100% of the content seen |
+| `leitura-30s` | | 30 s with the tab visible |
+| `faq-aberta` | `pergunta` | FAQ item opened |
+| `barra-fechada`, `email-click` | | Download bar dismissed; mail link |
+| `erro-404` | `caminho`, `origem` | Broken URL and where it came from |
+
+Page views, referrers, UTM tags and Core Web Vitals are automatic. The desktop QR code uses the App Store campaign `site-qr`.
 
 ### CSS Design System
 
@@ -75,14 +99,13 @@ Uses IntersectionObserver for fade-in effects. Respects `prefers-reduced-motion`
 
 ## Testing
 
-`tools/test_app_store_links.py` guards three things (12fdk/meugrana#394): every App Store link carries `ct=` **and** `pt=127521693` (without `pt`, App Store Connect cannot attribute web downloads), the layout has the `apple-itunes-app` Smart App Banner, and every prose price matches `PRICE_DISPLAY_*` in `src/consts.ts`. Other automated tests are for the blog job's tools — the topic digest (`tools/reddit-topics.py`) and the cover post-process (`scripts/gen_blog_covers.py --publish`, needs Pillow). unittest, no network:
+`tools/test_app_store_links.py` guards three things (12fdk/meugrana#394): every App Store link carries `ct=` **and** `pt=127521693` (without `pt`, App Store Connect cannot attribute web downloads), the layout has the `apple-itunes-app` Smart App Banner, and every prose price matches `PRICE_DISPLAY_*` in `src/consts.ts` (prices live in `src/data/faq.ts` and `src/consts.ts`). Other automated tests are for the blog job's tools — the topic digest (`tools/reddit-topics.py`) and the cover post-process (`scripts/gen_blog_covers.py --publish`, needs Pillow). unittest, no network:
 
 ```bash
 python3 -m unittest discover -s tools -p 'test_*.py'
 ```
 
-CI just runs `pnpm build`. The Hermes blog job builds with **npm** (no pnpm in its container); its brief is `scripts/BLOG_POST_PROMPT.md`. For the site itself, manually verify:
-- Both languages (toggle in nav)
+After a build, `python3 tools/check_dist.py` checks every page: language, one h1, links, anchors, image sizes, JSON-LD, canonical and sitemap. `node --test tools/calc.test.ts` tests the calculator maths. CI runs all of these. The Hermes blog job builds with **npm** (no pnpm in its container); its brief is `scripts/BLOG_POST_PROMPT.md`. For the site itself, manually verify:
 - Mobile and desktop viewports
 - iOS Safari (primary target audience)
 

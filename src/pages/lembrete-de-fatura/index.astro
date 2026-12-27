@@ -1,0 +1,49 @@
+---
+import Pagina from "../../layouts/PaginaLayout.astro";
+import Recurso from "../../components/Recurso.astro";
+
+const faq = [
+  { q: "Quando o app avisa sobre a fatura?", a: "O MeuGrana avisa 3 dias antes do fechamento do cartão e no dia do vencimento. Ele também pode avisar quais faturas vencem nos próximos dias. Você escolhe os avisos nos ajustes." },
+  { q: "O lembrete de fatura é grátis?", a: "É. Os alertas de fechamento e de vencimento fazem parte do plano grátis." },
+  { q: "O aviso funciona sem internet?", a: "Funciona. Os lembretes são agendados no próprio iPhone. Basta permitir as notificações do app." },
+  { q: "Dá para criar lembrete de boleto e conta fixa?", a: "Dá. Cadastre a conta como recorrente, com o dia do mês, e o app pode lembrar você quando a data chegar." },
+  { q: "O app paga a fatura para mim?", a: "Não. Ele só avisa. Para o pagamento sair sozinho, ative o débito automático no seu banco e use o lembrete para conferir o valor antes." },
+];
+---
+
+<Pagina slug="lembrete-de-fatura" faq={faq} cta={{ titulo: "Cadastre as datas uma vez", texto: "Informe o fechamento e o vencimento de cada cartão. Os avisos passam a chegar todo mês." }}>
+  <p slot="intro">Dois avisos resolvem quase todo problema com fatura: um antes de fechar, quando ainda dá para segurar uma compra, e outro no dia de pagar. O MeuGrana envia os dois para cada cartão.</p>
+
+  <Recurso slot="ferramenta" captura={1} alt="Resumo do mês no MeuGrana, com as próximas faturas a vencer" origem="pagina-lembrete-de-fatura">
+    <ul>
+      <li><strong>3 dias antes do fechamento:</strong> última chance de deixar uma compra para a próxima fatura.</li>
+      <li><strong>No dia do vencimento:</strong> o lembrete para pagar sem atraso.</li>
+      <li><strong>Pagamentos da semana:</strong> as faturas que vencem nos próximos dias, em um só aviso.</li>
+      <li><strong>Mês pesado à frente:</strong> aviso quando as parcelas se acumulam.</li>
+    </ul>
+  </Recurso>
+
+  <h2>Quanto custa esquecer uma fatura</h2>
+  <p>O atraso traz multa, juros de mora e os juros sobre o valor que ficou aberto. O <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" rel="noopener">Código de Defesa do Consumidor</a> limita a multa por atraso a 2% da prestação. Os juros pesam bem mais. Simule o seu caso na <a href="/calculadora-juros-do-rotativo/">calculadora do rotativo</a>.</p>
+
+  <h2>Como criar o lembrete de vencimento da fatura</h2>
+  <ol>
+    <li>Baixe o MeuGrana e permita as notificações.</li>
+    <li>Cadastre o cartão com o dia de fechamento e o dia de vencimento. As duas datas aparecem na fatura.</li>
+    <li>Abra os ajustes do app e escolha os avisos que quer receber.</li>
+    <li>Repita para os outros cartões.</li>
+  </ol>
+
+  <h2>Lembrete, calendário ou débito automático</h2>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Opção</th><th>Evita o atraso</th><th>Mostra o valor antes</th></tr></thead>
+      <tbody>
+        <tr><td>Alarme no calendário</td><td>Se você agir</td><td>Não</td></tr>
+        <tr><td>Débito automático</td><td>Se houver saldo</td><td>Não</td></tr>
+        <tr><td>MeuGrana</td><td>Se você agir</td><td>Sim, pelo que você lançou</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>As opções se somam. O débito automático paga e o lembrete dá tempo de conferir a fatura e o saldo.</p>
+</Pagina>
