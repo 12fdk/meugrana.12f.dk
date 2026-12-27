@@ -50,9 +50,7 @@ export function appStoreBlogUrl(slug: string): string {
   return appStoreCampaignUrl(`blog-${slug}`);
 }
 
-// Localized "Download on the App Store" badges. The pt-BR badge is the static
-// default (page default language); js/main.js swaps `img[data-badge]` sources
-// when the language is toggled.
+// pt-BR "Download on the App Store" badge (the page's language).
 export const APP_STORE_BADGE_BASE =
   "https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/";
 
@@ -63,17 +61,16 @@ export const APP_STORE_BADGE_URL = `${APP_STORE_BADGE_BASE}pt-br?size=250x83`;
 // the copy Google and the AI crawlers read. Raised to R$ 29,90 on 2026-09-11,
 // back to R$ 19,90 on ~2026-09-20 (the site kept saying 29,90 until #394).
 // When it changes: edit here, then grep for the display strings in
-// src/data/faq.ts, src/pages/*.astro, src/utils/aiDiscovery.ts and the blog,
-// and run `node scripts/sync-faq-i18n.mjs`.
+// src/data/faq.ts, src/pages/*.astro, src/utils/aiDiscovery.ts and the blog.
 export const PRICE_BRL = "19.90";        // schema.org numeric, BRL
 export const PRICE_DISPLAY_PT = "R$ 19,90";
 export const PRICE_DISPLAY_EN = "R$ 19.90";
 
 // Homepage meta description. Also the WebSite JSON-LD description.
-// Free-plan-safe: the 12-month projection is Premium (see public/js/main.js).
+// Free-plan-safe: the 12-month projection is Premium (see src/components/Pricing.astro).
 export const SITE_DESCRIPTION =
   "App de parcelas exclusivo para iPhone, feito para o Brasil: acompanhe cartões e a projeção das próximas faturas. Grátis, sem cadastro e sem conectar o banco.";
 
-// faq.q7 in public/js/main.js. There is no Android app.
+// faq.q7 in src/data/faq.ts. There is no Android app.
 export const IOS_REQUIREMENT_PT = "iPhone (iOS 17 ou superior)";
 export const IOS_REQUIREMENT_EN = "iPhone (iOS 17 or later)";

@@ -45,22 +45,12 @@ src/
 public/                     # copied verbatim into dist/
   CNAME                     # GitHub Pages custom domain
   css/style.css             # all styles (CSS custom properties)
-  js/main.js                # i18n, scroll animations, mobile nav
-  images/screenshots/       # locale-specific: pt-BR/ and en-US/ (1-5.png)
+  js/main.js                # scroll animations, mobile nav, sticky download
+  images/screenshots/       # pt-BR/ (1-5.png)
   robots.txt
 ```
 
 **Important:** `build.format: 'file'` in `astro.config.mjs` makes `src/pages/foo.astro` emit `/foo.html` so URLs from the pre-Astro site keep working. Keep this until redirects are set up.
-
-### Internationalization (i18n)
-
-Client-side language switching implemented in `public/js/main.js`:
-- Translation dictionary maps `data-i18n` attributes to PT-BR/EN-US strings
-- Language preference persisted in LocalStorage
-- Browser language auto-detected on first visit
-- Screenshots swap between `images/screenshots/pt-BR/` and `images/screenshots/en-US/`
-
-When adding translatable text, add `data-i18n="key"` to the element (PT-BR text as the static default) and add both `pt` and `en` entries in the `translations` object in `public/js/main.js`.
 
 ### CSS Design System
 
@@ -75,14 +65,13 @@ Uses IntersectionObserver for fade-in effects. Respects `prefers-reduced-motion`
 
 ## Testing
 
-`tools/test_app_store_links.py` guards three things (12fdk/meugrana#394): every App Store link carries `ct=` **and** `pt=127521693` (without `pt`, App Store Connect cannot attribute web downloads), the layout has the `apple-itunes-app` Smart App Banner, and every prose price matches `PRICE_DISPLAY_*` in `src/consts.ts`. Other automated tests are for the blog job's tools — the topic digest (`tools/reddit-topics.py`) and the cover post-process (`scripts/gen_blog_covers.py --publish`, needs Pillow). unittest, no network:
+`tools/test_app_store_links.py` guards three things (12fdk/meugrana#394): every App Store link carries `ct=` **and** `pt=127521693` (without `pt`, App Store Connect cannot attribute web downloads), the layout has the `apple-itunes-app` Smart App Banner, and every prose price matches `PRICE_DISPLAY_*` in `src/consts.ts` (prices live in `src/data/faq.ts` and `src/consts.ts`). Other automated tests are for the blog job's tools — the topic digest (`tools/reddit-topics.py`) and the cover post-process (`scripts/gen_blog_covers.py --publish`, needs Pillow). unittest, no network:
 
 ```bash
 python3 -m unittest discover -s tools -p 'test_*.py'
 ```
 
 CI just runs `pnpm build`. The Hermes blog job builds with **npm** (no pnpm in its container); its brief is `scripts/BLOG_POST_PROMPT.md`. For the site itself, manually verify:
-- Both languages (toggle in nav)
 - Mobile and desktop viewports
 - iOS Safari (primary target audience)
 

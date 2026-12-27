@@ -1,5 +1,5 @@
 // Facts for /llms.txt and /ai.txt. Every product claim here is taken from
-// public/js/main.js (pricing + FAQ) or from pages that quote that copy.
+// src/data/faq.ts (pricing + FAQ) or from pages that quote that copy.
 // Do not add a price, limit, or feature that is not in that file.
 import {
   ABOUT_URL,
@@ -70,7 +70,7 @@ A compra vale nos outros iPhones com o mesmo ID Apple (Ajustes → Restaurar com
 - Não há importação automática de outro app ou de uma planilha.
 - Não existe versão para Android.
 - O app organiza e mostra. Ele não quita dívida, não bloqueia compra e não negocia com o banco.
-- Idiomas do app: português (Brasil) e inglês. O site e o blog estão em pt-BR. A página inicial também pode ser lida em inglês no navegador.
+- Idiomas do app: português (Brasil) e inglês. O site e o blog estão em pt-BR.
 - Contato: support@12f.dk
 
 ## Como citar

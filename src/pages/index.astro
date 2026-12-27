@@ -51,7 +51,7 @@ const structuredData = {
     "Modo escuro (Premium)",
     "Leitura de comprovante no próprio iPhone",
   ],
-  inLanguage: ["pt-BR", "en-US"],
+  inLanguage: ["pt-BR"],
   availableCountry: "BR",
   offers: [
     {
@@ -91,14 +91,10 @@ const structuredData = {
 };
 ---
 
-<Layout title={title} description={description} canonical={`${SITE}/`} i18n>
+<Layout title={title} description={description} canonical={`${SITE}/`}>
   <Fragment slot="head">
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-
-    {/* No hreflang: the EN translation is client-side only (js/main.js), so
-        there is no distinct EN URL to annotate. hreflang variants pointing at
-        the same URL are invalid. Reinstate if a prerendered /en/ page ships. */}
 
     <!-- Open Graph -->
     <meta property="og:title" content={title} />
@@ -111,7 +107,6 @@ const structuredData = {
     <meta property="og:url" content={`${SITE}/`} />
     <meta property="og:site_name" content="MeuGrana" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:locale:alternate" content="en_US" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -124,7 +119,7 @@ const structuredData = {
     <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </Fragment>
 
-  <Navbar langToggle />
+  <Navbar />
 
   <main>
     <Hero rating={appStore.rating} ratingCount={appStore.ratingCount} />
