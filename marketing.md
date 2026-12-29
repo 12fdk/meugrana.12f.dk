@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-25 (dec28-5 built: chalk-on-blackboard Cena reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-29 (jan4-1 built: cut-paper collage Placar reel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
 
 ## 1. What this is & how it's updated
 
@@ -718,6 +718,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-17 | cmxrh03xa0015uw99kvbki0mt "Réveillon em 6x de R$ 250: são R$ 1.500 em seis faturas." (reel-placar, video, dec-21-3) | IG r0/l0/c0/s0/sh0 · FB plays 0/reactions 0/eng 0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: Placar Réveillon, quarto noturno com luar frio, bold/laranja, music v? — reach 0, não bateu a mediana dos revisados. Ações §7 desligadas em EXPLORE. |
 | 2026-12-25 | cmy2w76zq000buwafr68or0x7 "Meta de 2027: planilha de gastos." (reel-chalk, Cena) | created ready via Postiz, slot 2026-12-25T15:00Z | BUILT | dec28-5 EXPLORE: primeira Cena em giz sobre quadro-negro (verde-ardósia, 3 stills novos + 2 crops de B, grid de 10 linhas); clean/menta #e5f2ee, music v1 (livre nas últimas 6). Cenário 10xR$120=1.200. Claims verbatim §5. Gate 1 PASS r1; Claude PASS r1 (2 minors, 1 corrigido). Funnel 7d 0 social/0 taps → product-focused. |
 | 2026-12-29 | cmxx7583d000duw8tq1eviqe7 "Virou o ano, mas a parcela não virou junto. 🎆" (carousel-tipo, carousel, dec-28-1) | IG r0/l0/c0/s0/sh0 · FB imp0/rec0/clicks0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: §7 ações desligadas; experimento (carrossel 100% tipográfico) não bateu a mediana (reach 0 = mediana 0). |
+| 2026-12-29 | cmy8m1dlt0012uwafyg8bqrdb "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." (reel-recorte, Placar) | created ready via Postiz, slot 2026-12-29T15:00Z (Tue) | BUILT | jan4-1 EXPLORE: primeira colagem de papel recortado (recorta-e-cola) — fatura como tiras de papel rasgado em camadas, garagem de papel à noite; bold/vermelho #ff4d4f, music v3 (única livre nas últimas 6). Conta 540+420+350=1.310, +830=2.140. Claims verbatim. Gate 1 PASS r1; Claude PASS r1 (1 minor: still-c fundo fotoreal — re-renderizado). |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
