@@ -362,8 +362,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 | Week of | # | Format | Series | Feature / message | Hook (pt-BR, first 1–2 s) | Look / scene (start point; must differ from recent looks) | Status |
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
-| Jan 4 | 1 | Reel | Placar | Fatura comprometida | "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." | garage at night, car under a green cover, flash; bold/vermelho | built 2026-12-29 postiz:cmy8m1dlt0012uwafyg8bqrdb |
-| Jan 4 | 2 | Carousel | Conta de padaria | Parcelas por cartão | "Material escolar em 5x: some com as parcelas que já estão rodando." | new school backpack on a bed, coloured pencils, saturated morning light | queued |
+| Jan 4 | 2 | Carousel | Conta de padaria | Parcelas por cartão | "Material escolar em 5x: some com as parcelas que já estão rodando." | new school backpack on a bed, coloured pencils, saturated morning light | built 2026-12-30 postiz:cmya1gqkt001cuwaf7c22fff5 |
 | Jan 4 | 3 | Reel | Cena | Fatura alta (blog guide) | "A fatura de janeiro veio alta? Primeiro passo: não pagar só o mínimo." | building stairwell at night, fluorescent tube, green-painted walls; editorial/noite | queued |
 | Jan 4 | 4 | Reel | Cena | Comprovante | "Paguei a matrícula. Compartilhei o comprovante. Lançamento pronto." | school gate in the morning, closed, yellow wall; jade/clean | queued |
 | Jan 4 | 5 | Reel | No app | Teste (7 dias de Premium) | "Ventilador novo em 5x no calor de janeiro? Cadastra a 1ª parcela e libera 7 dias de Premium, sem cobrança." | real footage (nova parcela) + a new standing fan still wrapped in plastic on a tiled apartment floor at night, hard flash, pale mint; clean/menta | queued |
@@ -468,13 +467,16 @@ No app 8 (all reels); Conta de padaria 14 (all carousels); Qual fatura? 6
 
 ## 8. Learnings log
 
-<!-- what-works: 2026-12-23 -->
-- Sample is 4 posts, 7-day window, all reach ≤2: nothing has proven itself yet. Read the rest as weak hints, not rules.
-- Video leans ahead: median reach 2 (n=3) vs 0 for the one carousel (n=1). Two reels reached 2, one hit 0; the carousel sample is too small to judge the format.
-- Timing hint only: the 21h Copenhagen post reached 2 (n=1); the three 16h posts reached 0. Worth testing again, not a slot rule.
-- No look or series separates yet: both reels that reached 2 were Cena, but another Cena reel got 0, and the lone Qual fatura? photo-flash carousel got 0.
-- No social-attributed landings or store taps in 7 days, and no comments, saves or shares anywhere. Reach 0–2 gives no download signal.
-- EXPLORE MODE is on: typographic carousel dec-28-1 and flat-illustration carousel dec-28-2 are not judged yet. Keep varying formats and looks until they have data.
+<!-- what-works: 2026-12-30 -->
+- Window: 8 posts with 7-day results (5 video, 3 carousel). All reach 0-2, median 0, no saves, shares or comments, 0 social visits, 0 store taps. Nothing has reached 8+ posts, so everything below is an early sign.
+- Breakout: none. With median reach 0, "3x the median" cannot be met; the two reach-2 reels are not a signal. Nothing to vary yet.
+- Reels (n=5, median reach 0): Cena n=4 split two reach 2 (rua de bairro à noite, rodoviária à noite, both flash direto) and two reach 0 (sítio, churrasqueira); Placar Réveillon n=1 reach 0. Early sign (n=4): night street/transit scenes beat backyard scenes, too thin to act on.
+- Carousels (n=3, all reach 0, 0 saves): photo-flash Qual fatura? (ponto de ônibus), typographic 9 slides (dec-28-1), flat day illustration 6 slides (dec-28-2). Early sign (n=3): neither photo, type nor illustration moved saves.
+- Timing: 16h Copenhagen n=7 median 0; 21h n=1 reached 2. Early sign (n=1), a lead to retest, not a slot rule.
+- Funnel: 0 Instagram/Facebook referrals and 0 store taps across all 8 posts. No look can be tied to a visit, so likes would not count either.
+- Tried so far (look/tone): night flash photo (Cena, Qual fatura?, Placar), typography-only, flat day illustration, humor (year-end carousel). Built, no 7-day data yet: clay stop-motion (Dec 23), pixel art (Dec 24), chalk on blackboard (Dec 25), paper cut-out (Dec 29).
+- EXPLORE stays on until 2027-01-31: no winner is picked, no series is rotated out, and §7 actions stay off.
+- Next week, try: a voiceover explainer reel (pt-BR narration over simple visuals, captions added in motion-render); a daytime live-action reel of hands and paper receipts (no flash-at-night look); a POV-format reel ("POV: ..." first-person scenes). A WhatsApp/Notes chat mockup was considered and dropped: phone screens and app UI stay banned.
 <!-- /what-works -->
 
 Append-only. Newest at bottom. Never edit or delete rows.
@@ -719,6 +721,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-25 | cmy2w76zq000buwafr68or0x7 "Meta de 2027: planilha de gastos." (reel-chalk, Cena) | created ready via Postiz, slot 2026-12-25T15:00Z | BUILT | dec28-5 EXPLORE: primeira Cena em giz sobre quadro-negro (verde-ardósia, 3 stills novos + 2 crops de B, grid de 10 linhas); clean/menta #e5f2ee, music v1 (livre nas últimas 6). Cenário 10xR$120=1.200. Claims verbatim §5. Gate 1 PASS r1; Claude PASS r1 (2 minors, 1 corrigido). Funnel 7d 0 social/0 taps → product-focused. |
 | 2026-12-29 | cmxx7583d000duw8tq1eviqe7 "Virou o ano, mas a parcela não virou junto. 🎆" (carousel-tipo, carousel, dec-28-1) | IG r0/l0/c0/s0/sh0 · FB imp0/rec0/clicks0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: §7 ações desligadas; experimento (carrossel 100% tipográfico) não bateu a mediana (reach 0 = mediana 0). |
 | 2026-12-29 | cmy8m1dlt0012uwafyg8bqrdb "Fatura de janeiro: R$ 2.140. Desse total, R$ 1.310 são parcelas antigas." (reel-recorte, Placar) | created ready via Postiz, slot 2026-12-29T15:00Z (Tue) | BUILT | jan4-1 EXPLORE: primeira colagem de papel recortado (recorta-e-cola) — fatura como tiras de papel rasgado em camadas, garagem de papel à noite; bold/vermelho #ff4d4f, music v3 (única livre nas últimas 6). Conta 540+420+350=1.310, +830=2.140. Claims verbatim. Gate 1 PASS r1; Claude PASS r1 (1 minor: still-c fundo fotoreal — re-renderizado). |
+| 2026-12-30 | cmxylwusn000quw8tprbtz0u4 "Janeiro 2027: R$ 855 num mês só." (carousel, carousel, dec28-2) | IG r0/l0/c0/s0/sh0 · FB imp0/rec0/clicks0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: ilustração flat de dia em 6 slides; não bateu a mediana (reach 0 = mediana 0). §7 ações desligadas em EXPLORE. |
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
