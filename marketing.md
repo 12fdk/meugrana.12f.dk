@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-30 (jan4-2 built: halftone zine carousel via Postiz, slot 15:00Z; EXPLORE MODE experiment)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (jan4-3 built: EXPLORE reel-pov daylight POV, postiz:cmybi0fsp0006uwes6xel1gwx)
 
 ## 1. What this is & how it's updated
 
@@ -723,6 +723,8 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-30 | cmxylwusn000quw8tprbtz0u4 "Janeiro 2027: R$ 855 num mês só." (carousel, carousel, dec28-2) | IG r0/l0/c0/s0/sh0 · FB imp0/rec0/clicks0 · Umami 7d 0 ig/0 fb, 0 store taps | FAIL | EXPLORE: ilustração flat de dia em 6 slides; não bateu a mediana (reach 0 = mediana 0). §7 ações desligadas em EXPLORE. |
 | 2026-12-30 | cmya1gqkt001cuwaf7c22fff5 "Material escolar em 5x de R$ 90" (carousel, Conta de padaria, jan4-2) | created ready via Postiz, slot 2026-12-30T15:00Z (Wed) | BUILT | jan4-2 EXPLORE: primeiro carrossel zine em retícula de jornal (halftone) — pontos pretos em papel creme + laranja, papelaria de dia, 8 slides (2 fotos + 6 texto), sem música. Conta 5x90=450; 90+110=200 (faturas 1-3); 90 (faturas 4-5); 780 nunca mostrado. Claim verbatim. Gate 1 PASS r1; Claude PASS r1. |
 | 2026-12-31 | cmy018srb0004uwduuqffc59p "Seu 2027 já tem parcelas marcadas. Veja quais." (reel-massinha, video, dec28-3) | IG r6/l0/c0/s0/sh0 · FB plays 0 eng 0 · Umami 7d 0 ig/0 fb (funnel sem referral social) | PASS | EXPLORE: §7 ações desligadas; reach 6 = melhor da conta mas eng 0 e n=1 — sem mudança de série. |
+
+2026-12-31 jan4-3 BUILT postiz:cmybi0fsp0006uwes6xel1gwx, agendado 15:00Z. EXPLORE reel-pov: primeiro POV fotorrealista de dia (editorial/dia, #00a676, music v2), 19 s, 5 stills novas (mg-social-20261231/-20261231b), sem voiceover (TTS default en-US, não auditável — texto na tela). Conta do mínimo: R$ 2.000 = R$ 200 + R$ 1.800 rotativo. Shot 5 encurtado (fallback do design). Gate 1 PASS; Claude PASS r1; render WARN true peak 0.3 dBTP (precedente dec28-3). Alcance: experimentar.
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
