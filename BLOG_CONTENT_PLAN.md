@@ -65,6 +65,7 @@ automatically; per-post clicks are tracked in Umami as
 | 49 | `parcelar-assinatura-no-cartao` | parcelar assinatura no cartão | Mid | ✅ 2026-12-10 |
 | 51 | `regra-50-30-20` | regra 50/30/20 | Top | ✅ 2026-12-17 |
 | 52 | `como-ler-medidor-de-luz` | como ler medidor de luz | Mid | ✅ 2026-12-24 |
+| 53 | `parcelar-fatura-no-banco` | parcelar fatura no banco | Mid | ✅ 2026-12-31 |
 
 > Note: three posts were generated on 2026-07-17 while validating the automated
 > pipeline. To avoid a same-day flood on the blog, only the last (#16) was kept
@@ -172,12 +173,25 @@ automatically; per-post clicks are tracked in Umami as
 > validation. Cover missing — ComfyUI rendered both seeds (777034, 777035) with
 > pseudo-text on the meter panel and an unwanted mug/plant/table foreground.
 
+> Keyword check 2026-12-31 for `parcelar fatura no banco`: digest failed the
+> freshness gate (cache from Dec 17, Reddit feeds returning 301/500), so per the
+> run rules the topic came from the Backlog — row #50, the remaining
+> consumer-rights/how-to row (#46 streaming-cost is the SERP-fail pattern).
+> SERP page 1 is niche finance blogs with exact-match cost tables (simao.ai,
+> investsimples.ai, nobira, cotejuros, jornalbits), not big-portal exact
+> matches, so the row stayed. The post prints no rates (brief guardrail) and
+> works the rotativo-vs-parcelamento decision plus the total-a-pagar
+> calculation with an invented example. Published as #53. Cover missing —
+> Flux rendered both seeds (777035, 812345) with the five cards clean but
+> banned staging props around them (books + mug; plants + coin stack + book).
+
 ## Backlog (validate keyword before writing)
 
 | # | Working title | Keyword idea | Funnel | Notes |
 |---|---------------|--------------|--------|-------|
 | 46 | Quanto custa ficar no streaming dois anos | streaming quanto custa 2 anos | Top | Custo acumulado de assinaturas ao longo de 2 anos, com auditoria de uso (topo de funil) |
-| 50 | Parcelar a fatura no banco: quanto custa de verdade | parcelar fatura no banco | Mid | Rotativo vs. parcelamento da fatura: o que cada um cobra, quando cada um cabe, com números de exemplo (sem taxas reais) |
+| 54 | Cheque especial ou rotativo: qual sai mais caro | cheque especial ou rotativo | Mid | As duas linhas roladas quando a fatura não cabe: comparar custo por dia e regras de cada uma (sem taxas impressas, linkar o BC) |
+| 55 | Portabilidade da dívida do cartão: como levar o saldo para outro banco | portabilidade da dívida do cartão | Mid | Levar a dívida da fatura para outra instituição: como comparar CET, o que pedir nos dois bancos e o que conferir antes de aceitar |
 
 ## Per-post checklist
 

@@ -194,6 +194,21 @@ SCENES = {
         "the frame, no foreground objects, no plants, no mug, no table, no "
         "floor, straight-on angle, plain unmarked surfaces, no letters, no "
         "numbers, no stickers",
+    # not rendered yet — tried seeds: 777035 (default) rejected (books/notebook
+    # left, mug right — banned props despite "no notebook, no mug"), 812345
+    # rejected (two plants, coin stack + scattered coins, book — banned
+    # flat-lay family). The cards themselves render clean every time (5 upright
+    # mustard cards, no text) — Flux keeps adding staging props around them.
+    # Render with:
+    # python3 scripts/gen_blog_covers.py parcelar-fatura-no-banco
+    "parcelar-fatura-no-banco":
+        "five identical plain blank credit cards standing upright in a neat "
+        "evenly-spaced row like dominoes on a bare bright white shelf, each "
+        "card in solid mustard yellow showing only a small chip, no embossing "
+        "and no text, nothing else on the shelf, plain unmarked white wall "
+        "behind, soft morning window light from the left, shallow depth of "
+        "field, three-quarter angle, no letters, no numbers, no logos, no "
+        "paper, no notebook, no books, no mug, no cup, no plant",
 }
 
 # Inline photos. Different scenes from the covers above.
