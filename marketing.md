@@ -1,6 +1,6 @@
 # MeuGrana — Marketing Plan (living doc)
 
-Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2026-12-31 (jan4-3 built: EXPLORE reel-pov daylight POV, postiz:cmybi0fsp0006uwes6xel1gwx)
+Owner: Robert · Maintained by: Hermes (social pipeline agent) · Last updated: 2027-01-01 (jan4-4 built: EXPLORE textile proof reel, postiz:cmycwgfur000huwess5i4xja4)
 
 ## 1. What this is & how it's updated
 
@@ -726,6 +726,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 
 2026-12-31 jan4-3 BUILT postiz:cmybi0fsp0006uwes6xel1gwx, agendado 15:00Z. EXPLORE reel-pov: primeiro POV fotorrealista de dia (editorial/dia, #00a676, music v2), 19 s, 5 stills novas (mg-social-20261231/-20261231b), sem voiceover (TTS default en-US, não auditável — texto na tela). Conta do mínimo: R$ 2.000 = R$ 200 + R$ 1.800 rotativo. Shot 5 encurtado (fallback do design). Gate 1 PASS; Claude PASS r1; render WARN true peak 0.3 dBTP (precedente dec28-3). Alcance: experimentar.
 - 2026-12-24 dec28-4 cmy1hctel0002uwaffv87qavj (reel-placar, pixel-art 16-bit experiment): §7 verdict NOT TESTED — reach 0, eng 0, saves 0 (7d: FB plays 0, IG views 0; 50 views needed to judge). Reading: no signal either way; pixel-art look untested against flash/illustration. Action (EXPLORE, off): keep experimenting; next variation should change format+theme, not just style.
+- 2027-01-01 jan4-4 built: EXPLORE first textile reel (bordado em feltro e linho, luz de janela de dia, clean/âmbar, music v5) — a silent 3-step proof recipe of the comprovante flow (paguei → compartilhei o comprovante → lançamento pronto), no R$ figures. postiz:cmycwgfur000huwess5i4xja4 at 2027-01-01T15:00Z. Row kept its Comprovante topic; made a how-to proof reel instead of a Cena scenario. §7: dec28-4 logged NOT TESTED (reach 0). Claude review PASS round 1.
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
