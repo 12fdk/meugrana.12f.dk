@@ -363,7 +363,7 @@ angle), Dia dos Namorados (June 12 — the next plan), Imposto de Renda season
 |---|---|---|---|---|---|---|---|
 | Nov 16 | 5 | Carousel | Qual fatura? | Fechamento | "Seu cartão fecha antes ou depois do dia 27? Isso muda a fatura da Black Friday." | two blank cards on a yellow plastic table, beer-crate stools, night flash | built 2026-11-13 6af6ff489b0498113ae8 |
 | Jan 4 | 3 | Reel | Cena | Fatura alta (blog guide) | "A fatura de janeiro veio alta? Primeiro passo: não pagar só o mínimo." | building stairwell at night, fluorescent tube, green-painted walls; editorial/noite | built 2026-12-31 postiz:cmybi0fsp0006uwes6xel1gwx |
-| Jan 4 | 4 | Reel | Cena | Comprovante | "Paguei a matrícula. Compartilhei o comprovante. Lançamento pronto." | school gate in the morning, closed, yellow wall; jade/clean | queued |
+| Jan 4 | 4 | Reel | Cena | Comprovante | "Paguei a matrícula. Compartilhei o comprovante. Lançamento pronto." | school gate in the morning, closed, yellow wall; jade/clean | built 2027-01-01 postiz:cmycwgfur000huwess5i4xja4 |
 | Jan 4 | 5 | Reel | No app | Teste (7 dias de Premium) | "Ventilador novo em 5x no calor de janeiro? Cadastra a 1ª parcela e libera 7 dias de Premium, sem cobrança." | real footage (nova parcela) + a new standing fan still wrapped in plastic on a tiled apartment floor at night, hard flash, pale mint; clean/menta | queued |
 | Jan 11 | 1 | Reel | Fantasma | Parcelamento da fatura | "Parcelou a fatura de dezembro? Ela virou mais uma parcela nas próximas." | self-service laundry at night, round windows, cyan and orange; bold/laranja | queued |
 | Jan 11 | 2 | Carousel | Qual fatura? | Fechamento (melhor dia de compra) | "O melhor dia de compra do seu cartão é o dia depois do fechamento." | pastel stall at a street fair, oil sizzling, yellow light | queued |
@@ -725,6 +725,7 @@ Append-only. Newest at bottom. Never edit or delete rows.
 | 2026-12-31 | cmy018srb0004uwduuqffc59p "Seu 2027 já tem parcelas marcadas. Veja quais." (reel-massinha, video, dec28-3) | IG r6/l0/c0/s0/sh0 · FB plays 0 eng 0 · Umami 7d 0 ig/0 fb (funnel sem referral social) | PASS | EXPLORE: §7 ações desligadas; reach 6 = melhor da conta mas eng 0 e n=1 — sem mudança de série. |
 
 2026-12-31 jan4-3 BUILT postiz:cmybi0fsp0006uwes6xel1gwx, agendado 15:00Z. EXPLORE reel-pov: primeiro POV fotorrealista de dia (editorial/dia, #00a676, music v2), 19 s, 5 stills novas (mg-social-20261231/-20261231b), sem voiceover (TTS default en-US, não auditável — texto na tela). Conta do mínimo: R$ 2.000 = R$ 200 + R$ 1.800 rotativo. Shot 5 encurtado (fallback do design). Gate 1 PASS; Claude PASS r1; render WARN true peak 0.3 dBTP (precedente dec28-3). Alcance: experimentar.
+- 2026-12-24 dec28-4 cmy1hctel0002uwaffv87qavj (reel-placar, pixel-art 16-bit experiment): §7 verdict NOT TESTED — reach 0, eng 0, saves 0 (7d: FB plays 0, IG views 0; 50 views needed to judge). Reading: no signal either way; pixel-art look untested against flash/illustration. Action (EXPLORE, off): keep experimenting; next variation should change format+theme, not just style.
 
 ## 9. Open questions & watch items
   Proposal: the App Store with its own campaign token, e.g.
